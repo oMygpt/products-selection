@@ -214,5 +214,203 @@
       "categoryType": "devtools",
       "deliveryForm": "web"
     }
+  },
+  "slopie": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:42.150Z",
+    "product": {
+      "key": "slopie",
+      "name": "Slopie",
+      "date": "2026-11-29",
+      "url": "https://slopie.app/",
+      "directUrl": "https://slopie.app/",
+      "githubRepo": null,
+      "tagline": "4000+ 雪场免费 3D 地图，雪道缆车画在真实地形上",
+      "description": "4000+ 雪场免费 3D 地图，雪道缆车画在真实地形上\n\n免费 3D 滑雪地图，覆盖 4000+ 雪场",
+      "categoryType": "models",
+      "deliveryForm": "api"
+    }
+  },
+  "peat": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:42.406Z",
+    "product": {
+      "key": "peat",
+      "name": "Peat",
+      "date": "2026-11-29",
+      "url": "https://github.com/Zabaca/peat",
+      "directUrl": "https://github.com/Zabaca/peat",
+      "githubRepo": "Zabaca/peat",
+      "tagline": "Neon 开源版的续命分支，跟上 Postgres 19",
+      "description": "Neon 开源版的续命分支，跟上 Postgres 19\n\nNeon 的分支，支持 Postgres 18/19",
+      "categoryType": "devtools",
+      "deliveryForm": "github"
+    }
+  },
+  "airoom": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:42.407Z",
+    "product": {
+      "key": "airoom",
+      "name": "airoom",
+      "date": "2026-11-29",
+      "url": "https://github.com/petritavd/airoom",
+      "directUrl": "https://github.com/petritavd/airoom",
+      "githubRepo": "petritavd/airoom",
+      "tagline": "所有 Claude Code 会话放进一间像素办公室统一管",
+      "description": "所有 Claude Code 会话放进一间像素办公室统一管",
+      "categoryType": "agent",
+      "deliveryForm": "github"
+    }
+  },
+  "dextelemetry": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:42.665Z",
+    "product": {
+      "key": "dextelemetry",
+      "name": "Dex Telemetry",
+      "date": "2026-11-29",
+      "url": "https://trydex.ai/telemetry",
+      "directUrl": "https://trydex.ai/telemetry",
+      "githubRepo": "exmergo/dex",
+      "tagline": "分析数据管道的开源 Datadog",
+      "description": "分析数据管道的开源 Datadog",
+      "categoryType": "vertical",
+      "deliveryForm": "github"
+    }
+  },
+  "tinysfo": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:42.748Z",
+    "product": {
+      "key": "tinysfo",
+      "name": "Tiny SFO",
+      "date": "2026-11-29",
+      "url": "https://tinysfo.com",
+      "directUrl": "https://tinysfo.com",
+      "githubRepo": null,
+      "tagline": "浏览器里的迷你旧金山机场，飞机实时起降",
+      "description": "浏览器里的迷你旧金山机场，飞机实时起降\n\n旧金山机场的实时迷你模型，航班真实飞",
+      "categoryType": "productivity",
+      "deliveryForm": "web"
+    }
+  },
+  "fleetlayer": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:43.258Z",
+    "product": {
+      "key": "fleetlayer",
+      "name": "Fleetlayer",
+      "date": "2026-11-29",
+      "url": "https://fleetlayer.ai",
+      "directUrl": "https://fleetlayer.ai",
+      "githubRepo": null,
+      "tagline": "连通多机多账号上的 Claude Code 与 Codex",
+      "description": "连通多机多账号上的 Claude Code 与 Codex",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "tallhorn": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:43.282Z",
+    "product": {
+      "key": "tallhorn",
+      "name": "Tallhorn",
+      "date": "2026-11-29",
+      "url": "https://tallhorn.app",
+      "directUrl": "https://tallhorn.app",
+      "githubRepo": null,
+      "tagline": "原生 Mac MongoDB 客户端，代理写入先问你",
+      "description": "原生 Mac MongoDB 客户端，代理写入先问你",
+      "categoryType": "agent",
+      "deliveryForm": "desktop"
+    }
+  },
+  "archive95": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:43.353Z",
+    "product": {
+      "key": "archive95",
+      "name": "Archive95",
+      "date": "2026-11-29",
+      "url": "https://archive95.net",
+      "directUrl": "https://archive95.net",
+      "githubRepo": null,
+      "tagline": "独立保存的早期互联网档案，近 27 万页",
+      "description": "独立保存的早期互联网档案，近 27 万页\n\n早期互联网网页的独立档案库",
+      "categoryType": "vertical",
+      "deliveryForm": "web"
+    }
+  },
+  "hexby": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:43.865Z",
+    "product": {
+      "key": "hexby",
+      "name": "Hexby",
+      "date": "2026-11-29",
+      "url": "https://hexby.ai/",
+      "directUrl": "https://hexby.ai/",
+      "githubRepo": null,
+      "tagline": "把代码库变成设计画布，用现有 agent 改 UI",
+      "description": "把代码库变成设计画布，用现有 agent 改 UI",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "heyinterpreter": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:43.880Z",
+    "product": {
+      "key": "heyinterpreter",
+      "name": "Hey Interpreter",
+      "date": "2026-11-29",
+      "url": "https://heyinterpreter.com",
+      "directUrl": "https://heyinterpreter.com",
+      "githubRepo": null,
+      "tagline": "手机平放桌上，双向实时语音翻译 60 种语言",
+      "description": "手机平放桌上，双向实时语音翻译 60 种语言",
+      "categoryType": "vertical",
+      "deliveryForm": "web"
+    }
+  },
+  "tano": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T08:07:44.014Z",
+    "product": {
+      "key": "tano",
+      "name": "Tano",
+      "date": "2026-11-29",
+      "url": "https://apps.apple.com/us/app/tano-korean-flashcards/id6818767002",
+      "directUrl": "https://apps.apple.com/us/app/tano-korean-flashcards/id6818767002",
+      "githubRepo": null,
+      "tagline": "先测水平再教，只学你还不会的韩语单词",
+      "description": "先测水平再教，只学你还不会的韩语单词",
+      "categoryType": "vertical",
+      "deliveryForm": "web"
+    }
   }
 }
