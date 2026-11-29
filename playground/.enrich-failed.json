@@ -16,5 +16,203 @@
       "categoryType": "models",
       "deliveryForm": "api"
     }
+  },
+  "distillanyoneswritingstyleintoaskill": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:07.265Z",
+    "product": {
+      "key": "distillanyoneswritingstyleintoaskill",
+      "name": "Distill anyone's writing style into a skill",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "把写作风格蒸馏成 agent 技能",
+      "description": "把写作风格蒸馏成 agent 技能",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "nico": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:07.267Z",
+    "product": {
+      "key": "nico",
+      "name": "Nico",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Mac 上的双 agent 个人助理",
+      "description": "Mac 上的双 agent 个人助理",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "bridge": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:07.268Z",
+    "product": {
+      "key": "bridge",
+      "name": "Bridge",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "(RSS，meetonbridge)",
+      "description": "(RSS，meetonbridge)",
+      "categoryType": "productivity",
+      "deliveryForm": "web"
+    }
+  },
+  "grasmere": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:07.269Z",
+    "product": {
+      "key": "grasmere",
+      "name": "Grasmere",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "面向作者/研究者的 Markdown",
+      "description": "面向作者/研究者的 Markdown",
+      "categoryType": "productivity",
+      "deliveryForm": "web"
+    }
+  },
+  "nemotron35transcribe": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:08.031Z",
+    "product": {
+      "key": "nemotron35transcribe",
+      "name": "Nemotron 3.5 Transcribe",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "(RSS，NVIDIA 语音转写)",
+      "description": "(RSS，NVIDIA 语音转写)",
+      "categoryType": "productivity",
+      "deliveryForm": "web"
+    }
+  },
+  "gauge": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:08.089Z",
+    "product": {
+      "key": "gauge",
+      "name": "Gauge",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Open-Source CLI to recursively improve your docs",
+      "description": "— Show HN",
+      "categoryType": "devtools",
+      "deliveryForm": "web"
+    }
+  },
+  "tubehaus": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:08.294Z",
+    "product": {
+      "key": "tubehaus",
+      "name": "TubeHaus",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "open-source YouTube client with no Google account",
+      "description": "— Show HN",
+      "categoryType": "devtools",
+      "deliveryForm": "desktop"
+    }
+  },
+  "gpuworks": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:08.393Z",
+    "product": {
+      "key": "gpuworks",
+      "name": "GPUWorks",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "A 40 MB GPU cluster manager for vLLM/SGLang, no K8s",
+      "description": "— Show HN",
+      "categoryType": "models",
+      "deliveryForm": "api"
+    }
+  },
+  "accompilerthatisfasterthangccandclang": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:08.774Z",
+    "product": {
+      "key": "accompilerthatisfasterthangccandclang",
+      "name": "A C++ Compiler That Is Faster Than GCC and Clang",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "",
+      "description": "— Show HN",
+      "categoryType": "devtools",
+      "deliveryForm": "web"
+    }
+  },
+  "postraid": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:09.128Z",
+    "product": {
+      "key": "postraid",
+      "name": "Postraid",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "AI social media content for founders",
+      "description": "— Show HN",
+      "categoryType": "devtools",
+      "deliveryForm": "web"
+    }
+  },
+  "k8sman": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-11-29T00:17:09.167Z",
+    "product": {
+      "key": "k8sman",
+      "name": "K8sman",
+      "date": "2026-11-06",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "A Native Kubernetes IDE",
+      "description": "— Show HN",
+      "categoryType": "devtools",
+      "deliveryForm": "web"
+    }
   }
 }
