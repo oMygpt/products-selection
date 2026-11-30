@@ -44681,5 +44681,47 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "basedashverifieddashboards": {
+    "key": "basedashverifieddashboards",
+    "name": "Basedash Verified dashboards",
+    "date": "2026-11-05",
+    "updatedAt": "2026-11-30T00:17:17.962Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要统一数据口径与信任标识的数据团队",
+    "tagline": "为数据看板添加可信度验证，消除团队决策歧义",
+    "introduction": "Basedash Verified Dashboards 是 Basedash 平台的一项核心功能，允许管理员对特定数据看板进行官方认证标记。通过可视化徽章区分“已验证”与“未验证”报表，确保团队成员在协作时优先参考经过审核的高质量数据源，从而提升基于数据的决策效率与一致性。",
+    "caveats": [
+      "该功能深度绑定 Basedash 生态，无法独立作为插件部署到其他 BI 工具（如 Tableau/PowerBI）中",
+      "属于企业级 SaaS 服务的高级功能，通常包含在付费订阅计划中，无免费试用版"
+    ],
+    "alternatives": [
+      "Tableau Certified Views",
+      "Looker Verified Content"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 basedash.com 官网并注册账号，进入 Dashboard 管理界面",
+      "步骤2：创建一个测试看板，尝试寻找“Verify”或“Mark as Trusted”按钮以体验认证流程及前端展示效果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
