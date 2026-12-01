@@ -16,5 +16,203 @@
       "categoryType": "models",
       "deliveryForm": "api"
     }
+  },
+  "arsaze": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:16.580Z",
+    "product": {
+      "key": "arsaze",
+      "name": "Arsaze",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "AI 原生视频编辑器：改口播稿即剪视频、Tab 续接风格",
+      "description": "AI 原生视频编辑器：改口播稿即剪视频、Tab 续接风格\n\n- 核心理念：改口播稿即剪视频（删一个词=从视频里剪掉）、Tab 续接你刚做的剪辑风格（AI 在轨道上显示下一步编辑、Tab 采纳 Esc 留）、像编辑文档一样编辑视频（每个剪切留可追溯变更可还原）；客户端可在精确帧上画批注、分享链接让客户看+画+留言，AI 据留言行动。；- 接 Claude/ChatGPT/Gemini/Grok/Codex/Cursor（自带 key）；Win/Mac/Linux/Web；免费计划无卡。；AIGC 视频从「生成一段」走向「可编辑真实时间线 + 协作批注」，与陈老师做讲座/公众号视频的工作流潜在相关；早期 SaaS，落地页含具名客户（IIT Madras 创业细胞），未独立核实留存数据。",
+      "categoryType": "productivity",
+      "deliveryForm": "desktop"
+    }
+  },
+  "googlesleepframework": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:16.581Z",
+    "product": {
+      "key": "googlesleepframework",
+      "name": "Google Sleep Framework",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "LLM 持续学习方法论",
+      "description": "- 解决两大痛点：静态知识截止 + 灾难性遗忘。框架给 LLM 引入「清醒–睡眠」周期：清醒阶段接输入、临时信息入快速短期记忆；睡眠阶段做(a)记忆整合（MoE/Hope 架构解锁低秩专家进稳定记忆、知识播种向上蒸馏 GKD+LTI、突触剪枝释放容量）与(b)梦境自我提升（随机专家选择混合跨域、合成「梦」样本梯度筛选、RL 细化）。；- 关键结果：持续翻译（满语/Kalamang 等未见语言性能下降近零，优于 ICL/SFT/SEAL）；BABILong 长上下文扩展至 10M tokens 近完美、超 GPT-4/Titans；SQuAD+CPT 单任务 48.9%/46.2%；数学 AIME 24/25/HMMT25 达 79.2%/69.0%/46.1%；arXiv:2606.03979。；方法论级进展——让模型「不遗忘地持续学习」，与「本地优先/私有化模型如何保持更新而不灾难性遗忘」高度相关（陈老师若自托管模型做长期任务有用）；官方发布、可溯源。",
+      "categoryType": "models",
+      "deliveryForm": "api"
+    }
+  },
+  "agenticresourceregistry": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:16.893Z",
+    "product": {
+      "key": "agenticresourceregistry",
+      "name": "Agentic Resource Registry",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Apache-2.0 自托管 coding-agent 资源注册表（4.5k★）",
+      "description": "Apache-2.0 自托管 coding-agent 资源注册表（4.5k★）\n\n- 前身 Observal；自托管注册表集中分发 coding-agent 资源（Skills、MCP 客户端、hooks、prompts、agent 文件、sandboxes），解决「资源散落各仓库、缺发现层与反馈闭环」；支持 Claude Code/Cursor/Kiro/Pi/Copilot/Codex/OpenCode 等。；- 实现 ARD（Agentic Resource Discovery）规范（永久 `urn:air:` 标识 + `/api/v1/ard/search`）+ A2A（Agent2Agent）委派协议（限 2 级深度、≤3 子任务、留 trace）；含洞察闭环（使用数据回流报告）、审计日志、SAML SSO、SCIM。；agent 工具/技能「分发 + 发现 + 治理」层补完，与 SkillHub/skillbay 同谱但更偏企业自托管；对陈老师「在多个 agent/编辑器间共享自有 skills」的场景有用；Apache-2.0、社区活跃。",
+      "categoryType": "agent",
+      "deliveryForm": "desktop"
+    }
+  },
+  "sickle": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:16.927Z",
+    "product": {
+      "key": "sickle",
+      "name": "Sickle",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "远程 MCP 把邮箱连给 AI 工具",
+      "description": "- 远程 MCP 服务器，把所有邮箱（Gmail/Outlook/iCloud/Fastmail/Yahoo/任意 IMAP）一次性连给 Claude/Claude Code/Cursor/Codex 等；提供 12 个工具（列/搜/读/标/移/删/起草/发送）；OAuth 分读/改/发三档 scope、可按客户端撤回、每次发送前询问；macOS/Win/Linux 零安装；与同账号原生 Mac 邮件客户端共享订阅、30 天试用。；agent 接入真实世界「邮箱身份/权限」的工程化样本，与 Pidgeon(agent 邮箱身份) 互补——Sickle 让既有邮箱经 MCP 安全暴露给 agent，且最小权限（分 scope + 发送前确认）设计对了；对「agent 帮我处理邮件但不过权」场景直接有用。",
+      "categoryType": "agent",
+      "deliveryForm": "desktop"
+    }
+  },
+  "neoncharging": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:17.617Z",
+    "product": {
+      "key": "neoncharging",
+      "name": "Neon Charging",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "商用 EV 充电端到端方案",
+      "description": "- 面向企业的端到端商用 EV 充电：L2 到 DC 快充硬件 + 集中软件（监控在线率/定价/用量）+ 专业服务（站点评估/安装/补贴/运维）；按公共零售/职场/酒店/公寓/车商定制，并给伙伴培训与联合销售。；陈老师正规划 EV 自驾（成都→甘南/晋南→郑州）与长租车位自建充电桩，Neon Charging 这类「商用/公寓充电部署+运维」方案虽偏 B 端，但其「站点评估/安装/补贴/集中监控」框架对个人长租车位的私有充电桩申请与运维有方法论借鉴价值；留意其是否下沉到住宅/个人场景。",
+      "categoryType": "devtools",
+      "deliveryForm": "web"
+    }
+  },
+  "therethere": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:17.834Z",
+    "product": {
+      "key": "therethere",
+      "name": "There There",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Spatie 的 AI 客服台",
+      "description": "- Spatie（知名 Laravel 生态团队）出的 AI helpdesk：邮件+聊天控件统一工作区，用知识层（文档/文章/工单历史）起草回复、人类发送；AI 可选、仅辅助；触发器/条件/动作自动化给工单加上下文；EU(UpCloud)托管、OpenAI(美)处理、Postmark 发信、GDPR 合规+签 DPA。；AI 起草+人把关的客服范式，与近期「AI 同事进组织、数据主权+人在回路」主线一致；EU 托管对隐私友好；属成品 SaaS 早期。",
+      "categoryType": "vertical",
+      "deliveryForm": "web"
+    }
+  },
+  "muster": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:17.954Z",
+    "product": {
+      "key": "muster",
+      "name": "Muster",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "免费开源 Mac 菜单栏管多 coding agent",
+      "description": "- 免费开源 Mac 菜单栏：同时跑多个 AI coding agent 时，哪个在等你一眼可见——Claude Code/Codex/Cursor 需输入时顶部弹提醒（⌥↩允许/⌥⌫拒绝/⌥↓看原因/⌥1–9 选选项）；⌥Tab 列所有 session、高亮等待中的并开窗口/终端。；- 读 agent 已写的 session 文件、经 127.0.0.1 hooks 回应、无账号、数据留 Mac；Native AppKit、2MB、MIT、macOS 14+。；「人审批多 agent」的最小可行工具，与 Harden/Geiger/agent-usage-guard 安全栈互补、更偏 UX；本地优先+开源，对同时跑多个 coding agent 的用户（含投研/写作工作流）实用。",
+      "categoryType": "agent",
+      "deliveryForm": "desktop"
+    }
+  },
+  "seedance25": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:18.552Z",
+    "product": {
+      "key": "seedance25",
+      "name": "Seedance 2.5",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "30 秒电影感视频生成",
+      "description": "- 单趟从文/图/视频/音频生成最长 30 秒电影感视频，跟随提示运镜、1080p 多比例；可锁主体风格（最多 50 参考）、用自然语言重风格/换元素/续拍且保帧；面向导演/营销/创作者，产出可直接发布、含同步对白与环境音。；AIGC 视频进「长时长+同步音轨+可控」阶段，与 Arsaze(可编辑时间线) 互补构成「生成→编辑」链路；对陈老师公众号/讲座视频生产有潜在用途；BetaList 早期条目，未核实模型归属与定价。",
+      "categoryType": "models",
+      "deliveryForm": "api"
+    }
+  },
+  "entredash": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:18.644Z",
+    "product": {
+      "key": "entredash",
+      "name": "EntreDash",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "AI 私人顾问委员会",
+      "description": "- 用 10+ AI agent（跨主流模型）给你的创业点子「压力测试」：搜全球专利、拉市场数据、出带引用的可执行备忘录+明确 verdict；含教育中心与专利从业者目录（用码 FIRST20OFF）。；AI 顾问/决策辅助品类，与近期「决策模型/AI 咨询」主线同谱；BOOSTED 付费推广位已如实标注，非自然上榜；未核实 agent 真实能力与数据来源。",
+      "categoryType": "models",
+      "deliveryForm": "api"
+    }
+  },
+  "convertpdftogooglesheets": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:18.709Z",
+    "product": {
+      "key": "convertpdftogooglesheets",
+      "name": "Convert PDF to Google Sheets",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Sheets 侧边栏直接抽 PDF 表格",
+      "description": "- Google Sheets 侧边栏插件：直接从 PDF/图片/剪贴板抽表格进表格、保版式，每页放独立 sheet，最多 5 页/次；面向记账/会计/小企业（银行流水/发票/财报）。；PDF→结构化表格的轻量工具，与陈老师「论文表格/财报数据抽取」工作流相关（虽偏财务场景）；免费额度起步，未核实抽取精度与中文 PDF 支持。",
+      "categoryType": "productivity",
+      "deliveryForm": "web"
+    }
+  },
+  "sunlight": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-01T14:08:19.032Z",
+    "product": {
+      "key": "sunlight",
+      "name": "Sunlight",
+      "date": "2026-10-31",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Mac 摄像头无限画布窗口管理器",
+      "description": "用 Mac 摄像头感知手势/位置来操作窗口（具体交互页面未详述）；`brew install --cask spacefarm-digital/tap/sunlight` 安装；免费开源、Apple silicon、macOS 15+。；本地优先/隐私 Mac 小工具（摄像头在端侧处理），与 dontallow/SortSage 同谱系；落地页仅标语+brew 命令，功能细节未在抓取中展开，标「落地页可达、功能以标语为准」。",
+      "categoryType": "devtools",
+      "deliveryForm": "desktop"
+    }
   }
 }
