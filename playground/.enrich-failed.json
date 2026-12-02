@@ -16,5 +16,59 @@
       "categoryType": "models",
       "deliveryForm": "api"
     }
+  },
+  "impossiblemachines": {
+    "attempts": 1,
+    "transient": false,
+    "lastError": "Bad control character in string literal in JSON at position 514 (line 15 column 19)",
+    "updatedAt": "2026-12-02T08:11:39.915Z",
+    "product": {
+      "key": "impossiblemachines",
+      "name": "Impossible Machines",
+      "date": "2026-10-24",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "思想实验：「声明式编程物理世界」",
+      "description": "思想实验：「声明式编程物理世界」",
+      "categoryType": "vertical",
+      "deliveryForm": "web"
+    }
+  },
+  "teclo": {
+    "attempts": 1,
+    "transient": false,
+    "lastError": "Bad control character in string literal in JSON at position 490 (line 15 column 18)",
+    "updatedAt": "2026-12-02T08:12:05.170Z",
+    "product": {
+      "key": "teclo",
+      "name": "Teclo",
+      "date": "2026-10-22",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Mac 菜单栏机械键盘音效 + 键帽宠物，10 音包，$4.99 买断",
+      "description": "Mac 菜单栏机械键盘音效 + 键帽宠物，10 音包，$4.99 买断（✅ 真实小工具，7 天试用）",
+      "categoryType": "productivity",
+      "deliveryForm": "web"
+    }
+  },
+  "gemini4argonplaysstarcraft": {
+    "attempts": 1,
+    "transient": false,
+    "lastError": "Bad control character in string literal in JSON at position 564 (line 15 column 19)",
+    "updatedAt": "2026-12-02T08:12:24.873Z",
+    "product": {
+      "key": "gemini4argonplaysstarcraft",
+      "name": "Gemini 4 Argon plays StarCraft",
+      "date": "2026-10-18",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "StarSkirmish Bench v0.2（241 赞，居首）",
+      "description": "让 LLM 在 1 小时内用 C++ 写星际争霸神族 bot 的基准（10-17 简报已覆盖 174p 版；本期升至 241p）。用各家第一方 CLI harness + 最高推理档跑 9 个旗舰。；GPT-6 Astra 居首（57%），GPT-6.1 Sol 性价比最佳；Gemini 4 Argon 39%，坐实 Google 旗舰真实存在（反驳 10-05 PH 上「Gemini 4 Argon」个人碰瓷帖）。最强人类 bot 仍碾压所有模型。",
+      "categoryType": "models",
+      "deliveryForm": "api"
+    }
   }
 }
