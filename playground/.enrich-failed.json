@@ -16,23 +16,5 @@
       "categoryType": "models",
       "deliveryForm": "api"
     }
-  },
-  "teclo": {
-    "attempts": 2,
-    "transient": false,
-    "lastError": "Bad control character in string literal in JSON at position 490 (line 15 column 18)",
-    "updatedAt": "2026-12-02T14:08:44.883Z",
-    "product": {
-      "key": "teclo",
-      "name": "Teclo",
-      "date": "2026-10-22",
-      "url": "",
-      "directUrl": null,
-      "githubRepo": null,
-      "tagline": "Mac 菜单栏机械键盘音效 + 键帽宠物，10 音包，$4.99 买断",
-      "description": "Mac 菜单栏机械键盘音效 + 键帽宠物，10 音包，$4.99 买断（✅ 真实小工具，7 天试用）",
-      "categoryType": "productivity",
-      "deliveryForm": "web"
-    }
   }
 }
