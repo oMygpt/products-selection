@@ -16,5 +16,203 @@
       "categoryType": "models",
       "deliveryForm": "api"
     }
+  },
+  "semosaimanageragents": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:49.301Z",
+    "product": {
+      "key": "semosaimanageragents",
+      "name": "Semos.ai Manager Agents",
+      "date": "2026-09-30",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "管理者 AI",
+      "description": "- 出处：Semos Cloud（大型企业人资文化软件）孵化。；- 功能：从会议学习，提醒\"逾期反馈/错过的认可/回避的冲突/被搁置的成长谈话\"；基于行为科学（Stanford 4Is 框架）起草反馈话术、会前准备。；- 隐私：PII 脱敏后送入模型，传输中加密；不代执行，仅提示。",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "gladysassistant5": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:49.302Z",
+    "product": {
+      "key": "gladysassistant5",
+      "name": "Gladys Assistant 5",
+      "date": "2026-09-30",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "自托管智能家居",
+      "description": "- 形态：免费开源，跑在树莓派/迷你 PC；Zigbee/Z-Wave/Matter + 92 社区集成；无 YAML；断网仍可工作。；- 商业：可选 Gladys Plus 订阅（加密远程访问、Alexa/Google、备份、AI 助手）；无投资无广告，自 2013 年。",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "statableanalytics": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:49.303Z",
+    "product": {
+      "key": "statableanalytics",
+      "name": "Statable Analytics",
+      "date": "2026-09-29",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "给人类+AI agent 的 Web 分析，MCP 接 Claude/ChatGPT/Cursor/Codex",
+      "description": "给人类+AI agent 的 Web 分析，MCP 接 Claude/ChatGPT/Cursor/Codex\n\n人类+AI agent 共用的 Web 分析，MCP 接 Claude/ChatGPT/Cursor/Codex 读报告/配追踪/漏斗；无 cookie、EU 托管。早期 SaaS。",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "scissorstudio": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:49.304Z",
+    "product": {
+      "key": "scissorstudio",
+      "name": "scissor.studio",
+      "date": "2026-09-30",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "免费浏览器图形编辑器",
+      "description": "- 功能：浏览器内矢量+像素图形编辑（选择/钢笔/文字/渐变/图层/导出 PNG/JPEG/WEBP/SVG 多尺寸），对标 Illustrator/Inkscape；是否开源未在页明示，免费使用。",
+      "categoryType": "productivity",
+      "deliveryForm": "web"
+    }
+  },
+  "openappa23赞": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:50.035Z",
+    "product": {
+      "key": "openappa23赞",
+      "name": "OpenAPPA（23 赞）",
+      "date": "2026-09-29",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "前沿确定性 AI 护栏，MIT",
+      "description": "前沿确定性 AI 护栏，MIT；对 prompt injection/幻觉导致的数据外泄 100% 抵抗、且不破坏 agent；在 agent 循环之外运行（模型看不到/无法协商/操纵），用声明式配置描述数据源/audience/trust/authority，轨迹带 `audience×trust` 安全标签、代数推导决策；benchmark 自称任务完成 89%（Claude Auto 90% / 微软 FIDES 41%），攻击成功率 0%（Claude Auto 10% / FIDES 31%）。→ 与 VibeDefend / vantage / Harness 同属 agent 安全集群，且是当日唯一\"确定性+开源\"路线。",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "lattice": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:50.147Z",
+    "product": {
+      "key": "lattice",
+      "name": "Lattice",
+      "date": "2026-09-29",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "✅ 真实·SaaS（Free）",
+      "description": "✅ 真实·SaaS（Free）\n\n跨语言重塑文本且保留含义（改写/翻译向）。Free SaaS。→ 与陈老师多语内容/翻译需求相关。\n\n跨语言保意改写/翻译",
+      "categoryType": "vertical",
+      "deliveryForm": "web"
+    }
+  },
+  "vantageai": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:50.264Z",
+    "product": {
+      "key": "vantageai",
+      "name": "vantage.ai",
+      "date": "2026-09-29",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "免费开源 coding-agent 成本/护栏/会话日志",
+      "description": "免费开源 coding-agent 成本/护栏/会话日志",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "harnessrouter": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:50.461Z",
+    "product": {
+      "key": "harnessrouter",
+      "name": "Harness Router",
+      "date": "2026-09-29",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Jev 驱动的 AI 工具路由决策层（开源）",
+      "description": "Jev 驱动的 AI 工具路由决策层（开源）\n\nagent 路由降本、Coding 工作流",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "omnesis7赞": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:50.758Z",
+    "product": {
+      "key": "omnesis7赞",
+      "name": "Omnesis（7 赞）",
+      "date": "2026-09-29",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "个人数据基底，给 AI agent + 你跨 email/消息/笔记/日历/健康/文件等 40+ 源即时召回",
+      "description": "个人数据基底，给 AI agent + 你跨 email/消息/笔记/日历/健康/文件等 40+ 源即时召回；全部存本地硬件、可加密、云推理默认关；本地可跑 embedding/OCR/转录/agent（node-llama-cpp/whisper.cpp/Apple Vision），也可接 OpenAI 兼容/Anthropic；Privacy Gate 策略（allow/reduce/ask/deny）+ 降敏；CLI/Web/iOS/Android。→ 本地优先+agent 记忆，延续 Omarchy/Resurf/minimi。",
+      "categoryType": "productivity",
+      "deliveryForm": "desktop"
+    }
+  },
+  "aldine4赞": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:50.875Z",
+    "product": {
+      "key": "aldine4赞",
+      "name": "Aldine（4 赞）",
+      "date": "2026-09-29",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "自托管 Overleaf 替代",
+      "description": "自托管 Overleaf 替代；每篇论文=1 个 git repo；Yjs 实时协作、Zotero/OpenAlex/arXiv 导入 BibTeX、TeX Live 沙箱编译（~2s 热重编）、可选 AI 纠错 + Claude MCP 协作；AGPL-3.0；Node/React/TS+Yjs；201 commits，v0.11.0，9-27 仍有提交，活跃；Tobias Rahloff 维护。→ 陈老师强相关：学术 LaTeX 写作、Git 版本、隐私自托管。",
+      "categoryType": "devtools",
+      "deliveryForm": "api"
+    }
+  },
+  "1344赞断层居首": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-04T00:19:50.980Z",
+    "product": {
+      "key": "1344赞断层居首",
+      "name": "#1，344 赞断层居首",
+      "date": "2026-09-29",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Databox 第 10 次发布",
+      "description": "Databox 第 10 次发布；给 AI Analyst（Genie）接 10+ 连接器（HubSpot/Slack/Notion/Linear/Mixpanel 等）+ 任意 MCP server；权限分级（always allow / needs approval / blocked）；可\"基于分析执行动作\"（如频次>5 且转化<1% 自动关广告）。商业 SaaS，Free tier。",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
   }
 }
