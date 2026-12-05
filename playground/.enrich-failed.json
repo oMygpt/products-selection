@@ -1,4 +1,22 @@
 {
+  "20002026": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:39.593Z",
+    "product": {
+      "key": "20002026",
+      "name": "2000–2026",
+      "date": "2026-09-17",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "基于 BLS/CBO/Fed 25 年美国家庭收支 + 净财富交互模型",
+      "description": "基于 BLS/CBO/Fed 25 年美国家庭收支 + 净财富交互模型",
+      "categoryType": "models",
+      "deliveryForm": "api"
+    }
+  },
   "astra读写权重被证伪qwen38本地复现": {
     "attempts": 3,
     "transient": false,
@@ -15,6 +33,186 @@
       "description": "昨日头条「GPT-6 Astra 直接读写 Qwen 权重把 MATH-500 7.9%→48.1%」遭 spaCy 作者 Matthew Honnibal 与 Sean Goedecke 同步拆解：该博客把两类实验混为一谈——(a) 「不借助工具、纯读浮点权重」的小网络识别仅在 17K–172K 参数网络上成立（实验 1/2/4）；(b) 头条那个 Qwen 数学改写（实验 8）实际借助 Python 代码、并让模型跑了最多 50 批练习题，并非「只看权重」。Sean 指出 Qwen 例本质是「人 ML 工程师也会做的代码化分析」。；- 但 Simon Willison 在自家笔记本用 Qwen 3.8 27B（17GB）真复现了「无工具识别小游戏权重」：认出 Pong（1h5m）、Pac-Man（46m）、Breakout（52m），Freeway 失败——耗时数十分钟、且只对极小网络稳健。；「权重空间理解（读小网络）」是真实、可本地复现的；「改写大模型权重修数学」是代码辅助的、非新颖、且被夸大的。模型自我改进/权重空间编程仍是真前沿，但引用商业与自媒体叙事需打折扣——直接对接陈老师「LLM 综述 / 模型演进」关注，建议以拆解后的口径为准。",
       "categoryType": "models",
       "deliveryForm": "api"
+    }
+  },
+  "howstaleisyourai": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:38.889Z",
+    "product": {
+      "key": "howstaleisyourai",
+      "name": "How Stale Is Your AI?",
+      "date": "2026-09-17",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "20 个模型的发布日 vs 训练截止日对照（如 GPT-6 Astra 训练止 4-30、已「没看过世界」139 天）",
+      "description": "20 个模型的发布日 vs 训练截止日对照（如 GPT-6 Astra 训练止 4-30、已「没看过世界」139 天）",
+      "categoryType": "models",
+      "deliveryForm": "api"
+    }
+  },
+  "stalejockpl": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:38.891Z",
+    "product": {
+      "key": "stalejockpl",
+      "name": "stale.jock.pl",
+      "date": "2026-09-17",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "核实：交互页，列 20 个前沿模型的「发布天数」与「训练数据截止日」，并标「已多少天没看过世界」",
+      "description": "核实：交互页，列 20 个前沿模型的「发布天数」与「训练数据截止日」，并标「已多少天没看过世界」。数据来源未明示但口径直观、可逐模型复核；对评估模型时效性/投资标的有直接参考价值。",
+      "categoryType": "models",
+      "deliveryForm": "api"
+    }
+  },
+  "warp": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:38.892Z",
+    "product": {
+      "key": "warp",
+      "name": "Warp",
+      "date": "2026-09-17",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "无依赖 C 推理引擎，消费级硬件跑 DeepSeek-V4.1-Flash（4.86GB RAM / 3.77 tok/s）",
+      "description": "无依赖 C 推理引擎，消费级硬件跑 DeepSeek-V4.1-Flash（4.86GB RAM / 3.77 tok/s）",
+      "categoryType": "devtools",
+      "deliveryForm": "web"
+    }
+  },
+  "musework": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:38.893Z",
+    "product": {
+      "key": "musework",
+      "name": "MuseWork",
+      "date": "2026-09-17",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "核实：把目标/文件/指令变成可交付物（研究、分析、报告/PPT/文档/网页），多步任务可中途纠正、同上下文续作",
+      "description": "核实：把目标/文件/指令变成可交付物（研究、分析、报告/PPT/文档/网页），多步任务可中途纠正、同上下文续作。闭源 SaaS（BetaList 9-16 精选）。与陈老师「研究→交付物」工作流相关。",
+      "categoryType": "productivity",
+      "deliveryForm": "web"
+    }
+  },
+  "gemini3838liveextendedthinking": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:39.604Z",
+    "product": {
+      "key": "gemini3838liveextendedthinking",
+      "name": "Gemini 3.8 & 3.8 Live Extended Thinking",
+      "date": "2026-09-17",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Google 官方最强 Gemini 音频对话模型",
+      "description": "Google 官方最强 Gemini 音频对话模型",
+      "categoryType": "models",
+      "deliveryForm": "api"
+    }
+  },
+  "monid": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:39.706Z",
+    "product": {
+      "key": "monid",
+      "name": "monid",
+      "date": "2026-09-17",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "agent 工具的 OpenRouter 式路由网关，按调用计费",
+      "description": "agent 工具的 OpenRouter 式路由网关，按调用计费",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "chatmannet": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:39.785Z",
+    "product": {
+      "key": "chatmannet",
+      "name": "chat-man.net",
+      "date": "2026-09-17",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "把 WhatsApp 群接入 Claude/任意 MCP 客户端，免费含 MCP server",
+      "description": "把 WhatsApp 群接入 Claude/任意 MCP 客户端，免费含 MCP server",
+      "categoryType": "agent",
+      "deliveryForm": "desktop"
+    }
+  },
+  "tiun": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:40.413Z",
+    "product": {
+      "key": "tiun",
+      "name": "tiun.",
+      "date": "2026-09-16",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "给 AI/SaaS builder 的一站式后端：认证+支付+客户库+分析，一行命令装、MCP 接 agent",
+      "description": "给 AI/SaaS builder 的一站式后端：认证+支付+客户库+分析，一行命令装、MCP 接 agent\n\n- 一个系统管「认证 + 支付（含 Merchant of Record，手续费 2.9%+$0.30）+ 客户数据库 + 分析」，卖点是「无 webhook、无业务同步逻辑」。集成方式是 `npx skills add` + 接 MCP，让 AI agent 直接干脏活（建账、计费、发邮件、开发票）。；- 定价页对比 Stripe/Lemon Squeezy/Merchant of Record 的总费率（约 3.4%–9.6%+）。有开发者证言（Braintonic、moss 创始人）称「MCP 集成开箱即用」。；把上周「agent 进销售/办公」主线补到「计费/后端」底座，是 agent-native 基础设施的又一块；闭源付费，对 solo builder 最快。⚠️ 证言为厂商口径，建议看实测集成成本。",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "tabpfn35": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:40.473Z",
+    "product": {
+      "key": "tabpfn35",
+      "name": "TabPFN-3.5",
+      "date": "2026-09-16",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "Prior Labs 表格基础模型，#1 TabArena，API+MCP+开源",
+      "description": "Prior Labs 表格基础模型，#1 TabArena，API+MCP+开源\n\n- Prior Labs 当日发布：#1 TabArena 与 BeyondArena（142 数据集，含高维/分组/时序/高基数/富文本）；对「ERP/CRM/生产数据不干净」的真实场景提升最大，Plus/Thinking/Fast(alpha, 快 6×) 三档。；- 可用：API（Plus/Fast/Thinking）+ Prior Labs MCP（用 Plus），SAP AI Core / AWS SageMaker 已上；开源 `tabpfn` 包含 base+Fast 权重。9-15 至 9-29 半价。；与陈老师定量宏观（面板/微观数据建模、DSGE 校准、异质性估计）强相关——表格基础模型可零训练做高精度预测+置信区间，适合「 messy 表格」场景；开源权重可本地跑，契合隐私偏好。值得在投研工作流中试。",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "pizzabot": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-05T14:05:40.729Z",
+    "product": {
+      "key": "pizzabot",
+      "name": "Pizza Bot",
+      "date": "2026-09-16",
+      "url": "",
+      "directUrl": null,
+      "githubRepo": null,
+      "tagline": "后台长任务 agent 的本地优先收件箱（Amazon 出品，Apache-2.0）",
+      "description": "后台长任务 agent 的本地优先收件箱（Amazon 出品，Apache-2.0）\n\n- `pizza-bot-app/pizza-bot`：用 DeepAgents/LangGraph 的有状态运行时，长任务完成进 Unread、等决策进 Action；agent 断线/切走仍跑（api-server 保活），支持 cron/webhook 触发、human-in-the-loop 审批、长期记忆、显式授权文件夹（默认无 home 访问）。BYO 模型（Bedrock/Anthropic/Gemini/OpenAI/OpenRouter/Ollama）。Electron+Web+CLI 三端。；把上周「邮件 agent / agent 收件箱」集群（Mailtwine/Robotomail/Token Canopy e2a）补到本地优先 + 后台 agent 编排层；Amazon Apache-2.0 开源，质量与活跃度都高。",
+      "categoryType": "productivity",
+      "deliveryForm": "web"
     }
   }
 }
