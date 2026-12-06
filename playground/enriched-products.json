@@ -853,6 +853,46 @@
     "health": null,
     "quickCommands": []
   },
+  "20002026": {
+    "key": "20002026",
+    "name": "2000–2026",
+    "date": "2026-09-17",
+    "updatedAt": "2026-12-06T08:07:50.620Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "关注美国宏观经济与家庭财富变化的研究者或投资者",
+    "tagline": "基于官方数据的25年美国家庭收支与净财富交互模型",
+    "introduction": "该产品整合了美国劳工统计局（BLS）、国会预算办公室（CBO）及美联储（Fed）长达25年的宏观数据。通过构建家庭收支与净财富的交互模型，可视化展示不同经济周期下美国家庭财务结构的演变趋势。目前主要作为静态数据洞察工具提供，暂无公开代码仓库或API接口。",
+    "caveats": [
+      "缺乏公开的GitHub仓库或技术文档，无法验证底层算法逻辑或进行二次开发",
+      "仅覆盖美国市场数据，且为历史回溯型分析，不具备实时预测功能"
+    ],
+    "alternatives": [
+      "FRED Economic Data",
+      "Our World in Data"
+    ],
+    "scenarios": [],
+    "experienceGuide": [
+      "步骤1：访问产品官网首页，查看默认加载的家庭收支与净财富趋势图表",
+      "步骤2：尝试切换时间轴或数据维度（如收入层级、资产类别），观察不同时期家庭财富构成的变化"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 80,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
   "sutraos": {
     "key": "sutraos",
     "name": "Sutra-OS",
@@ -82945,6 +82985,3805 @@
     ],
     "trustLevel": "仅简报资料",
     "defaultPort": 8000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "toat": {
+    "key": "toat",
+    "name": "Toat",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:31.263Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "希望自动化跨应用任务且注重隐私的极客用户",
+    "tagline": "自带云端安卓手机的AI助手，替你操作App跑腿办事",
+    "introduction": "Toat 是一款具备独立云端安卓手机环境的个人 AI 助手。它通过在专属设备上运行你的日常应用来执行任务，从而避免占用本地设备资源并保护隐私。目前处于有限测试阶段，主打跨应用状态同步与自动化操作。",
+    "caveats": [
+      "目前仅处于 Limited Beta 阶段，访问权限受限且功能可能不稳定",
+      "依赖云端模拟环境，对实时性要求极高或涉及复杂生物识别验证的任务可能无法完成"
+    ],
+    "alternatives": [
+      "Rabbit R1",
+      "Humane AI Pin"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://toat.bot/ 查看是否开放注册入口或申请 Waitlist",
+      "步骤2：若获得资格，尝试配置一个需要跨应用协调的场景（如航班延误后自动通知家人并调整晚餐预订）以测试其代理能力"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://toat.bot/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://toat.bot/assets/brand/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "wacrm": {
+    "key": "wacrm",
+    "name": "wacrm",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:31.590Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要自托管WhatsApp团队协作与营销的中小企业或开发者",
+    "tagline": "基于官方API的开源WhatsApp CRM，支持自托管与无席位费",
+    "introduction": "wacrm 是一个完全开源、可自托管的 WhatsApp 客户关系管理系统。它通过官方 WhatsApp Business API 提供共享收件箱、销售管道、广播消息及无代码自动化功能，数据存储在用户自己的 Supabase 实例中，彻底消除按席位收费的成本。",
+    "caveats": [
+      "必须拥有已验证的 WhatsApp Business API (Cloud API) 账号和 Meta 开发者权限才能连接使用",
+      "部署依赖外部服务（如 Supabase 数据库和 OpenAI/Anthropic API Key），非纯单机运行"
+    ],
+    "alternatives": [
+      "Chatwoot",
+      "Kommo"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆 GitHub 仓库并执行 npm install，配置 .env 文件填入 Supabase URL、Anon Key 及 WhatsApp API 凭证",
+      "步骤2：启动本地开发服务器，登录后台创建第一个联系人标签，并尝试配置一个基于关键词触发的自动回复流程以测试核心功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://wacrm.tech/",
+    "githubRepo": "ArnasDon/wacrm",
+    "stars": "3355",
+    "license": "MIT",
+    "ogImage": "https://wacrm.tech/opengraph-image?23705bdd22f31618",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-04",
+      "daysSincePush": 1,
+      "openIssues": 38,
+      "forks": 7375,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/<your-username>/wacrm.git",
+      "npm install"
+    ]
+  },
+  "microtunboot": {
+    "key": "microtunboot",
+    "name": "microtun-boot",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:32.398Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "嵌入式安全开发者与物联网固件工程师",
+    "tagline": "基于 Rust 的后量子签名 ESP32/Pico 2 安全启动引导程序",
+    "introduction": "microtun-boot 是一个用 Rust 编写的实验性安全启动加载器，兼容 MCUboot 的闪存格式但采用 FN-DSA-512 后量子签名算法。它在每次启动时验证应用镜像，支持多种升级策略（如 swap-using-scratch）及防回滚机制，确保仅执行通过验证的代码。",
+    "caveats": [
+      "处于实验阶段且使用预标准 FIPS 206 草案签名，严禁直接用于生产环境产品",
+      "必须自备特定硬件（ESP32-C3/C5/C6 或 RP2350 Pico 2），无硬件时需配置 QEMU 环境"
+    ],
+    "alternatives": [
+      "MCUboot",
+      "ESP-IDF Secure Boot"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并安装依赖，运行 `gh repo clone microtun/microtun-boot`，随后执行 `python3 -m pip install imgtool` 并确保 Rust 版本 >= 1.95",
+      "步骤2：在无硬件情况下体验核心逻辑，进入 `boards/qemu` 目录阅读 README，运行 `cargo test` 执行主机端测试以验证启动流程逻辑"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/microtun/microtun-boot",
+    "githubRepo": "microtun/microtun-boot",
+    "stars": "58",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/microtun/microtun-boot",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-05",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.7.0",
+        "publishedAt": "2026-12-05"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone microtun/microtun-boot"
+    ]
+  },
+  "furl": {
+    "key": "furl",
+    "name": "Furl",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:32.651Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "需要清理开发环境残留与磁盘空间的 macOS 开发者",
+    "tagline": "专为 Mac 开发者打造的智能磁盘清理与进程管理工具",
+    "introduction": "Furl 是一款基于 SwiftUI 开发的 macOS 原生应用，专注于识别并清理开发环境中常见的缓存、合并后的 Git worktree、孤立的应用数据及遗留的 AI Agent 进程。它通过本地规则引擎结合 Apple 端侧模型（macOS 26+）对文件进行智能分类，提供“移入废纸篓”的安全默认操作，支持无损压缩与可视化空间地图，帮助开发者在不丢失重要数据的前提下释放磁盘空间。",
+    "caveats": [
+      "仅支持 macOS 14 及以上版本，部分高级智能审查功能依赖 macOS 26 及 Apple Intelligence 硬件支持",
+      "作为早期开源项目（Star数较少），在极端复杂的混合开发环境下可能存在误判，建议首次使用时仔细核对清理列表"
+    ],
+    "alternatives": [
+      "CleanMyMac X",
+      "Pearcleaner"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 getfurl.app 或 GitHub Releases 页面下载 Furl.dmg，安装后启动应用并授予必要的文件系统访问权限",
+      "步骤2：在主界面点击 'Scan' 扫描磁盘，重点查看 'Processes & Sessions' 标签页以终止遗留的开发服务器进程，或在 'Smart Review' 中检查被标记为 'Likely Useless' 的安装包和旧日志"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://getfurl.app/",
+    "githubRepo": "punitm0/furl",
+    "stars": "2",
+    "license": "MIT",
+    "ogImage": "https://getfurl.app/og-site.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-05",
+      "daysSincePush": 0,
+      "openIssues": 4,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.5.0",
+        "publishedAt": "2026-12-05"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone punitm0/furl"
+    ]
+  },
+  "scenep10node": {
+    "key": "scenep10node",
+    "name": "Scene.p10node",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:35.762Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "电影爱好者、摄影师及视频创作者",
+    "tagline": "交互式电影镜头技巧手册，含3D模拟演示",
+    "introduction": "Scene 是一个专注于电影摄影技术的在线知识库，收录了超过150种拍摄技巧。它通过3D模拟动画直观展示景别、角度、运镜及灯光等概念，帮助用户理解不同镜头语言在叙事中的实际效果。",
+    "caveats": [
+      "内容以视觉演示为主，缺乏深度理论文本或行业案例拆解",
+      "作为静态知识站点，无社区互动或个性化学习路径功能"
+    ],
+    "alternatives": [
+      "MasterClass",
+      "StudioBinder"
+    ],
+    "scenarios": [
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://scene.p10node.org/ 进入首页",
+      "步骤2：浏览分类目录（如 Shot Sizes 或 Camera Movement），点击任意条目观看3D模拟动画以理解镜头原理"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 80,
+    "directUrl": "https://scene.p10node.org/",
+    "githubRepo": null,
+    "stars": null,
+    "license": "MIT",
+    "ogImage": "https://scene.p10node.org/og.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "clipjack": {
+    "key": "clipjack",
+    "name": "Clipjack",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:35.781Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "GTA VI 游戏主播及短视频内容创作者",
+    "tagline": "专为 GTA VI 直播打造的自动高光剪辑与发布工具",
+    "introduction": "Clipjack 是一款垂直领域的 AI 视频处理服务，允许用户直接粘贴 Twitch、Kick 或 YouTube 的直播链接或上传本地录像。系统通过分析音频响度突变、画面动作剧烈程度及语音内容，自动识别并截取精彩瞬间，生成带有字幕的竖屏短视频片段，支持一键下载或直接调度发布至 YouTube Shorts 和 X 平台。",
+    "caveats": [
+      "目前仅深度适配 GTA VI 场景，对其他游戏或通用视频内容的识别准确率可能未经优化",
+      "免费试用仅限首个流媒体链接，后续使用需订阅付费计划才能解锁批量处理和高级调度功能"
+    ],
+    "alternatives": [
+      "Opus Clip",
+      "Vizard.ai"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 clipjack.gg 官网，注册账号后在首页输入框中粘贴一段 GTA VI 的直播回放链接（Twitch/Kick/YouTube）或上传本地视频文件。",
+      "步骤2：等待系统处理完成后，预览自动生成的竖屏带字幕高光片段，尝试使用聊天指令修改剪辑风格，并测试导出或发布到 YouTube Shorts 的流程。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://clipjack.gg/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://clipjack.gg/opengraph-image?8cefe59d50149998",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "molmo3": {
+    "key": "molmo3",
+    "name": "Molmo 3",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:37.139Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要3D空间理解能力的机器人或AR开发者",
+    "tagline": "具备3D定位与空间推理能力的开源视觉语言模型",
+    "introduction": "Molmo 3 是 Ai2 推出的开源视觉语言模型家族，提供 4B 和 8B 参数版本。它在保留通用图像和视频理解能力的基础上，重点增强了场景几何感知、3D 目标定位及具身推理能力，能够估算物体距离、识别表面方向并跨视角定位点。该模型旨在解决传统 VLM 在机器人导航和增强现实等应用中缺乏深度空间理解的痛点。",
+    "caveats": [
+      "GitHub README 显示核心训练代码尚未完全发布（Code coming soon），目前主要依赖 Hugging Face 权重进行推理",
+      "作为多模态大模型，本地部署对显存要求较高，且缺乏官方在线 Demo，调试门槛相对较高"
+    ],
+    "alternatives": [
+      "Qwen-VL",
+      "LLaVA-OneVision"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Hugging Face 的 allenai/molmo3 集合下载 4B 或 8B 模型权重",
+      "步骤2：使用 transformers 库加载模型，输入包含多个视角的图片，测试其 3D 边界框预测或点定位功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://allenai.org/blog/molmo3",
+    "githubRepo": "allenai/molmo3",
+    "stars": "37",
+    "license": "Apache-2.0",
+    "ogImage": "https://www.datocms-assets.com/64837/1796287726-image4.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-01",
+      "daysSincePush": 4,
+      "openIssues": 1,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "marsell": {
+    "key": "marsell",
+    "name": "Marsell",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:37.568Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "缺乏专职营销团队的一人公司创始人或独立开发者",
+    "tagline": "全自动AI营销与销售代理，从内容创作到买家挖掘一站式解决",
+    "introduction": "Marsell 是一个基于 AI 的营销与销售自动化代理，用户只需提供网站链接，它即可自动规划月度营销策略。系统能生成社交媒体帖子、广告文案及编辑视频，并执行邮件外联以主动寻找潜在客户，实现营销全流程的“自动驾驶”。",
+    "caveats": [
+      "官网加载速度极慢，在普通网络环境下可能需要等待一分钟以上才能进入界面",
+      "核心功能依赖对多平台（Instagram/YouTube等）的深度集成，实际效果高度取决于账号权限配置与行业适配度"
+    ],
+    "alternatives": [
+      "Jasper AI",
+      "Copy.ai"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 getmarsell.com，若页面显示 'Still loading' 请保持耐心等待至少60秒直至界面完全渲染",
+      "步骤2：点击 'Free first look' 按钮，输入你的业务网站 URL，观察其生成的初步营销计划与内容建议"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://getmarsell.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://getmarsell.com/og/home.jpg?v=2",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "ibex": {
+    "key": "ibex",
+    "name": "Ibex",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:40.145Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "追求极致性能的数据工程师与 Polars 用户",
+    "tagline": "基于静态类型 DSL 的高性能列式数据执行引擎",
+    "introduction": "Ibex 是一个实验性的列式 DataFrame 处理引擎，支持将 Polars 惰性查询无缝转换为原生代码执行。它提供静态类型检查、并行解释器及 C++23 转译能力，旨在通过优化执行计划显著提升聚合与连接操作的性能。",
+    "caveats": [
+      "目前处于实验阶段，部分 Join 操作在多核场景下性能可能不及 Polars 原生流式引擎",
+      "Linux 环境依赖特定版本的系统库（如 glibc 2.39+），旧版发行版安装可能失败"
+    ],
+    "alternatives": [
+      "Polars",
+      "DuckDB"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：运行 curl -fsSL https://github.com/bobjansen/Ibex/releases/latest/download/install.sh | sh 安装 Ibex CLI",
+      "步骤2：执行 ibex ui --data-dir . --demo 启动浏览器界面，加载示例数据并尝试编写简单的过滤与聚合查询"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8765,
+    "directUrl": "https://ibexlang.org/polars.html",
+    "githubRepo": "bobjansen/Ibex",
+    "stars": "7",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/bobjansen/Ibex",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-05",
+      "daysSincePush": 0,
+      "openIssues": 1,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.6.0",
+        "publishedAt": "2026-12-05"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://github.com/bobjansen/Ibex/releases/latest/download/install.sh | sh"
+    ]
+  },
+  "cybedefend": {
+    "key": "cybedefend",
+    "name": "CybeDefend",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:40.845Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用AI编码代理且重视代码安全审计的开发者",
+    "tagline": "集成于编码代理的开源应用安全审计大脑",
+    "introduction": "CybeDefend 是一个专为 AI 编码代理设计的安全审计工具，通过一行命令即可在 Cursor、Claude Code 等环境中运行。它结合传统扫描器与 AI 深度分析，自动识别代码漏洞并生成可验证的利用测试用例，提供 SHIP 或 NOT YET 的明确决策建议。作为 Snyk 的开源替代方案，它支持自托管部署，确保数据隐私的同时实现全栈应用安全防护。",
+    "caveats": [
+      "首次运行需下载约 6GB Docker 镜像，对磁盘空间和初始启动时间有较高要求",
+      "依赖本地 Docker 环境及至少 4GB 内存，资源受限的开发机可能无法流畅运行"
+    ],
+    "alternatives": [
+      "Snyk",
+      "Semgrep"
+    ],
+    "scenarios": [
+      "claude-code",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：确保本地已安装 Docker (Compose 2.24.4+) 和 Node.js，然后在终端执行 `npx skills add CybeDefend/cybedefend -g` 完成全局技能安装",
+      "步骤2：在目标代码仓库中打开支持的编码代理（如 Claude Code 或 Cursor），输入 `/cybedefend` 触发自动安全审计，查看生成的漏洞报告与修复建议"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://www.cybedefend.com/en",
+    "githubRepo": "CybeDefend/cybedefend",
+    "stars": "355",
+    "license": "AGPL-3.0",
+    "ogImage": "https://www.cybedefend.com/api/og?locale=en",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-01",
+      "daysSincePush": 4,
+      "openIssues": 4,
+      "forks": 33,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.3",
+        "publishedAt": "2026-12-01"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx skills add CybeDefend/cybedefend -g"
+    ]
+  },
+  "littleguard": {
+    "key": "littleguard",
+    "name": "Little Guard",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:42.665Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "在公共空间运行 AI Agent 的 Mac 用户",
+    "tagline": "Mac 离手即锁并拍照取证，守护本地代理安全",
+    "introduction": "Little Guard 是一款 macOS 原生应用，专为在共享或公共环境中运行自动化任务（如 AI Agent）的用户设计。它通过监听硬件级输入（键盘/触控板），实现“首次物理触碰即锁定”机制，防止软件模拟干扰。一旦触发锁定，系统会自动拍摄现场照片并通过 iPhone/Apple Watch 实时通知用户，提供完整的入侵取证链条。",
+    "caveats": [
+      "仅支持 macOS 平台，且必须配合 iOS/watchOS 设备使用才能接收实时警报和查看取证照片。",
+      "依赖摄像头权限，若 Mac 处于合盖休眠状态或无网络连接时，部分实时功能可能受限（虽支持离线缓存后上传）。"
+    ],
+    "alternatives": [
+      "Kensington Lock",
+      "Prey Anti-Theft"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 .dmg 安装包，安装后授予屏幕录制、摄像头及辅助功能权限。",
+      "步骤2：绑定 iPhone 账号，启动“Guarding”模式，离开电脑并尝试用另一只手轻触键盘，验证是否立即锁屏并在手机端收到带照片的通知。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://littleguard.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://littleguard.io/assets/share/home.jpg?v=055ce9d0",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "posy": {
+    "key": "posy",
+    "name": "posy",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:43.353Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "希望用3D花卉传递情感或进行轻量社交互动的用户",
+    "tagline": "基于花语生成3D盆栽并分享的情感表达工具",
+    "introduction": "posy 是一个允许用户根据心情选择花语、搭配3D花盆并生成可分享链接的在线花园平台。它通过模拟不同时区的光照和访客互动（如蜜蜂、蝴蝶），将静态的花卉礼物转化为动态的情感体验，支持批量发送与个性化定制。",
+    "caveats": [
+      "高级花卉和花盆需要付费购买，免费额度有限制",
+      "依赖较新的浏览器以支持3D渲染，旧设备可能无法显示完整效果"
+    ],
+    "alternatives": [
+      "Gardenia",
+      "Flower.com"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 posy.garden/en，点击“Choose flowers below to start”进入选花界面",
+      "步骤2：选择一个代表心情的关键词，挑选3-4种对应花语的花朵，配置花盆后生成分享链接发送给好友"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 80,
+    "directUrl": "https://posy.garden/en",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://posy.garden/og/christmas.jpg?v=1796543073",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "d20bench": {
+    "key": "d20bench",
+    "name": "D20 Bench",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:45.407Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "关注LLM逻辑推理与角色扮演能力的开发者及TRPG爱好者",
+    "tagline": "基于代码判分的LLM龙与地下城主持人能力基准测试平台",
+    "introduction": "D20 Bench 是一个独立的 AI 游戏主持人（GM）评估基准，通过让大语言模型运行真实的 D20 Adventures 5E 引擎来测试其表现。它摒弃了传统的 LLM-as-a-Judge 模式，完全依靠代码逻辑对叙事、战斗规则、法术施放及边界判断进行客观评分，提供多维度的性能对比数据。",
+    "caveats": [
+      "仅展示评测结果与分析图表，不提供直接在线游玩或 API 调用功能",
+      "评测维度高度依赖特定的 5E 规则引擎实现，可能无法完全泛化到其他 RPG 系统"
+    ],
+    "alternatives": [
+      "Chatbot Arena",
+      "Hugging Face Open LLM Leaderboard"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 d20bench.com 首页，查看 GM Intelligence、Time per Task 和 Cost per Task 的散点图，寻找性价比最高的模型组合",
+      "步骤2：点击 'See Every Test' 或按类别（如 Combat & Space）筛选，深入查看特定模型在复杂战术判定或拒绝越界行为上的具体得分案例"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://d20bench.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://d20bench.com/images/share.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "zeropulpai": {
+    "key": "zeropulpai",
+    "name": "ZeroPulp.ai",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:46.641Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速搭建审批流与合规流程的非技术业务人员",
+    "tagline": "用自然语言描述流程，即刻生成可运行的无代码工作流应用",
+    "introduction": "ZeroPulp.ai 是一款面向企业运营与合规场景的 AI 驱动无代码平台。用户只需通过纯文本描述业务流程（如采购审批、员工入职），系统即可自动解析逻辑并生成包含路由规则、并行任务及状态追踪的可运行 Web 应用，无需编写代码或维护基础设施。",
+    "caveats": [
+      "复杂条件分支或高度定制化的 UI 交互可能超出自然语言描述的边界，需后续手动调整",
+      "作为垂直 SaaS 产品，深度集成特定 ERP/CRM 系统的能力取决于其连接器生态的成熟度"
+    ],
+    "alternatives": [
+      "Zapier Interfaces",
+      "Retool",
+      "Airtable Automations"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网点击 'Get Started' 注册账号，进入仪表盘后选择 'Create New Workflow'",
+      "步骤2：在输入框中尝试输入一个具体场景，例如“创建一个金额超过5000美元需财务总监审批的采购申请流程”，观察生成的表单结构与审批节点"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.zeropulp.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "blinkread": {
+    "key": "blinkread",
+    "name": "BlinkRead",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:47.152Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "厌倦标题党、希望快速提取文章核心结论的读者",
+    "tagline": "一键解析长文，秒级获取文末关键答案",
+    "introduction": "BlinkRead 是一款专注于提升阅读效率的在线工具，旨在解决“标题党”文章信息密度低的问题。它通过自动化摘要技术，快速定位并提取长篇文章末尾的核心结论或关键信息，帮助用户在数秒内完成对内容的价值判断。",
+    "caveats": [
+      "依赖底层大模型或算法的准确性，对于逻辑复杂或非标准结构的长文可能提取失败或产生幻觉",
+      "目前缺乏公开的技术文档和API接口，无法集成到个人工作流中"
+    ],
+    "alternatives": [
+      "Summarize.tech",
+      "Glasp",
+      "Perplexity"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 BlinkRead 官网首页，找到链接输入框",
+      "步骤2：粘贴一篇典型的“标题党”或长篇新闻/博客文章的 URL，点击解析按钮查看生成的摘要结果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://www.producthunt.com/products/blinkread-2",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "arewepostquantumcom": {
+    "key": "arewepostquantumcom",
+    "name": "arewepostquantum.com",
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T08:07:47.851Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "网站运维、安全工程师及关注TLS合规的技术人员",
+    "tagline": "输入域名即可检测网站是否支持后量子TLS密钥交换",
+    "introduction": "该工具通过模拟现代浏览器（如Chrome/Firefox）发起的TLS握手，检测目标服务器是否协商使用了X25519MLKEM768等后量子密钥交换算法。它提供详细的兼容性报告，包括支持的ML-KEM组、TLS版本要求及加密套件选择，帮助管理员评估站点在抗量子计算攻击方面的就绪状态。",
+    "caveats": [
+      "仅检测TLS握手阶段的密钥交换算法，不验证应用层数据加密或证书链的后量子安全性",
+      "对于使用CDN（如Cloudflare）的站点，结果反映的是边缘节点配置，需确保源站也具备相应能力"
+    ],
+    "alternatives": [
+      "SSL Labs (Qualys)",
+      "Mozilla Observatory"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://arewepostquantum.com/ ，在首页输入框中填入任意公开网站的域名（如 github.com）。",
+      "步骤2：点击检查按钮，查看生成的报告，重点关注“Key Exchange”部分是否显示为 post-quantum ready，并对比不同行业（如银行、AI公司）的采用率数据。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://arewepostquantum.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://arewepostquantum.com/_og/d/c_PostQuantum,s_3qVk5vAFD9tWH4IR.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "howstaleisyourai": {
+    "key": "howstaleisyourai",
+    "name": "How Stale Is Your AI?",
+    "date": "2026-09-17",
+    "updatedAt": "2026-12-06T08:07:51.161Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "关注AI模型时效性与数据新鲜度的开发者及研究人员",
+    "tagline": "直观展示主流AI模型训练截止日与当前时间差的数据可视化工具",
+    "introduction": "该工具通过可视化图表对比20个主流大语言模型的发布日期与训练数据截止日期，量化模型知识的滞后天数。它帮助开发者快速评估不同模型在获取最新信息方面的能力差异，为选择适合实时场景的模型提供数据支持。",
+    "caveats": [
+      "数据依赖人工维护或公开文档，若厂商未披露确切训练截止日则存在估算误差",
+      "仅反映静态知识边界，无法体现模型通过联网插件获取实时信息的动态能力"
+    ],
+    "alternatives": [
+      "LLM Arena Leaderboard",
+      "Hugging Face Model Hub"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问产品官网首页，查看默认展示的模型对照仪表盘",
+      "步骤2：筛选特定模型（如GPT-4o或Claude 3.5），观察其“陈旧度”数值并对比其他模型以理解知识滞后影响"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 80,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "warp": {
+    "key": "warp",
+    "name": "Warp",
+    "date": "2026-09-17",
+    "updatedAt": "2026-12-06T08:07:51.989Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "关注端侧推理性能与资源占用的开发者",
+    "tagline": "基于纯 C 实现的轻量级大模型本地推理引擎",
+    "introduction": "Warp 是一个无外部依赖的纯 C 语言推理引擎，专为在消费级硬件上运行大型语言模型设计。它通过极致的内存优化和底层计算加速，实现了低 RAM 占用下的稳定 token 生成能力。",
+    "caveats": [
+      "缺乏官方文档与 GitHub 仓库信息，社区支持与维护状态不明",
+      "纯 C 实现可能意味着缺少高级量化或并行优化特性，吞吐量受限"
+    ],
+    "alternatives": [
+      "llama.cpp",
+      "Ollama"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：由于未提供具体源码链接，需自行搜索 'Warp C inference engine' 或相关 GitHub 仓库获取源代码",
+      "步骤2：使用 gcc/clang 编译源码并加载 DeepSeek-V4.1-Flash 模型文件进行基准测试"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "stalejockpl": {
+    "key": "stalejockpl",
+    "name": "stale.jock.pl",
+    "date": "2026-09-17",
+    "updatedAt": "2026-12-06T08:07:52.421Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "AI从业者、投资者及关注模型时效性的研究人员",
+    "tagline": "可视化展示前沿大模型的发布天数与数据截止日，直观评估模型新鲜度。",
+    "introduction": "stale.jock.pl 是一个极简的交互式信息仪表盘，专门追踪并展示约20个主流前沿AI模型的发布时间与训练数据截止日期。它通过计算“已多少天没看过世界”这一指标，将抽象的数据时效性转化为直观的视觉对比，帮助用户快速判断不同模型的知识覆盖范围与潜在滞后风险。",
+    "caveats": [
+      "数据来源未公开具体API或抓取逻辑，需人工复核准确性",
+      "仅收录头部模型，长尾或垂直领域模型可能缺失"
+    ],
+    "alternatives": [
+      "Hugging Face Leaderboards",
+      "Artificial Analysis"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：直接在浏览器中访问 stale.jock.pl 域名（若无法直接访问，可尝试搜索该名称查看镜像或存档）",
+      "步骤2：观察列表中各模型的“Staleness”数值，对比你当前使用的模型是否处于数据更新的高频区间"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 80,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "musework": {
+    "key": "musework",
+    "name": "MuseWork",
+    "date": "2026-09-17",
+    "updatedAt": "2026-12-06T08:07:55.290Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "需要快速生成报告、PPT或文档的研究人员与职场人士",
+    "tagline": "将目标与指令转化为可交付的多步任务智能体",
+    "introduction": "MuseWork 是一款闭源 SaaS 产品，旨在通过 AI Agent 技术将用户的目标、文件或指令直接转化为研究分析、报告、PPT、文档及网页等最终交付物。其核心机制支持多步任务的连续执行，允许用户在过程中进行中途纠正，并能在同一上下文中续作，以确保持续性和准确性。",
+    "caveats": [
+      "目前处于 Beta 阶段，功能稳定性与交付质量可能随版本迭代波动",
+      "作为闭源 SaaS，数据隐私政策及具体计费细节需查阅官网最新条款"
+    ],
+    "alternatives": [
+      "Gamma",
+      "Perplexity Labs"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 MuseWork 官方网站，注册账号并进入工作台界面",
+      "步骤2：输入一个明确的研究目标或上传参考文件，尝试让系统生成一份包含 PPT 大纲和初步分析报告的复合交付物，并在生成过程中测试“中途纠正”功能"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "monid": {
+    "key": "monid",
+    "name": "monid",
+    "date": "2026-09-17",
+    "updatedAt": "2026-12-06T08:07:56.230Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 5,
+    "targetAudience": "需要统一路由多LLM的Agent开发者",
+    "tagline": "面向Agent工具的OpenRouter式智能路由网关",
+    "introduction": "monid 旨在为 AI Agent 提供类似 OpenRouter 的统一接入层，通过智能路由机制将请求分发至最优的大语言模型后端。它支持按调用量计费，帮助开发者屏蔽底层模型差异，实现高可用、低成本的 Agent 推理服务。",
+    "caveats": [
+      "目前缺乏公开文档与 GitHub 仓库，技术透明度与社区支持存疑",
+      "作为新兴路由网关，其稳定性、延迟表现及实际计费规则尚未经验证"
+    ],
+    "alternatives": [
+      "OpenRouter",
+      "LiteLLM"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 monid 官方网站或联系团队获取 API Key 及接入文档（当前公开信息极少）",
+      "步骤2：在本地 Agent 项目中配置 base_url 指向 monid 网关，测试不同模型的自动路由效果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "gemini3838liveextendedthinking": {
+    "key": "gemini3838liveextendedthinking",
+    "name": "Gemini 3.8 & 3.8 Live Extended Thinking",
+    "date": "2026-09-17",
+    "updatedAt": "2026-12-06T08:07:57.010Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 10,
+    "targetAudience": "需要集成高级语音交互能力的开发者与企业",
+    "tagline": "Google 推出的具备扩展思维能力的实时音频对话大模型",
+    "introduction": "Gemini 3.8 & 3.8 Live Extended Thinking 是 Google 最新一代专注于低延迟、高保真实时语音交互的大语言模型。该版本引入了“扩展思维”机制，允许模型在生成回复前进行更深层次的逻辑推理与上下文分析，显著提升了复杂对话场景下的准确性与自然度。目前主要通过 Google Cloud Vertex AI 或 Gemini API 提供访问，支持流式音频输入输出。",
+    "caveats": [
+      "目前无公开免费试用额度，需绑定信用卡并通过 Google Cloud 平台申请 API Key 方可调用",
+      "实时音频处理对网络带宽和服务器端点位置敏感，非官方推荐区域可能存在较高延迟"
+    ],
+    "alternatives": [
+      "OpenAI GPT-4o Realtime",
+      "Anthropic Claude Voice (Beta)"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：注册并登录 Google Cloud Console，启用 Generative Language API 并创建项目以获取 API Key",
+      "步骤2：使用 Python SDK 或 REST API 发送包含音频流的请求，测试 'Live' 模式下的即时响应与 'Extended Thinking' 带来的逻辑深度差异"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "chatmannet": {
+    "key": "chatmannet",
+    "name": "chat-man.net",
+    "date": "2026-09-17",
+    "updatedAt": "2026-12-06T08:07:57.476Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 10,
+    "targetAudience": "希望将 WhatsApp 群聊接入 AI Agent 的开发者",
+    "tagline": "连接 WhatsApp 与 MCP 客户端的桥梁服务",
+    "introduction": "chat-man.net 提供基于 Model Context Protocol (MCP) 的服务端，旨在将 WhatsApp 群组消息流标准化并接入 Claude 或其他支持 MCP 的 AI 客户端。它充当中间件角色，允许用户通过简单的配置实现即时通讯工具与大语言模型的交互，无需自行搭建复杂的桥接基础设施。",
+    "caveats": [
+      "依赖第三方 WhatsApp API 稳定性，可能存在封号或消息延迟风险",
+      "缺乏公开 GitHub 仓库和详细文档，长期维护性和安全性存疑"
+    ],
+    "alternatives": [
+      "whatsapp-mcp-server",
+      "n8n"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 chat-man.net 官网获取 MCP Server 的连接地址及必要的 API Key 或配对码",
+      "步骤2：在 Claude Desktop 或其他 MCP 客户端的配置文件中添加该 Server URL，测试向绑定的 WhatsApp 群发送指令并接收回复"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "tiun": {
+    "key": "tiun",
+    "name": "tiun.",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:07:59.284Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 15,
+    "targetAudience": "需要快速集成后端与计费的 AI/SaaS 独立开发者",
+    "tagline": "面向 AI Agent 的一站式 SaaS 后端基础设施",
+    "introduction": "tiun. 为 AI 和 SaaS 构建者提供集认证、支付（含 Merchant of Record）、客户数据库与分析于一体的后端服务。其核心特性是通过 MCP (Model Context Protocol) 协议，允许 AI Agent 直接执行建账、计费、发邮件等后端操作，旨在消除传统开发中的 Webhook 配置和业务逻辑同步成本。",
+    "caveats": [
+      "闭源且依赖特定 MCP 生态，若不使用兼容的 AI Agent 框架则集成价值大幅降低",
+      "Merchant of Record 模式虽简化税务合规，但总费率可能高于直接使用 Stripe 等纯支付网关"
+    ],
+    "alternatives": [
+      "Supabase",
+      "Lemon Squeezy",
+      "Clerk"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 tiun. 官网注册账号并获取 API Key 或安装 `npx skills add` 相关 CLI 工具",
+      "步骤2：在支持 MCP 的 AI Agent 环境中配置 tiun. 服务器，尝试让 Agent 自动创建一个测试用户并模拟一次支付流程以验证无代码集成效果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "bough": {
+    "key": "bough",
+    "name": "Bough",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:02.186Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "偏好代码编排而非逐次调用的终端开发者",
+    "tagline": "通过生成可执行JS程序批量处理任务的终端编码代理",
+    "introduction": "Bough 是一个终端编码代理，其核心机制是让模型生成完整的 JavaScript 程序块而非逐个调用工具。这些程序内部封装了 view、patch 和 bash 等函数，支持批量操作与逻辑分支。它兼容 Claude Code 的约定（如 AGENTS.md），但采用插件化架构，所有功能均通过 bough.yml 配置并支持热重载。",
+    "caveats": [
+      "需要用户自行配置 API Key (BYO Key)，且对模型生成完整可执行代码的能力有较高依赖",
+      "作为单人维护的早期版本 (v0.2.x)，生态稳定性与文档完善度可能不及成熟商业产品"
+    ],
+    "alternatives": [
+      "Claude Code",
+      "Aider"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：从 GitHub 仓库下载单二进制文件，并在本地创建 bough.yml 配置文件以设置 API Key 和插件路径",
+      "步骤2：在终端启动 Bough，尝试让模型编写一个包含多个文件修改和命令执行的 JS 脚本，观察其批量执行效果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": "Apache-2.0",
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "tabpfn35": {
+    "key": "tabpfn35",
+    "name": "TabPFN-3.5",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:02.468Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 5,
+    "targetAudience": "需要处理复杂表格数据预测的量化研究员与数据科学家",
+    "tagline": "Prior Labs 推出的高性能表格基础模型，支持 API 调用与开源权重本地部署",
+    "introduction": "TabPFN-3.5 是 Prior Labs 发布的最新表格基础模型，在 TabArena 基准测试中排名第一。它通过预训练机制实现零样本学习，无需传统训练即可对结构化数据进行高精度预测并输出置信区间。产品提供 Plus、Thinking 和 Fast 三种推理档位，并支持通过 API、MCP 协议或 SAP/AWS 云平台集成使用。",
+    "caveats": [
+      "API 服务为商业付费模式，且当前处于限时半价促销期，长期成本需评估",
+      "开源版本仅包含 base 和 Fast 权重，最高性能的 Plus/Thinking 模型可能无法完全本地复现"
+    ],
+    "alternatives": [
+      "AutoGluon",
+      "XGBoost"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Prior Labs 官网注册账号并获取 API Key，或从 GitHub 下载 tabpfn 开源库以体验本地 Fast 模型",
+      "步骤2：准备一份包含缺失值或高维特征的 CSV 表格数据，调用 API 进行分类或回归预测，对比其与传统机器学习模型的准确率及置信度输出"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 8000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "pizzabot": {
+    "key": "pizzabot",
+    "name": "Pizza Bot",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:02.585Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要后台异步运行长任务并集中管理审批的开发者或团队",
+    "tagline": "Amazon出品的本地优先AI Agent收件箱，支持断线续跑与人工审批",
+    "introduction": "Pizza Bot 是一个基于 DeepAgents/LangGraph 构建的本地优先 AI Agent 运行时，专为处理长时间运行的后台任务设计。它通过 Unread（已完成）和 Action（待决策）两个队列直观展示任务状态，支持 Cron/Webhook 触发及 Human-in-the-loop 审批机制。用户可自带模型提供商（如 Bedrock、OpenAI、Ollama 等），并通过 Electron 桌面端、Web 端或 CLI 统一管理跨会话的 Agent 活动。",
+    "caveats": [
+      "必须保持 api-server 进程在后台持续运行，否则长任务会中断；需自行配置 BYO 模型 API Key。",
+      "默认无 Home 目录访问权限，需手动在设置中显式授权特定文件夹才能进行文件操作。"
+    ],
+    "alternatives": [
+      "AutoGen Studio",
+      "LangGraph Platform"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：从 GitHub Releases 页面下载对应平台的安装包（macOS .dmg / Windows .exe / Linux .deb/.rpm）并完成安装。",
+      "步骤2：启动应用后进入 Settings > Model Providers 配置至少一个模型 API Key（如 OpenAI 或本地 Ollama），然后创建一个定时任务或即时指令，观察其在 Unread/Action 队列中的流转。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/pizza-bot-app/pizza-bot/releases",
+    "githubRepo": "pizza-bot-app/pizza-bot",
+    "stars": "580",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/pizza-bot-app/pizza-bot",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-06",
+      "daysSincePush": 0,
+      "openIssues": 32,
+      "forks": 70,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.4.0",
+        "publishedAt": "2026-11-26"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install"
+    ]
+  },
+  "ordewell": {
+    "key": "ordewell",
+    "name": "Ordewell",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:05.747Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要并行调度多AI编码代理并验证结果的开发者",
+    "tagline": "将目标转化为依赖感知、可编辑且经证据验证的并行任务计划",
+    "introduction": "Ordewell 是一个开源编排层，能将单一开发目标拆解为带有依赖关系、指定模型与执行模式的强类型任务计划。它支持并行调用 Claude Code、Codex 等多种编码代理在独立 Git Worktree 中执行任务，并通过 VerdictEngine 基于输出标记或脚本退出码等客观证据自动验证完成状态，最终由用户审查合并代码。",
+    "caveats": [
+      "必须预先安装并登录至少一个支持的编码代理（如 Claude Code）或配置有效的 Provider API Key，否则无法执行实际任务。",
+      "验证机制严格依赖“唯一完成标记”或脚本退出码，若代理未按规范输出标记可能导致任务误判为失败或未完成。"
+    ],
+    "alternatives": [
+      "Panel",
+      "Bough"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载桌面版应用，或在终端运行 `curl -fsSL https://ordewell.ai/install.sh | sh` 安装 CLI/TUI 版本；若无代理环境，可先运行 `npx ordewell demo` 体验模拟流程。",
+      "步骤2：打开项目后输入一个具体开发目标（如“重构登录模块”），查看生成的依赖图计划，尝试修改某个任务的 Runner 或 Model，然后启动并行执行并观察各分支的验证结果。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://ordewell.ai",
+    "githubRepo": "ordewell/ordewell",
+    "stars": "219",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/ordewell/ordewell",
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-06",
+      "daysSincePush": 0,
+      "openIssues": 15,
+      "forks": 21,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.15.8",
+        "publishedAt": "2026-12-06"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://raw.githubusercontent.com/ordewell/ordewell/main/scripts/install/desktop.sh | sh",
+      "curl -fsSL https://ordewell.ai/install.sh | sh -s -- --desktop"
+    ]
+  },
+  "panel": {
+    "key": "panel",
+    "name": "Panel",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:06.167Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要 AI 辅助文献阅读与笔记的研究人员及学生",
+    "tagline": "AI 驱动的研究者工作台，支持动态构建 PDF 与笔记本面板",
+    "introduction": "Panel 是一款面向学术研究的桌面端工作台，集成聊天、文件管理、PDF 阅读及 Jupyter 笔记本功能。其核心特性在于允许 AI Agent 根据任务需求动态创建自定义面板（Pane），以展示内置视图无法呈现的内容，实现人类与 Agent 协同的研究工作流。",
+    "caveats": [
+      "目前处于早期 Tester 阶段，稳定性不足且缺乏官方文档支持",
+      "数据存储在本地 SQLite 数据库，迁移或备份需手动处理"
+    ],
+    "alternatives": [
+      "NotebookLM",
+      "Obsidian with Copilot"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：从 GitHub 仓库 greentfrapp/panel 克隆代码并配置本地开发环境进行编译安装",
+      "步骤2：导入一篇 PDF 文献，尝试通过对话指令让 Agent 生成一个包含特定分析结果的新面板"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": "MIT",
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "voiskey": {
+    "key": "voiskey",
+    "name": "Voiskey",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:06.429Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速生成多语境文本的创作者与开发者",
+    "tagline": "AI语音输入工具，将粗糙想法重塑为适配受众的高质量文字",
+    "introduction": "Voiskey是一款跨平台AI语音输入应用，核心功能并非传统听写，而是基于语境对语音内容进行智能重写。它支持100多种语言，能根据目标受众（如朋友、同事或AI）自动调整语气和格式，并可将语音直接转化为包含文件路径或命令的技术化Prompt。",
+    "caveats": [
+      "闭源云端服务，敏感或机密内容存在隐私泄露风险",
+      "官方宣称的5倍打字速度及效果优化主要基于厂商自测数据"
+    ],
+    "alternatives": [
+      "Wispr Flow",
+      "Superwhisper"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载对应操作系统（macOS/Win/iOS/Android）的客户端并注册账号",
+      "步骤2：在任意文本框激活语音输入，尝试用口语描述一个复杂需求，观察其如何根据预设受众风格重构文字"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "peekpaste": {
+    "key": "peekpaste",
+    "name": "PeekPaste",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:06.837Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "一次性买断",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "注重隐私且使用 Mac 的开发者或效率工具用户",
+    "tagline": "Mac 原生本地剪贴板管理器，支持边缘唤出与离线 OCR",
+    "introduction": "PeekPaste 是一款专为 macOS 设计的原生剪贴板管理工具，通过屏幕边缘手势快速唤出历史记录。它支持文本、代码、图片及文件的统一管理，并内置设备端 OCR 功能以实现截图文字搜索。所有数据处理均在本地完成，无云端同步或遥测，确保用户隐私安全。",
+    "caveats": [
+      "仅支持 macOS 平台，且针对 Apple Silicon 芯片进行了原生优化，Intel 芯片兼容性可能受限",
+      "提供 7 天免费试用，后续需一次性付费 $6.99 解锁完整功能，非完全免费开源"
+    ],
+    "alternatives": [
+      "Maccy",
+      "Paste"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 PeekPaste 安装包并完成安装，授予必要的辅助功能权限以启用边缘唤出手势",
+      "步骤2：复制一段包含文字的截图，尝试从屏幕边缘滑出面板，验证本地 OCR 是否能识别并搜索其中的文本内容"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "narrative": {
+    "key": "narrative",
+    "name": "Narrative",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:10.107Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速产出短视频的创作者与营销人员",
+    "tagline": "AI驱动的视频编辑器，支持自然语言剪辑与迭代",
+    "introduction": "Narrative 是一款 AI-first 视频编辑工具，允许用户通过上传素材后使用自然语言描述来生成和修改视频。它内置了转写、字幕、图形及音乐功能，同时保留传统时间线供用户进行精细调整，旨在平衡自动化效率与人工控制力。",
+    "caveats": [
+      "目前缺乏公开的官网入口或 GitHub 仓库，产品可能处于内测阶段或已停止维护，访问稳定性存疑。",
+      "作为云 SaaS 服务，处理高清长视频时可能受限于网络带宽及云端算力排队时间，且存在数据隐私顾虑。"
+    ],
+    "alternatives": [
+      "Descript",
+      "Runway ML"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：由于未提供直达链接，建议搜索 'Narrative AI video editor' 寻找官方邀请码或最新域名入口。",
+      "步骤2：尝试上传一段原始视频素材，输入类似“剪出最精彩的15秒并添加标题”的自然语言指令，观察 AI 生成的初稿及后续聊天迭代效果。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "goai": {
+    "key": "goai",
+    "name": "Go.AI",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:10.507Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": null,
+    "targetAudience": "受强监管行业（金融/医疗）的IT合规负责人",
+    "tagline": "面向强监管行业的本地化AI基础设施与合规治理平台",
+    "introduction": "Go.AI 提供包含专用硬件、操作系统及治理模块的一体化本地部署方案，旨在满足银行、保险和医疗行业的严格数据隐私要求。其核心机制通过不可变审计日志和内部索引检索技术，确保数据不出域并符合 SOC2、HIPAA 等合规标准。",
+    "caveats": [
+      "宣称的99.5%校验准确率及24小时部署时效仅为厂商自测数据，缺乏第三方独立验证",
+      "高度依赖专有硬件（Go1），无法在通用服务器或云环境中灵活迁移"
+    ],
+    "alternatives": [
+      "NVIDIA AI Enterprise",
+      "Databricks Private Cloud"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：联系官方销售团队获取企业级试用资格及硬件兼容性评估报告",
+      "步骤2：在隔离测试环境中部署 Go.OS 镜像，模拟敏感数据入库并检查审计日志完整性"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 8443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "vestra": {
+    "key": "vestra",
+    "name": "Vestra",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:10.612Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要自动化执行复杂办公任务的企业用户或开发者",
+    "tagline": "自主规划并执行真实办公任务的 AI Agent 平台",
+    "introduction": "Vestra 是一个闭源 SaaS 形式的 AI Agent 办公室，核心能力在于让智能体自主规划步骤、浏览互联网、运行代码及操作文件。它深度集成 Gmail、Sheets、Notion 和 Slack 等主流办公工具，旨在交付最终工作成果而非仅进行对话交互，支持一次性任务触发或定时自动执行。",
+    "caveats": [
+      "采用按用量付费模式，若任务涉及大量网页浏览或代码执行，成本可能不透明且难以预估",
+      "作为闭源 SaaS 产品，缺乏 GitHub 开源社区支持，数据隐私与安全性完全依赖厂商承诺"
+    ],
+    "alternatives": [
+      "Axari",
+      "Naoma"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网注册账号，尝试使用优惠券 OFFICE 获取初始 500 token 额度",
+      "步骤2：创建一个包含多步操作的复杂任务（如‘搜索最新行业报告并整理进 Notion’），观察 Agent 的实时进度面板与最终交付物"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "obri": {
+    "key": "obri",
+    "name": "OBRI",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:10.824Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "独立教师、网课讲师及小型课程工作室主理人",
+    "tagline": "专为独立教育者打造的一站式教务管理SaaS平台",
+    "introduction": "OBRI 是一款面向独立教师和小微教育机构的垂直领域 SaaS 工具，核心功能涵盖学生档案管理、智能排课、作业收集与批改、以及财务收款追踪。它通过集成 Google Calendar 同步和自动化提醒机制，帮助教育者将分散的教学行政流程集中化，提升运营效率并优化家长沟通体验。",
+    "caveats": [
+      "非 AI 驱动工具，无法自动生成教学内容或辅助备课，仅解决行政与管理痛点",
+      "作为垂直 SaaS，深度定制能力可能弱于通用型项目管理软件，且依赖网络环境"
+    ],
+    "alternatives": [
+      "Teachworks",
+      "My Music Staff"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 OBRI 官网注册账号，完成基础资料填写以进入控制台",
+      "步骤2：尝试创建一个测试学生档案，设置一次模拟课程并关联 Google Calendar 查看同步效果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "giraffe": {
+    "key": "giraffe",
+    "name": "Giraffe",
+    "date": "2026-09-16",
+    "updatedAt": "2026-12-06T08:08:14.536Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "熟悉 F# 且基于 ASP.NET Core 开发的后端工程师",
+    "tagline": "基于 ASP.NET Core 的 F# 函数式微 Web 框架",
+    "introduction": "Giraffe 是一个专为 F# 设计的函数式微 Web 框架，深度集成于 ASP.NET Core 管道中。它通过 HttpHandler 组合模式提供类似 Suave 的开发体验，同时复用微软生态的基础设施，旨在为 F# 开发者提供轻量、类型安全且高性能的 Web 应用构建能力。",
+    "caveats": [
+      "强依赖 F# 语言特性，对仅熟悉 C# 或主流语言的开发者学习曲线陡峭",
+      "作为微框架而非独立服务器，必须配合 ASP.NET Core 运行时使用，无法像 NancyFx 那样独立部署"
+    ],
+    "alternatives": [
+      "Suave",
+      "Falco"
+    ],
+    "scenarios": [],
+    "experienceGuide": [
+      "步骤1：确保已安装 .NET SDK，运行 `dotnet new install \"giraffe-template::*\"` 安装项目模板",
+      "步骤2：执行 `dotnet new giraffe` 创建新项目，运行 `dotnet run` 启动服务并访问默认端口查看 Hello World 页面"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 5000,
+    "directUrl": "https://giraffe.wiki",
+    "githubRepo": "giraffe-fsharp/Giraffe",
+    "stars": "2258",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/giraffe-fsharp/Giraffe",
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-11-23",
+      "daysSincePush": 12,
+      "openIssues": 49,
+      "forks": 269,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v8.4.0",
+        "publishedAt": "2026-11-12"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "ozbrain": {
+    "key": "ozbrain",
+    "name": "OzBrain",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:15.284Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要多 Agent 或团队共享上下文的开发者与创作者",
+    "tagline": "面向 AI Agent 的协作知识库，支持跨智能体读写与版本控制",
+    "introduction": "OzBrain 是一个基于 Supabase 构建的 Agent 原生知识库，允许不同 AI Agent 及人类队友通过 MCP 协议共享同一“大脑”。它采用类似 Git 的 stage/promote 机制解决并发写冲突，并保留决策日志以追踪变更历史。数据加密存储且不用于模型训练，支持随时导出为 Markdown 格式以确保用户拥有数据主权。",
+    "caveats": [
+      "目前处于 Alpha 阶段，核心维护循环尚未完全稳定，可能存在功能缺失或 Bug。",
+      "缺乏细粒度的项目级或人级访问控制隔离，敏感数据（如 HR 草稿）与研究笔记混存存在泄露风险。"
+    ],
+    "alternatives": [
+      "Notion AI",
+      "Obsidian + Git"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 OzBrain 官网注册账号，创建一个新的 Brain 实例。",
+      "步骤2：配置你的 AI Agent（如 Claude Code 或自定义脚本）通过 MCP 接口连接该 Brain，尝试写入一条笔记并让另一个 Agent 读取以验证同步效果。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "nariqwen3ttsqwen3asr": {
+    "key": "nariqwen3ttsqwen3asr",
+    "name": "Nari Qwen3-TTS / Qwen3-ASR",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:15.285Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要低延迟多语语音交互或内容生成的开发者",
+    "tagline": "基于 Qwen3 架构的低延迟高并发语音合成与识别 API",
+    "introduction": "Nari Labs 提供基于 Qwen3-1.7B 架构的 TTS（文本转语音）和 ASR（自动语音识别）API 服务，主打极低的首字生成延迟（TTFA <50ms）和高性价比。该服务目前处于公开测试阶段，支持通过 API 调用实现快速的多语言语音交互和内容生成，适合对实时性要求较高的应用场景。",
+    "caveats": [
+      "目前处于 Free Public Beta 阶段，API 稳定性、速率限制及未来正式定价策略尚未完全确定，不建议直接用于生产环境核心链路。",
+      "官方宣称的延迟优势与成本对比主要基于特定基准测试快照，实际表现可能受网络状况、并发量及输入文本复杂度影响，需自行实测验证。"
+    ],
+    "alternatives": [
+      "ElevenLabs",
+      "Azure Speech Service"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Nari Labs 官网注册账号并申请 API Key，查阅最新的 API 文档以获取端点地址和参数格式。",
+      "步骤2：使用 curl 或 Python requests 库发送简单的文本字符串至 TTS 接口，测量首字节返回时间（TTFB）以验证其低延迟特性；随后上传一段音频至 ASR 接口测试识别准确率。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "juggler": {
+    "key": "juggler",
+    "name": "Juggler",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:16.827Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "希望可视化监控与干预 AI 编码代理的高级开发者",
+    "tagline": "基于树状会话结构的可视化 AI 编码代理工作台",
+    "introduction": "Juggler 是一款本地优先的 AI 编码代理运行时，采用 Finder 式分栏 UI 将对话、工具调用和上下文结构完全可视化。它支持任意节点分支、回溯及原始 JSON 编辑，并通过持久化数据库确保会话在崩溃或换设备后可恢复。作为厂商中立平台，它直接连接 Claude Code、Ollama 等后端，不代理流量且无中间商赚差价。",
+    "caveats": [
+      "目前处于早期开发阶段，由单人维护，功能迭代快但可能存在稳定性波动",
+      "需要用户自行配置 LLM API Key 或安装对应的 CLI 工具（如 Claude Code），无内置模型"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Aider",
+      "OpenClaw"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应操作系统的单二进制文件并运行",
+      "步骤2：在设置中配置至少一个 LLM Provider（如填入 Anthropic API Key 或指向本地 Ollama 地址）",
+      "步骤3：打开一个代码项目目录，启动新会话，尝试在对话树的不同节点进行分支操作以测试隔离执行能力"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://juggler.studio",
+    "githubRepo": "juggler-ai/juggler",
+    "stars": "882",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/juggler-ai/juggler",
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-05",
+      "daysSincePush": 0,
+      "openIssues": 9,
+      "forks": 59,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.8.5",
+        "publishedAt": "2026-12-04"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone --recurse-submodules https://github.com/juggler-ai/juggler.git"
+    ]
+  },
+  "trycase": {
+    "key": "trycase",
+    "name": "TryCase",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:19.354Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "使用多 AI Agent 并行开发的工程团队",
+    "tagline": "为 AI 生成的代码提供自动化视频走查与合并判定",
+    "introduction": "TryCase 是一个针对 Coding Agent 工作流的验证层工具，旨在解决多 Agent 并行开发时的环境冲突与测试盲区。它通过模拟真实用户操作应用，生成包含视频走查、截图及判定结果的报告并自动回贴至 GitHub PR，从而在合并前提供可视化的质量保障。",
+    "caveats": [
+      "目前处于早期 Beta 阶段（首批仅 100 名），功能稳定性与覆盖场景可能有限",
+      "依赖云端隔离环境运行测试，对私有代码库的安全合规性要求较高的团队需谨慎评估"
+    ],
+    "alternatives": [
+      "Juggler",
+      "Playwright Test Agents"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 TryCase 官网申请加入 Beta 名单或获取邀请链接",
+      "步骤2：连接你的 GitHub 仓库，创建一个 Pull Request 以触发自动视频走查流程"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "elva": {
+    "key": "elva",
+    "name": "Elva",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:19.681Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 10,
+    "targetAudience": "需要管理多 Agent 调用 API 的后端团队",
+    "tagline": "面向 AI Agent 的 API 目录与托管 MCP 治理平台",
+    "introduction": "Elva 是一个专为 AI Agent 时代设计的 API 基础设施平台，通过连接代码仓库自动构建 API 目录并生成契约。它提供托管的 Model Context Protocol (MCP) Server，支持细粒度的工具鉴权、Agent 行为追踪及自动化文档发布，旨在解决传统 API 管理无法适配 Agent 高频调用的痛点。",
+    "caveats": [
+      "完全闭源且无公开 Demo，早期访问可能受限或需联系销售",
+      "深度绑定 Theneo 生态，若不使用其文档/Mock 服务则功能价值大幅降低"
+    ],
+    "alternatives": [
+      "Postman",
+      "Kong",
+      "Apigee"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Elva 官网（通常由 Theneo 创始人推出，可尝试搜索 'Elva API' 或 'Theneo Elva'）申请 Early Access 或注册账号",
+      "步骤2：连接一个 GitHub 仓库，观察系统如何自动解析 OpenAPI/Swagger 规范并生成初始 API 目录，随后尝试配置一个简单的 MCP Server 以测试 Agent 调用链路"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "websearchagentsbynimble": {
+    "key": "websearchagentsbynimble",
+    "name": "Web Search Agents by Nimble",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:20.296Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 15,
+    "targetAudience": "需要高可信度数据的研究员、分析师及开发者",
+    "tagline": "具备自学习记忆与信任评分机制的垂直领域 Web 研究 Agent",
+    "introduction": "Nimble Search Agents 是由 Nimble（Web 数据基础设施公司）推出的智能体解决方案，专注于将通用搜索转化为带记忆和信任评估的领域研究。其核心机制包括自我学习（保留运行记忆并复用成功脚本）、跨源校验以及对低信任源的动态降权处理，旨在提供高准确度的结构化数据输出。该产品主要面向公司情报、新闻监控和金融分析等垂直场景，通过 API 形式交付服务。",
+    "caveats": [
+      "非开源且无公开免费试用入口，需联系销售获取 API Key 或订阅，初期接入成本较高。",
+      "依赖底层代理/IP 基础设施，若网络环境受限或目标网站反爬策略升级，可能影响数据获取稳定性。"
+    ],
+    "alternatives": [
+      "Perplexity API",
+      "Exa.ai"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Nimble 官网联系销售团队申请 API 访问权限或演示账号，获取必要的认证密钥。",
+      "步骤2：参考官方提供的 Cookbooks（如 GitHub `Nimbleway/agent-skills`），针对特定领域（如竞品分析）编写查询指令，测试其跨源校验结果与信任分展示逻辑。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "oats": {
+    "key": "oats",
+    "name": "Oats",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:20.594Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "注重隐私且使用 Obsidian 的知识工作者",
+    "tagline": "本地运行的端侧会议笔记工具，数据不出域",
+    "introduction": "Oats 是一款专为 Mac 和 Windows 设计的本地化会议记录软件，通过端侧模型实现录音转录与摘要生成。它无需 Bot 入会即可静默运行，并将笔记直接保存为 Markdown 格式以兼容 Obsidian 等知识库，确保用户数据完全私有且不用于训练。",
+    "caveats": [
+      "目前仅支持 Mac 和 Windows 平台，Linux 用户无法直接使用",
+      "核心功能依赖本地算力，老旧设备可能面临转录速度较慢或资源占用高的问题"
+    ],
+    "alternatives": [
+      "Otter.ai",
+      "Fireflies.ai",
+      "Whisper Desktop"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Ariso 团队官网或 GitHub 仓库下载对应操作系统的安装包并完成安装",
+      "步骤2：启动应用并配置输出目录指向你的 Obsidian Vault，开启一次测试录音以验证本地转录效果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "mailtwine": {
+    "key": "mailtwine",
+    "name": "Mailtwine",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:24.026Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要高效处理大量邮件的支持、销售或创始人",
+    "tagline": "基于AI的邮件优先级排序与辅助回复工具，强调人工审批安全机制",
+    "introduction": "Mailtwine 是一款 AI 驱动的邮件管理助手，旨在将零散收件箱转化为清晰的优先级队列。它支持 Gmail、Outlook 等主流邮箱及 IMAP 协议，提供自动摘要、智能路由和回复草稿功能。其核心设计在于“发送前人工审批”，确保自动化操作的安全性与隐私合规。",
+    "caveats": [
+      "依赖浏览器扩展或 OAuth 授权访问邮箱数据，对隐私敏感用户存在心理门槛",
+      "目前未公开 GitHub 源码，属于闭源商业产品，无法本地部署或自定义模型"
+    ],
+    "alternatives": [
+      "Slashy",
+      "Superhuman"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Mailtwine 官网，使用 Gmail 或 Outlook 账号进行 OAuth 授权登录",
+      "步骤2：安装配套的浏览器扩展以同步邮件状态，尝试让 AI 对最近 10 封未读邮件进行优先级排序并生成回复草稿，体验人工审批流程"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "kinesis": {
+    "key": "kinesis",
+    "name": "Kinesis",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:24.868Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 10,
+    "targetAudience": "拥有Meta神经腕带且使用macOS的高级极客用户",
+    "tagline": "基于Meta神经腕带的Mac手势控制工具",
+    "introduction": "Kinesis是一款专为macOS设计的Swift应用，旨在通过Meta Neural Band实现非接触式电脑控制。它支持滑动切换桌面、捏合旋转调节音量与亮度等复杂手势映射，提供菜单栏常驻配置功能。该项目目前处于早期阶段，主要面向具备特定硬件条件的开发者与极客群体进行人机交互实验。",
+    "caveats": [
+      "必须拥有Meta Neural Band硬件且运行macOS 14及以上版本，普通用户无法体验",
+      "项目处于v0.1.1早期阶段，仅支持基础手势修正，稳定性与兼容性有待验证"
+    ],
+    "alternatives": [
+      "Touch Bar Simulator",
+      "BetterTouchTool"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已连接Meta Neural Band并安装macOS 14+系统，从GitHub Releases下载notarized dmg安装包",
+      "步骤2：安装后在菜单栏启动应用，进入设置界面自定义手势映射（如将“捏合+旋转”绑定为音量调节），并在桌面上测试滑动切换空间功能"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "infragrid": {
+    "key": "infragrid",
+    "name": "Infragrid",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:25.187Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "希望将重复性屏幕操作转化为自动化工作流的高级用户",
+    "tagline": "通过屏幕录制沉淀上下文，构建受治理的个性化 Agent 工作流",
+    "introduction": "Infragrid 旨在通过分析用户的跨应用屏幕操作记录，自动提取上下文并识别可复用的工作流程。系统将录屏数据转化为结构化的 Agent 指令，帮助用户实现从手动操作到自动化执行的过渡。目前产品处于极早期阶段，核心功能聚焦于隐私保护下的行为理解与工作流生成。",
+    "caveats": [
+      "产品处于极早期观察阶段，无公开 Demo、定价或团队信息，稳定性与可用性未经验证",
+      "涉及屏幕录制与上下文记忆，存在较高的隐私敏感性与潜在的数据安全风险"
+    ],
+    "alternatives": [
+      "Rabbit R1",
+      "Humane AI Pin"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网（若已上线）查看是否有 Waitlist 或早期测试入口，关注其隐私政策说明",
+      "步骤2：由于无公开 Demo，建议通过阅读技术博客或社区讨论了解其“录屏转 Agent”的具体实现逻辑"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "todoless": {
+    "key": "todoless",
+    "name": "Todoless",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:26.095Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "注重隐私且习惯自然语言记录任务的个人用户",
+    "tagline": "端侧解析自然语言的隐私优先AI任务管理工具",
+    "introduction": "Todoless 是一款主打本地优先与隐私保护的跨平台任务管理应用，支持 iOS、Android 和 Web。其核心功能是通过端侧 AI 解析器，将如“明天下午3点给Sara打电话”的自然语言瞬间转化为包含时间、标签和时长的结构化任务，全程无需上传服务器。此外，产品正在开发“Task Decay”功能，利用 AI 自动识别并清理不再重要的过期任务。",
+    "caveats": [
+      "目前主要依赖端侧处理，复杂语境下的自然语言解析准确率可能受限于设备算力或模型版本",
+      "作为早期产品，部分高级同步功能或“Task Decay”特性可能仍处于测试阶段或需要付费订阅"
+    ],
+    "alternatives": [
+      "Oats",
+      "Work Life Panda"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Todoless 官网，注册账号并下载对应的移动端 App 或直接使用 Web 版",
+      "步骤2：在输入框中尝试输入混合了时间、人物和标签的自然语言句子（例如：“下周五开会 #project 1小时”），观察其是否能在离线状态下正确拆解为结构化任务"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "authorizemcptoolcallswocredentials": {
+    "key": "authorizemcptoolcallswocredentials",
+    "name": "Authorize MCP tool calls w/o credentials",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:27.682Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要快速搭建安全 MCP 服务器的开发者",
+    "tagline": "基于 Keydris 的无凭据 MCP 服务器模板，支持单次作用域令牌认证。",
+    "introduction": "该工具提供了一套标准化的 Model Context Protocol (MCP) 服务器实现模板，核心集成 Keydris 身份验证机制。它允许在不硬编码长期凭据的情况下，通过生成具有严格权限范围（Scope）和短生命周期的单次访问令牌来授权工具调用，从而提升 AI Agent 与后端服务交互的安全性。",
+    "caveats": [
+      "依赖 Keydris 基础设施或兼容的身份提供者，非独立运行方案",
+      "作为模板代码，生产环境部署前需自行完善错误处理与日志监控"
+    ],
+    "alternatives": [
+      "FastMCP",
+      "MCP Python SDK"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并安装依赖，配置环境变量指向你的 Keydris 实例或模拟端点",
+      "步骤2：启动服务器，使用生成的单次作用域 Token 尝试调用一个测试工具，验证鉴权流程是否阻断未授权请求"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 8080,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "llmagnet": {
+    "key": "llmagnet",
+    "name": "LLMagnet",
+    "date": "2026-09-15",
+    "updatedAt": "2026-12-06T08:08:28.603Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "WordPress站长及SEO从业者",
+    "tagline": "提升WordPress站点在AI搜索引擎中的可见性",
+    "introduction": "LLMagnet是一款专为WordPress设计的生成式引擎优化（GEO）工具。它通过结构化数据标记和内容适配，帮助网站内容更好地被大型语言模型索引和引用。该工具旨在解决传统SEO在AI搜索时代失效的问题，确保品牌信息在对话式搜索中保持曝光。",
+    "caveats": [
+      "具体安装方式与兼容性依赖WordPress版本，需自行验证插件稳定性",
+      "缺乏公开文档或社区支持，效果评估需依赖实际流量数据监测"
+    ],
+    "alternatives": [
+      "Rank Math",
+      "Yoast SEO"
+    ],
+    "scenarios": [],
+    "experienceGuide": [
+      "步骤1：访问WordPress官方插件目录或开发者GitHub仓库查找并下载LLMagnet插件安装包",
+      "步骤2：在WordPress后台上传并激活插件，配置站点地图与结构化数据选项以启用GEO功能"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "cognitionsswe2": {
+    "key": "cognitionsswe2",
+    "name": "Cognition's SWE-2",
+    "date": "2026-09-14",
+    "updatedAt": "2026-12-06T08:08:29.778Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 5,
+    "targetAudience": "追求极致性价比与自动化编码的开发者及企业",
+    "tagline": "Cognition推出的高性价比SWE-2编码模型，成本降低64%",
+    "introduction": "SWE-2是Cognition基于Kimi K3经强化学习后训练而成的专用编码模型，其核心创新在于将真实美元运行成本纳入奖励函数，并实现medium/high/max三档能力的一次性同训。该模型在FrontierCode和Terminal-Bench等基准测试中表现优异，相比前代SWE-1.7大幅减少推理步数并提升首改效率，旨在通过优化成本-能力曲线提供更具经济效益的AI编程解决方案。",
+    "caveats": [
+      "性能数据主要源自厂商自测基准（如FrontierCode），实际生产环境表现需结合具体代码库进行交叉验证。",
+      "目前主要通过Devin Desktop/CLI集成或API访问，缺乏独立的公开Web Demo，直接试用门槛较高。"
+    ],
+    "alternatives": [
+      "OpenAI Codex",
+      "Anthropic Claude Code"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：注册Cognition Devin平台账号，获取API密钥或在Devin Desktop/CLI中配置SWE-2模型选项。",
+      "步骤2：选取一个中等复杂度的GitHub Issue或本地Bug修复任务，分别使用SWE-2的medium和high档位运行，对比其解决率、Token消耗量及最终账单成本。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "graphifycroslyn语义索引喂codingagent": {
+    "key": "graphifycroslyn语义索引喂codingagent",
+    "name": "Graphify C# (Roslyn 语义索引喂 coding agent)",
+    "date": "2026-09-14",
+    "updatedAt": "2026-12-06T08:08:30.172Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Codex/Claude 等 Agent 的 C#/.NET 开发者",
+    "tagline": "为 AI 编码助手提供 Roslyn 级语义索引与调用链证据",
+    "introduction": "Graphify C# 是一个无头 Roslyn/MSBuild 索引器，旨在解决 AI 编码助手仅靠文本猜测代码引用的痛点。它通过编译器级别的静态分析，提取 callers、references、implements 等精确语义关系，并导出为 JSON 格式供 Codex 或 Claude Code 消费，从而提升代码修改的准确性与安全性。",
+    "caveats": [
+      "仅支持静态分析，无法反映运行时动态反射或依赖注入的实际可达性",
+      "需要本地安装 .NET SDK 及 dotnet tool，对非 .NET 环境用户有门槛"
+    ],
+    "alternatives": [
+      "Sourcegraph",
+      "Cortex"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已安装 .NET SDK，运行 `dotnet tool install --global graphify-csharp` 安装工具",
+      "步骤2：在目标 C# 解决方案根目录执行索引命令生成 JSON 输出，并将 `.agents/skills` 配置指向该输出以测试 Agent 的引用感知能力"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": "MIT",
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "perplexityhybridcompute": {
+    "key": "perplexityhybridcompute",
+    "name": "Perplexity Hybrid Compute",
+    "date": "2026-09-14",
+    "updatedAt": "2026-12-06T08:08:31.952Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 10,
+    "targetAudience": "拥有高配 Mac 且需处理敏感数据的专业人士",
+    "tagline": "云端推理与本地隐私计算混合架构的 AI 助手",
+    "introduction": "Perplexity Hybrid Compute 是一种将任务拆分执行的 AI 架构，利用云端大模型进行复杂研究与推理，同时在 Mac 本地运行轻量级模型处理私密文件。通过端侧隐私检查器对敏感内容进行掩码或拦截，确保数据不出设备，实现了性能与隐私的平衡。",
+    "caveats": [
+      "硬件门槛极高：仅支持 Apple Silicon 芯片且内存需 ≥24GB 的 Mac 设备。",
+      "订阅限制：功能目前仅面向 Pro、Max 及 Enterprise 付费用户开放，非免费可用。"
+    ],
+    "alternatives": [
+      "Ollama + Cursor",
+      "Apple Intelligence"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在 App Store 下载 Perplexity Computer (Mac app) 并登录 Pro/Max 账号。",
+      "步骤2：进入设置启用本地模型，尝试上传一份包含个人信息的文档，观察界面提示哪些部分被本地处理而哪些发送至云端。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "ghostwriterbymyhandler": {
+    "key": "ghostwriterbymyhandler",
+    "name": "GhostWriter by MyHandler",
+    "date": "2026-09-14",
+    "updatedAt": "2026-12-06T08:08:32.329Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "注重隐私且高频使用 Windows 文本输入的职场人士",
+    "tagline": "Windows 本地优先 AI 助手，双击 Ctrl 即起草",
+    "introduction": "GhostWriter 是一款专为 Windows 设计的本地优先 AI 生产力工具。它通过构建本机加密 Vault 索引屏幕、文件及邮件内容，在任意文本框双击左 Ctrl 即可结合上下文以用户语气起草文字，坚持“只起草不代发”的隐私克制原则。",
+    "caveats": [
+      "依赖本地资源建立索引，首次运行或数据量大时可能占用较高 CPU/内存",
+      "免费额度限制为每月 300 信用，重度用户需付费订阅"
+    ],
+    "alternatives": [
+      "Raycast",
+      "AutoHotkey + LLM API"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 MyHandler 官网下载并安装 Windows 客户端，完成初始设置与本地 Vault 授权",
+      "步骤2：在 Outlook、Word 或浏览器输入框中双击左 Ctrl，观察 AI 如何读取当前屏幕上下文并生成符合你语气的草稿"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "epiludenotetaker": {
+    "key": "epiludenotetaker",
+    "name": "Epilude Notetaker",
+    "date": "2026-09-14",
+    "updatedAt": "2026-12-06T08:08:34.303Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "一次性买断",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "注重隐私且使用 Mac 的会议高频参与者",
+    "tagline": "Mac端全本地AI会议笔记，录音数据永不出设备",
+    "introduction": "Epilude Notetaker 是一款专为 macOS 设计的本地化会议记录工具，利用自研 EP-1 模型在端侧完成音频转写、摘要生成及行动项提取。它无需接入会议 Bot，直接捕获系统音频流，支持 Zoom、Meet、Teams 及面对面会议，并将结果以 Markdown 格式存储，确保敏感数据完全保留在本地。",
+    "caveats": [
+      "仅支持 macOS 平台，Windows/Linux 用户无法使用",
+      "依赖本地算力，老旧 Mac 机型可能在长会议转写时出现性能瓶颈"
+    ],
+    "alternatives": [
+      "Otter.ai",
+      "Fireflies.ai"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载并安装 Epilude Notetaker 客户端，授予麦克风与屏幕录制权限",
+      "步骤2：开启任意在线会议或本地录音，点击软件开始录制，结束后查看自动生成的 Markdown 笔记并导出至 Obsidian"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "visiby": {
+    "key": "visiby",
+    "name": "Visiby",
+    "date": "2026-09-14",
+    "updatedAt": "2026-12-06T08:08:34.822Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "关注AI搜索可见度的品牌营销人员与SEO专家",
+    "tagline": "追踪并优化品牌在生成式AI搜索结果中的可见度",
+    "introduction": "Visiby是一款专注于GEO（生成式引擎优化）的SaaS工具，旨在解决传统SEO无法监测AI助手回答的问题。它通过跨平台监控ChatGPT、Gemini等主流模型对品牌的引用情况，分析竞品推荐逻辑，并提供具体的内容优化建议以提升品牌在AI生成答案中的曝光率。",
+    "caveats": [
+      "作为早期垂直品类产品，其数据抓取频率和覆盖的AI模型范围可能不如成熟SEO工具稳定或全面。",
+      "明确标注为付费服务且无公开免费试用入口，决策成本较高，需确认ROI后再投入。"
+    ],
+    "alternatives": [
+      "Profound",
+      "Otterly.ai"
+    ],
+    "scenarios": [],
+    "experienceGuide": [
+      "步骤1：访问官网寻找演示预约或注册入口，由于缺乏公开Demo，通常需联系销售获取试用权限。",
+      "步骤2：配置核心品牌关键词及主要竞争对手名称，观察系统如何模拟用户提问并记录AI的回答中是否包含你的品牌。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "agentjit": {
+    "key": "agentjit",
+    "name": "AgentJIT",
+    "date": "2026-09-14",
+    "updatedAt": "2026-12-06T08:08:36.291Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "重度使用 Claude Code 等 Agent 的开发者",
+    "tagline": "Agent 工作流 JIT 编译器，将重复操作转化为零 Token 确定性技能",
+    "introduction": "AgentJIT (AJ) 是一个后台守护进程，通过监听 Claude Code 等 Agent 的工具调用钩子（Hooks），自动识别并编译高频重复的多步工作流。它将原本需要大量 LLM 推理的随机性流程转化为确定性的参数化脚本，在热路径执行时实现近乎零 Token 消耗和毫秒级响应，并在遇到异常时自动回退至原始 Agent 模式。",
+    "caveats": [
+      "目前仅完全支持 Claude Code，其他框架（如 LangChain/AutoGen）处于规划或早期阶段",
+      "性能数据为作者自报基准，实际加速比高度依赖用户工作流的重复度和确定性"
+    ],
+    "alternatives": [
+      "LangSmith",
+      "Promptfoo"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并运行 `pip install agentjit` 或根据 README 配置 Claude Code 的 PostToolUse/SessionStart 钩子以启动 AJ Daemon",
+      "步骤2：正常使用 Claude Code 执行几个相同的复杂任务（如日志分析+代码修改），观察 `~/.aj/skills/` 目录下是否自动生成脚本，并检查后续同类任务的 Token 消耗是否显著降低"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/agent-jit/AgentJIT",
+    "githubRepo": "agent-jit/AgentJIT",
+    "stars": "17",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/agent-jit/AgentJIT",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-10-18",
+      "daysSincePush": 49,
+      "openIssues": 2,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.2.2",
+        "publishedAt": "2026-07-05"
+      },
+      "activityTier": "slowing"
+    },
+    "quickCommands": [
+      "pip install agentjit"
+    ]
+  },
+  "contextbolt": {
+    "key": "contextbolt",
+    "name": "ContextBolt",
+    "date": "2026-09-14",
+    "updatedAt": "2026-12-06T08:08:38.223Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要实时SEO数据与书签管理的AI Agent开发者",
+    "tagline": "为AI Agent提供实时SEO数据与语义书签的MCP服务器",
+    "introduction": "ContextBolt 是一个基于 Model Context Protocol (MCP) 的本地优先工具集，包含 SEO 和 Bookmarks 两个核心模块。它允许 Claude、Cursor 等 AI 助手直接获取实时的关键词排名、SERP 结果及竞品指标，同时支持跨网络的语义化书签搜索与管理，旨在消除传统 Dashboard 的数据孤岛与厂商锁定。",
+    "caveats": [
+      "目前缺乏公开的 GitHub 仓库或官网文档，实际代码可用性与维护状态未知，可能处于早期私有阶段。",
+      "作为 MCP Server，需用户自行配置 API Key（如搜索引擎或 SERP 提供商）才能获取实时数据，非开箱即用。"
+    ],
+    "alternatives": [
+      "Visiby",
+      "SerpAPI MCP"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：由于未找到公开仓库，建议联系作者获取源码或等待官方发布，并确认其支持的 MCP 客户端版本（如 Claude Desktop 或 Cursor）。",
+      "步骤2：在 MCP 配置文件中添加 ContextBolt Server 路径，填入必要的 SEO 数据源 API Key，尝试让 Agent 查询特定关键词的实时 SERP 排名以验证连通性。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "youkti": {
+    "key": "youkti",
+    "name": "Youkti",
+    "date": "2026-09-13",
+    "updatedAt": "2026-12-06T08:08:38.890Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 10,
+    "targetAudience": "B2B销售团队、增长负责人及GTM运营人员",
+    "tagline": "基于意图数据的AI驱动销售行动平台，提供每日下一步建议",
+    "introduction": "Youkti是一款面向B2B销售的AI增强型收入行动平台。它通过整合免费的数据层（如验证手机号、LinkedIn信息、第三方意图数据）与付费的行动引擎，利用ARYA GTM Agent分析客户账户状态。系统能根据45+种信号对潜在客户进行排序（触达/观察/跳过），并在60秒内生成包含100+参数的账户情报，旨在将原始数据转化为具体的每日销售执行清单。",
+    "caveats": [
+      "核心功能依赖私有闭源SaaS架构，无法本地部署或审计算法逻辑，存在供应商锁定风险。",
+      "案例数据（如NeoSOFT营收提升）均为厂商自测口径，且高频自动化外联可能引发合规风险或客户反感。"
+    ],
+    "alternatives": [
+      "Clay",
+      "Apollo.io",
+      "HubSpot Sales Hub"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网注册账号，连接CRM或导入目标客户列表以激活数据层。",
+      "步骤2：在仪表盘中查看ARYA Agent生成的‘今日行动’清单，对比不同信号权重下的客户优先级排序效果。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "aria": {
+    "key": "aria",
+    "name": "Aria",
+    "date": "2026-09-14",
+    "updatedAt": "2026-12-06T08:08:40.471Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 2,
+    "targetAudience": "追求理性消费与个性化穿搭建议的时尚爱好者",
+    "tagline": "基于色彩分析与身材比例的AI诚实导购助手",
+    "introduction": "Aria是一款垂直领域的AI购物顾问，通过12季色彩分析算法结合用户身材比例及现有衣橱数据提供个性化建议。其核心机制在于对意向单品进行“买/不买”的直接评估并给出理由，因不抽取佣金而保持中立客观。产品目前处于Beta阶段，主打轻量级、无门槛的消费决策辅助体验。",
+    "caveats": [
+      "官网直达链接未明确提供，需通过特定渠道或搜索进入，可能存在访问障碍",
+      "作为早期Beta产品，功能稳定性与算法准确度可能随版本迭代波动较大"
+    ],
+    "alternatives": [
+      "Cladwell",
+      "Stylebook"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：通过搜索引擎查找“Aria AI shopping assistant”或相关BetaList项目页面获取最新入口链接",
+      "步骤2：上传个人照片或输入基础身材数据完成色彩分析，随后拍摄一件待购单品测试其给出的购买建议逻辑"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "qapilotmcpforandroid": {
+    "key": "qapilotmcpforandroid",
+    "name": "QApilot MCP for Android",
+    "date": "2026-09-13",
+    "updatedAt": "2026-12-06T08:08:40.865Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "使用 Claude/Cursor 进行 Android 开发的工程师",
+    "tagline": "让 AI 编码助手直接操控真机执行 Android 自动化测试",
+    "introduction": "QApilot MCP 是一个连接 AI 编码代理（如 Claude、Cursor）与本地 Android 设备的中间件。它允许开发者通过自然语言描述测试流程，由后端引擎解析 UI 节点并驱动 Appium 在真机或模拟器上执行操作，支持智能等待屏幕稳定及失败重试机制，并将成功的测试步骤转化为 Gherkin 用例保存。",
+    "caveats": [
+      "仅支持原生 Android 应用，暂不支持 Hybrid/WebView 架构，且 iOS 尚未发布",
+      "依赖较重，需本地配置 Node.js、Java、Android SDK 及 Appium 环境"
+    ],
+    "alternatives": [
+      "Appium Studio",
+      "Maestro"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：确保本地已安装 Android SDK、Node.js 和 Java，并启动一个 Android 模拟器或连接真机",
+      "步骤2：在 Claude Code 或 Cursor 中配置 QApilot MCP Server，尝试用自然语言指令（如“点击登录按钮并验证主页加载”）触发自动化测试"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "worklifepanda": {
+    "key": "worklifepanda",
+    "name": "Work Life Panda",
+    "date": "2026-09-13",
+    "updatedAt": "2026-12-06T08:08:43.048Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 10,
+    "targetAudience": "注重隐私且希望任务与日历深度整合的用户",
+    "tagline": "端侧AI驱动的任务管理与日历融合工具",
+    "introduction": "Work Life Panda 是一款将任务管理器与日历功能合二为一的生产力应用，强调“从你已有的生活开始”的设计理念。其核心特性是为每个任务或事件提供独立的对话上下文，并采用 Private on-device AI 技术，确保数据处理完全在本地设备完成以保障隐私。目前产品处于早期阶段，主要面向 iOS/macOS 生态用户。",
+    "caveats": [
+      "官网及落地页当前不可达（BetaList 链接返回 404），无法直接下载或验证最新状态",
+      "缺乏公开的 GitHub 仓库或详细文档，社区支持和技术透明度较低"
+    ],
+    "alternatives": [
+      "Things 3",
+      "Fantastical"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：由于官方落地页失效，建议通过 TestFlight 搜索名称或关注开发者社交媒体获取内测资格",
+      "步骤2：若成功安装，重点测试“任务独立对话”功能，观察其在无网络环境下对本地数据的处理逻辑"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "hckernews": {
+    "key": "hckernews",
+    "name": "hcker.news",
+    "date": "2026-09-13",
+    "updatedAt": "2026-12-06T08:08:43.770Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望过滤低质内容并高效阅读 Hacker News 的技术从业者",
+    "tagline": "内置 AI 过滤与多视图的高性能 Hacker News 阅读器",
+    "introduction": "hcker.news 是一款专为 Hacker News 设计的第三方 Web 客户端，提供时间线、聚合及最佳视图等多种阅读模式。其核心特性在于内置的“AI 过滤”开关，能够从阅读器层面自动剔除由 AI 辅助生成的代码或低质评论，支持通过 URL 参数直接启用该模式。此外，产品具备完整的搜索功能、20+ 种主题切换及推送通知能力，旨在提升信息获取的信噪比。",
+    "caveats": [
+      "作为非官方客户端，依赖 HN API 稳定性，若官方接口变更可能导致部分功能失效。",
+      "AI 过滤规则为黑盒逻辑，可能误伤高质量但风格简洁的技术讨论，需用户自行权衡开启与否。"
+    ],
+    "alternatives": [
+      "Hacker News Official",
+      "Algolia HN Search",
+      "News.ycombinator.com (Mobile)"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 hcker.news 官网，无需注册即可直接加载最新 HN 首页内容。",
+      "步骤2：在设置或主界面找到 'Main Filters' 区域，开启 'AI filter removes AI-assisted code' 开关，或直接在 URL 后添加 `?ai=exclude` 参数体验纯净阅读模式。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 80,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "strew": {
+    "key": "strew",
+    "name": "Strew",
+    "date": "2026-09-13",
+    "updatedAt": "2026-12-06T08:08:44.785Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 10,
+    "targetAudience": "关注孩子学习过程与成果汇报的 K12 阶段家长",
+    "tagline": "基于端侧隐私的家庭教育追踪与 AI 报告生成工具",
+    "introduction": "Strew 是一款面向家长的移动端应用，通过滚动 Feed 流记录孩子的日常学习活动并按学科统计时长。其核心功能利用 AI 技术自动摘要学习成果，并能在几分钟内生成符合家庭及教育主管部门要求的可打印 PDF 报告。所有数据采用端侧存储方案，严格保护用户隐私。",
+    "caveats": [
+      "目前仅支持 iOS 和 Android 平台，无 Web 或桌面端版本，跨设备同步能力受限。",
+      "作为垂直领域 App，缺乏公开 API 或开发者文档，难以与其他教育管理系统集成。"
+    ],
+    "alternatives": [
+      "ClassDojo",
+      "Seesaw"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在 iOS App Store 或 Android 应用商店搜索 'Strew' 下载并安装客户端。",
+      "步骤2：注册账号后，尝试手动录入几条不同学科的学习活动记录，观察 AI 如何自动生成摘要并导出 PDF 报告。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "unslopnews": {
+    "key": "unslopnews",
+    "name": "unslop.news",
+    "date": "2026-09-13",
+    "updatedAt": "2026-12-06T08:08:44.942Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "厌倦 AI 生成低质内容、追求高信噪比的技术从业者",
+    "tagline": "过滤 AI 垃圾内容的 Hacker News 纯净视图",
+    "introduction": "unslop.news 是一个极简的 Hacker News 前端镜像，通过内置算法自动识别并过滤掉疑似 AI 生成或低质量（slop）的提交条目。它不改变 HN 的核心数据源，仅在前端展示层进行清洗，旨在为用户提供更高信噪比的阅读体验。",
+    "caveats": [
+      "过滤规则为黑盒且可能误杀高质量但风格类似 AI 的文章",
+      "作为个人维护项目，长期稳定性和更新频率存在不确定性"
+    ],
+    "alternatives": [
+      "hckrnews.com",
+      "hn.algolia.com"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：直接在浏览器访问 unslop.news 域名",
+      "步骤2：对比原生 Hacker News 首页，观察被过滤掉的条目类型及剩余内容的质量差异"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 80,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "anysiteio": {
+    "key": "anysiteio",
+    "name": "Anysite.io",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:46.760Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "需要快速构建B2B销售线索的销售与市场人员",
+    "tagline": "通过对话式AI智能体自动获取并补全B2B联系名单",
+    "introduction": "Anysite.io 是一款基于自然语言交互的 B2B 数据增强工具，允许用户通过聊天界面直接查询公司、职位及联系人信息。它利用 AI Agent 技术整合多源公开数据，旨在简化传统繁琐的线索挖掘流程，实现从意图到结构化数据的即时转化。",
+    "caveats": [
+      "数据准确性依赖上游来源，可能存在邮箱失效或职位过时情况",
+      "高频批量导出可能触发 API 速率限制或产生额外费用"
+    ],
+    "alternatives": [
+      "Apollo.io",
+      "Hunter.io"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Anysite.io 官网，使用工作邮箱注册账号并进入主聊天界面",
+      "步骤2：在对话框中输入具体需求（如“查找美国SaaS公司的CTO邮箱”），观察返回结果的完整度与准确率"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "devinvoice": {
+    "key": "devinvoice",
+    "name": "Devin Voice",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:47.601Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速原型开发或自动化编码的开发者与产品经理",
+    "tagline": "Cognition推出的语音驱动AI软件工程师，实现对话式编程交付",
+    "introduction": "Devin Voice是Cognition Labs推出的基于语音交互的AI软件工程代理。用户通过自然语言指令即可让Devin自动规划任务、编写代码并部署交付，旨在降低编程门槛并提升开发效率。",
+    "caveats": [
+      "目前处于早期访问阶段，功能稳定性及复杂逻辑处理能力仍在迭代中",
+      "依赖云端算力，对网络环境要求较高且存在数据隐私考量"
+    ],
+    "alternatives": [
+      "Cursor",
+      "GitHub Copilot Workspace"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Cognition Labs 官网申请 Devin 内测资格或等待公开上线通知",
+      "步骤2：在授权后尝试使用语音输入简单的前端页面生成需求，观察其从规划到代码生成的完整流程"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "chatrecall": {
+    "key": "chatrecall",
+    "name": "chat-recall",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:49.734Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要管理多平台AI对话历史并关注数据安全的开发者",
+    "tagline": "跨平台AI对话统一检索与密钥泄露扫描工具",
+    "introduction": "chat-recall 是一个本地运行的命令行工具，旨在聚合来自不同 AI 提供商（如 OpenAI、Anthropic 等）的对话历史记录。它提供类似 Ctrl+F 的全局搜索功能，允许用户快速定位特定内容，同时内置安全扫描机制，自动检测对话中意外泄露的 API 密钥或敏感信息。",
+    "caveats": [
+      "由于缺乏官方文档和 GitHub 仓库链接，具体支持的平台列表及安装方式不明确，可能存在兼容性风险。",
+      "作为本地工具，首次运行可能需要手动配置各平台的 API Key 或导出聊天记录文件，设置门槛较高。"
+    ],
+    "alternatives": [
+      "ChatGPT Exporter",
+      "LangChain Memory"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：尝试在 GitHub 搜索 'chat-recall' 找到潜在仓库，检查 README 中的安装指令（通常为 npm install 或 pip install）。",
+      "步骤2：配置环境变量以连接你的 AI 账户，运行搜索命令测试能否召回过往对话，并执行扫描命令查看是否检测到模拟的密钥泄露。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "raycast20": {
+    "key": "raycast20",
+    "name": "Raycast 2.0",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:50.667Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "macOS 重度用户、开发者及追求极致效率的知识工作者",
+    "tagline": "基于 AI 的 macOS 极速启动器与自动化工作流中心",
+    "introduction": "Raycast 是一款高性能的 macOS 原生应用，通过快捷键唤起统一界面以执行搜索、计算及系统操作。其核心优势在于深度集成 AI 能力，支持跨应用上下文理解与自动化脚本执行，并允许社区开发丰富的扩展插件来定制个人工作流。",
+    "caveats": [
+      "仅支持 macOS 平台，Windows/Linux 用户无法使用",
+      "部分高级 AI 功能或特定扩展可能需要订阅 Pro 版或配置第三方 API Key"
+    ],
+    "alternatives": [
+      "Alfred",
+      "Spotlight",
+      "Ulauncher"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 raycast.com 下载并安装 .dmg 文件，首次启动时授予辅助功能权限并设置全局快捷键（默认为 Option+Space）",
+      "步骤2：在 Raycast Store 中安装 'AI Chat' 或 'Clipboard History' 等热门扩展，尝试通过自然语言指令让 AI 总结剪贴板内容或生成代码片段"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "clinedesktopapp": {
+    "key": "clinedesktopapp",
+    "name": "Cline Desktop App",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:52.511Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "偏好本地运行开放权重模型的开发者与隐私敏感用户",
+    "tagline": "专为开放权重模型打造的本地化桌面智能体工作区",
+    "introduction": "Cline Desktop App 是一个基于 Electron 或类似框架构建的桌面端应用，旨在为本地部署的开放权重大语言模型提供统一的 Agent 交互界面。它通过集成向量数据库、文件读写工具及代码执行沙箱，使模型能够自主规划任务并操作本地文件系统，实现无需云端 API 依赖的自动化编程与工作流处理。",
+    "caveats": [
+      "对本地硬件资源（尤其是显存和内存）要求较高，运行大型开放权重模型可能导致系统卡顿或崩溃",
+      "由于缺乏官方维护的 GitHub 仓库信息，社区支持薄弱，存在潜在的安全漏洞或兼容性风险"
+    ],
+    "alternatives": [
+      "Ollama",
+      "LM Studio",
+      "Cursor"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：从可信源下载 Cline Desktop App 安装包并完成本地安装，确保已配置好兼容的本地模型后端（如 Ollama 或 llama.cpp）",
+      "步骤2：在应用中加载一个中等规模的开放权重模型（如 Llama3-8B），尝试赋予其“读取当前目录文件并生成摘要”的任务，观察其工具调用能力与响应速度"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 5173,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "accordio": {
+    "key": "accordio",
+    "name": "Accordio",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:53.438Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 10,
+    "targetAudience": "需要自动化财务流程的独立开发者或自由职业者",
+    "tagline": "为 Claude 提供计时、开票与收款能力的 API 服务",
+    "introduction": "Accordio 是一个面向 AI Agent 的垂直领域 API 服务，旨在将复杂的商业操作（如时间追踪、发票生成、电子签约及支付处理）封装为标准接口。它允许开发者通过简单的 API 调用，使 Claude 等 LLM 具备执行实际业务闭环的能力，从而构建能够自动完成从工作记录到资金回笼全流程的智能助手。",
+    "caveats": [
+      "目前缺乏公开文档和 GitHub 仓库，集成难度高且稳定性未知",
+      "作为新兴垂直 API，可能存在较高的使用门槛或隐性成本"
+    ],
+    "alternatives": [
+      "Stripe API",
+      "Harvest API"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：联系官方获取 API 密钥及接入文档（因无公开官网/Demo）",
+      "步骤2：在 Claude 的工具调用配置中注册 Accordio 提供的计时或开票函数，测试端到端业务流程"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "moji": {
+    "key": "moji",
+    "name": "Moji",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:53.912Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要高效阅读和标注 Markdown 文档的开发者或写作者",
+    "tagline": "提供类 PDF 体验的 Markdown 阅读器与标注工具",
+    "introduction": "Moji 旨在解决传统 Markdown 编辑器缺乏沉浸式阅读体验和标注功能的问题。它通过渲染引擎将 Markdown 文件转换为类似 PDF 的固定版式视图，支持高亮、批注等交互操作，适合用于文档审阅和学习笔记整理。",
+    "caveats": [
+      "目前未找到官方 GitHub 仓库或在线 Demo，可能处于早期开发阶段或已停止维护，获取源码困难。",
+      "作为本地工具，其跨平台兼容性和对复杂 Markdown 扩展语法的支持程度未知，可能存在渲染偏差。"
+    ],
+    "alternatives": [
+      "Obsidian",
+      "Typora"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：由于缺乏公开仓库链接，建议先在 GitHub 搜索 'Moji markdown reader' 确认最新可用版本及安装方式（如 npm install 或下载二进制包）。",
+      "步骤2：导入一个包含多级标题和代码块的 .md 文件，测试其分页渲染效果及高亮/添加注释的功能是否流畅。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "formesign": {
+    "key": "formesign",
+    "name": "Formesign",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:54.561Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要收集具有法律效力签名的表单用户",
+    "tagline": "为 Google Form 添加具备法律效力的电子签名功能",
+    "introduction": "Formesign 是一款专注于增强 Google Forms 功能的垂直领域工具，旨在解决原生表单缺乏合规电子签名的问题。它通过集成第三方签名服务或自有加密技术，确保收集到的签名符合 eIDAS、ESIGN 等法律法规要求，适用于合同确认、隐私政策同意等场景。",
+    "caveats": [
+      "依赖 Google Forms 生态，若迁移至其他表单平台（如 Microsoft Forms）可能无法直接使用",
+      "法律效力通常依赖于底层签名服务商的认证体系，需仔细审查其合规证书及数据隐私条款"
+    ],
+    "alternatives": [
+      "DocuSign for Google Forms",
+      "Adobe Acrobat Sign"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网注册账号并绑定你的 Google 账号以获取 API 权限",
+      "步骤2：创建一个测试 Google Form，启用 Formesign 插件并尝试提交一个包含签名的表单，验证签名记录是否生成且可下载"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "designstudiobymondaymerch": {
+    "key": "designstudiobymondaymerch",
+    "name": "Design Studio by Monday Merch",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:55.658Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "需要快速定制周边商品的企业或团队",
+    "tagline": "基于浏览器的周边商品设计与定制平台",
+    "introduction": "Design Studio by Monday Merch 是一个专注于企业周边商品定制的在线设计工具。它提供超过1000种品类模板，允许用户直接在浏览器画布上上传Logo、调整布局并预览最终效果，简化了从设计到生产的流程。",
+    "caveats": [
+      "依赖网络连接，离线无法使用",
+      "高级功能或批量订单可能涉及额外费用"
+    ],
+    "alternatives": [
+      "Canva",
+      "Vistaprint"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Monday Merch 官网并注册账号进入 Design Studio",
+      "步骤2：选择一个商品品类（如T恤或马克杯），上传品牌Logo并尝试调整位置与颜色"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "cadenya": {
+    "key": "cadenya",
+    "name": "Cadenya",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:57.496Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 10,
+    "targetAudience": "需要构建复杂多步推理任务的开发者与企业团队",
+    "tagline": "托管式智能体循环运行时，简化Agent开发部署",
+    "introduction": "Cadenya 提供托管的 agentic loop 运行时环境，旨在降低构建和运行自主智能体的技术门槛。它通过封装状态管理、工具调用及上下文维护等底层逻辑，让开发者能专注于业务逻辑而非基础设施运维。",
+    "caveats": [
+      "目前缺乏公开文档与社区支持，透明度较低",
+      "作为托管服务，可能存在数据隐私合规性及厂商锁定风险"
+    ],
+    "alternatives": [
+      "LangGraph Cloud",
+      "AutoGen Studio"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官方网站寻找申请试用或联系销售的入口（因无直接Demo）",
+      "步骤2：若获得API密钥，尝试使用其SDK初始化一个简单的ReAct循环以测试工具调用功能"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 8080,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "loqua": {
+    "key": "loqua",
+    "name": "Loqua",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:57.706Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "希望快速将想法转化为可执行任务的个人或团队",
+    "tagline": "通过自然语言交互，实现从创意构思到任务落地的无缝衔接",
+    "introduction": "Loqua 是一款基于自然语言处理的生产力工具，旨在简化用户从模糊想法到具体执行步骤的转化过程。它允许用户通过对话式界面输入目标，系统自动拆解为待办事项、日程安排或项目计划，从而降低任务管理的认知负荷。",
+    "caveats": [
+      "目前缺乏公开的 GitHub 仓库和详细技术文档，透明度较低",
+      "未提供明确的 API 接口或离线版本，依赖网络环境且扩展性未知"
+    ],
+    "alternatives": [
+      "Notion AI",
+      "Taskade"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Loqua 官方网站并注册账号，进入主界面",
+      "步骤2：在输入框中用自然语言描述一个复杂目标（如“策划一次周末露营”），观察系统生成的任务列表与时间建议"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "sliick": {
+    "key": "sliick",
+    "name": "Sliick",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:58.971Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速生成产品截图或视频3D样机的设计师与开发者",
+    "tagline": "一键将平面截图转化为高质量3D设备样机展示",
+    "introduction": "Sliick 是一款专注于视觉展示的在线工具，允许用户上传静态截图或视频片段。系统通过预设的3D模型映射技术，自动将内容贴合至手机、电脑等设备屏幕中，生成具有透视感和光影效果的样机图。该工具旨在简化传统设计软件中复杂的样机制作流程，实现即时预览与导出。",
+    "caveats": [
+      "由于缺乏公开文档和GitHub仓库，具体支持的3D模型种类及自定义程度未知",
+      "未提供官方直达链接，可能存在访问不稳定或域名变更的风险"
+    ],
+    "alternatives": [
+      "Mockup World",
+      "Smartmockups"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：尝试搜索 'Sliick 3D mockup' 寻找可用的镜像站点或最新入口（因原官网信息缺失）",
+      "步骤2：上传一张应用界面截图，观察其自动生成的3D设备包裹效果及导出选项"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "wisry": {
+    "key": "wisry",
+    "name": "Wisry",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:08:59.190Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速复制高转化广告素材的电商与营销团队",
+    "tagline": "基于市场数据自动克隆并优化已验证的高转化广告创意",
+    "introduction": "Wisry 是一款专注于广告创意自动化的垂直领域工具，旨在通过算法识别市场中表现优异的广告素材。它利用数据分析技术提取成功广告的视觉与文案结构，帮助用户规模化生成类似的高质量创意，从而降低试错成本并提升投放效率。",
+    "caveats": [
+      "高度依赖底层数据源的实时性与准确性，若市场趋势变化快可能导致克隆效果滞后",
+      "生成的素材可能缺乏品牌独特性，直接投放存在同质化风险，需人工二次润色"
+    ],
+    "alternatives": [
+      "AdCreative.ai",
+      "Pencil"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Wisry 官方网站，使用邮箱或社交媒体账号完成注册并登录后台",
+      "步骤2：在仪表盘选择目标行业或上传参考链接，触发系统扫描并生成首批克隆广告方案进行预览"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "glyphimmersive": {
+    "key": "glyphimmersive",
+    "name": "GLYPH Immersive",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:09:01.669Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速生成模块化网格字母排版的平面设计师或字体爱好者",
+    "tagline": "基于模块化网格系统的免费字母排版设计工具",
+    "introduction": "GLYPH Immersive 是一款专注于模块化网格字母排版的桌面端辅助工具。它通过预设的几何网格系统，帮助用户快速构建具有统一视觉逻辑的字母形态，适用于品牌标识、海报标题及实验性字体设计场景。",
+    "caveats": [
+      "缺乏公开文档与社区支持，可能存在兼容性或稳定性问题",
+      "功能高度垂直，仅适用于特定风格的网格化排版，非通用字体编辑器"
+    ],
+    "alternatives": [
+      "Glyphs App",
+      "FontForge"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问项目官方发布页（如 GitHub Releases 或官网下载区）获取最新安装包并安装",
+      "步骤2：启动软件后选择基础网格模板，尝试输入单个字母并调整模块参数以观察排版变化"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "sizeless": {
+    "key": "sizeless",
+    "name": "sizeless",
+    "date": "2026-09-12",
+    "updatedAt": "2026-12-06T08:09:01.895Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 15,
+    "targetAudience": "市政基础设施规划与地下管网运维工程师",
+    "tagline": "面向地下管网的空间智能分析与预测平台",
+    "introduction": "sizeless 是一款专注于城市地下基础设施的垂直领域 AI 解决方案，利用空间计算技术对管网数据进行建模与分析。它旨在通过算法识别管网潜在风险、优化布局并辅助决策，解决传统 GIS 系统在复杂三维地下空间处理上的局限性。由于缺乏公开代码仓库和在线演示，该产品目前主要面向企业级客户提供私有化部署或 API 接入服务。",
+    "caveats": [
+      "无公开文档或试用入口，需直接联系销售获取 Demo 权限",
+      "作为垂直行业工具，高度依赖客户已有的高质量管网数据基础"
+    ],
+    "alternatives": [
+      "Esri ArcGIS Urban",
+      "Bentley Systems SYNCHRO"
+    ],
+    "scenarios": [],
+    "experienceGuide": [
+      "步骤1：访问官网查找“联系我们”或“预约演示”表单，提交企业资质以获取产品资料",
+      "步骤2：在获得测试账号后，上传一段标准的 GeoJSON 或 CityGML 格式管网数据，观察其空间分析输出结果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "typewisenova": {
+    "key": "typewisenova",
+    "name": "Typewise Nova",
+    "date": "2026-09-11",
+    "updatedAt": "2026-12-06T08:09:02.276Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 15,
+    "targetAudience": "需要自动化处理订单与退款的电商或SaaS客服团队",
+    "tagline": "基于自然语言构建的AI客服代理，端到端解决业务请求",
+    "introduction": "Typewise Nova 允许用户通过自然语言描述客户服务流程，自动连接内部工具以构建 AI 代理。系统利用历史工单进行自测并暴露失败案例，上线后提供全渠道监控及修复建议审批机制，支持邮件、聊天和 WhatsApp 集成。",
+    "caveats": [
+      "闭源 SaaS 模式，数据隐私依赖厂商合规性，无法本地部署",
+      "免费额度仅限 1000 次成功解决（resolution），超出后需付费"
+    ],
+    "alternatives": [
+      "Intercom Fin",
+      "Zendesk AI Agents"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Typewise 官网注册账号，进入 Nova 控制台配置基础工作流",
+      "步骤2：使用自然语言定义一个退款或改套餐场景，连接测试 API 并运行历史工单模拟测试"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "livecaptionsbysubanana": {
+    "key": "livecaptionsbysubanana",
+    "name": "Live Captions by Subanana",
+    "date": "2026-09-11",
+    "updatedAt": "2026-12-06T08:09:02.613Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "多语言混合会议、课堂及粤语/小语种场景用户",
+    "tagline": "智能路由最优语音模型的多语实时字幕工具",
+    "introduction": "Live Captions by Subanana 是一款专为复杂多语言环境设计的实时字幕服务，通过动态路由机制为不同语种（如粤语、格鲁吉亚语等）匹配最精准的语音识别模型。它不依赖单一厂商引擎，有效解决代码切换（Code-switching）和小语种识别难题，并采用约0.5-1秒的延迟策略对字幕进行清洗以提升可读性。",
+    "caveats": [
+      "目前缺乏公开官网和文档，主要依赖社区口碑传播，稳定性与长期可用性存疑",
+      "非本地部署方案，涉及音频数据上传云端处理，对隐私敏感场景需谨慎评估"
+    ],
+    "alternatives": [
+      "Otter.ai",
+      "Microsoft Teams Live Captions"
+    ],
+    "scenarios": [
+      "teaching",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：联系开发者或查找其内部测试链接以获取访问权限（因无公开直达官网）",
+      "步骤2：在会议中开启麦克风监听，生成二维码供听众扫码选择目标语言，体验粤语/普通话混读下的字幕准确率"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "sunov6": {
+    "key": "sunov6",
+    "name": "Suno v6",
+    "date": "2026-09-11",
+    "updatedAt": "2026-12-06T08:09:05.311Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "音乐创作者、短视频博主及寻求版权合规的媒体从业者",
+    "tagline": "与音乐产业共建的AI生成平台，支持多模态输入与局部编辑",
+    "introduction": "Suno v6 是首个强调与音乐产业协作的生成式模型，提供旗舰版、探索版和免费迷你版三档服务。它支持从文本、音频、图像或视频起步生成音乐，并具备独特的“局部重绘”功能，允许用户修改单段歌词而不必重新生成整首歌曲，同时支持混拼自有作品。",
+    "caveats": [
+      "商用版权条款复杂，不同订阅档位对版权归属和使用范围有严格限制，需仔细查阅最新协议",
+      "高保真音质和长时长生成主要依赖付费旗舰版，免费版本在生成次数和音质上存在明显瓶颈"
+    ],
+    "alternatives": [
+      "Udio",
+      "AIVA"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Suno 官网并注册账号，选择适合当前需求的模型档位（如体验免费功能可选 v6-mini）",
+      "步骤2：尝试使用“Custom Mode”，上传一段参考音频或输入详细风格描述，生成后测试“Extend”或“Remix”功能以体验局部编辑能力"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "freescanapp": {
+    "key": "freescanapp",
+    "name": "FreeScan.app",
+    "date": "2026-09-11",
+    "updatedAt": "2026-12-06T08:09:05.884Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速审计网站并让 AI Agent 自动修复的前端开发者或独立站长",
+    "tagline": "结合 MCP 协议的智能站点审计与自动修复工具",
+    "introduction": "FreeScan.app 提供免费的单页站点审计服务，覆盖 SEO、AEO/GEO、安全、无障碍及设计维度，并附带证据与修复建议。其核心创新在于通过 Model Context Protocol (MCP) 将审计报告结构化输出，允许 Coding Agent 直接读取上下文并执行代码级修复，实现从诊断到解决的闭环。",
+    "caveats": [
+      "免费版本仅支持单页审计，全站深度扫描需升级 Pro 档",
+      "依赖外部 Coding Agent 环境（如 Claude Code）才能体验自动修复功能，纯手动用户价值有限"
+    ],
+    "alternatives": [
+      "Lighthouse",
+      "Screaming Frog"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 FreeScan.app 官网，输入待测试的 URL 进行免费单页审计",
+      "步骤2：查看生成的 Markdown 格式报告，若已配置支持 MCP 的 Coding Agent，尝试让 Agent 读取该报告并执行修复指令"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "iphoneduo": {
+    "key": "iphoneduo",
+    "name": "iPhone Duo",
+    "date": "2026-09-11",
+    "updatedAt": "2026-12-06T08:09:06.730Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "前端开发者、3D动画爱好者及UI设计师",
+    "tagline": "基于Three.js的iPhone折叠屏交互与视觉模拟演示",
+    "introduction": "该项目是一个纯浏览器端的静态Web应用，利用Three.js技术精确模拟了苹果首款折叠屏iPhone（iPhone Duo）的开合动画。它通过固定前视投影处理屏幕内容变形，并实现了随折叠角度变化的模糊与暗化效果，支持壁纸、启动器及自定义图片模式，旨在展示复杂的CSS/JS折叠过渡逻辑。",
+    "caveats": [
+      "本地运行需Python环境执行脚本下载Apple官方资产，直接打开HTML文件无法加载模型",
+      "项目依赖外部Apple资源链接，若源站变更可能导致资产准备失败"
+    ],
+    "alternatives": [
+      "Spline",
+      "Blender Web Export"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://iphone-duo-tawny.vercel.app 即可直接在浏览器中体验折叠动画，无需安装任何软件",
+      "步骤2：尝试切换“Custom”模式上传一张宽幅图片，拖动滑块观察内外屏内容的裁剪对齐与模糊过渡效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8766,
+    "directUrl": "https://iphone-duo-tawny.vercel.app",
+    "githubRepo": "chuspeeism/iphone-duo",
+    "stars": "190",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/chuspeeism/iphone-duo",
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-09-10",
+      "daysSincePush": 86,
+      "openIssues": 0,
+      "forks": 25,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "slowing"
+    },
+    "quickCommands": [
+      "git clone https://github.com/jadon7/iphone-duo.git"
+    ]
+  },
+  "desertantlabs": {
+    "key": "desertantlabs",
+    "name": "Desert Ant Labs",
+    "date": "2026-09-11",
+    "updatedAt": "2026-12-06T08:09:07.809Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 15,
+    "targetAudience": "关注隐私与成本的移动端/前端开发者",
+    "tagline": "面向移动端的端侧多模态小模型 SDK，零云成本运行",
+    "introduction": "Desert Ant Labs 提供语音、文本和视觉三类轻量级端侧模型 SDK，支持 Swift、Kotlin 和 JavaScript 快速集成。其核心优势在于完全本地推理，无需云端 API 调用或 Token 计量，适合对数据隐私敏感及希望降低服务器成本的应用场景。目前采用 Freemium 模式，每平台免费额度为 10 万 MAU。",
+    "caveats": [
+      "官网及 GitHub 仓库信息缺失，文档透明度低，可能存在接入稳定性风险",
+      "免费额度限制为每平台 10 万 MAU，超出后收费策略未公开"
+    ],
+    "alternatives": [
+      "TensorFlow Lite",
+      "Core ML",
+      "Whisper.cpp"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Desert Ant Labs 官方网站或联系团队获取 SDK 下载链接及 API Key（因公开仓库缺失）",
+      "步骤2：在 iOS (Swift) 或 Android (Kotlin) 项目中引入 SDK，尝试加载一个预置的语音识别或图像分类模型进行本地推理测试"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 8080,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "airpods5": {
+    "key": "airpods5",
+    "name": "AirPods 5",
+    "date": "2026-09-11",
+    "updatedAt": "2026-12-06T08:09:09.500Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "苹果生态用户及追求高品质音频体验的消费者",
+    "tagline": "苹果最新一代开放式主动降噪耳机，集成Siri AI与实时翻译功能",
+    "introduction": "AirPods 5 是一款采用开放式入耳设计的真无线耳机，其核心升级在于将主动降噪能力较前代提升50%，并深度整合了Siri AI助手以支持免提交互。此外，产品引入了Live Translation功能，旨在实现面对面的实时对话翻译，主要面向苹果生态系统内的硬件用户。",
+    "caveats": [
+      "作为硬件产品，无法通过软件直接试用或下载，需购买实体设备后方可体验完整功能",
+      "部分AI功能（如Siri AI增强版）可能依赖最新的iOS/macOS系统版本，旧款iPhone用户可能无法使用全部特性"
+    ],
+    "alternatives": [
+      "Sony WF-1000XM5",
+      "Bose QuietComfort Ultra Earbuds"
+    ],
+    "scenarios": [],
+    "experienceGuide": [
+      "步骤1：访问 Apple 官网或授权零售商页面查看 AirPods 5 的规格详情、颜色选项及发售信息",
+      "步骤2：若已拥有设备，前往“设置”>“蓝牙”完成配对，并在“辅助功能”中开启实时翻译测试效果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
     "directUrl": "",
     "githubRepo": null,
     "stars": null,
