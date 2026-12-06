@@ -3,7 +3,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:39.593Z",
+    "updatedAt": "2026-12-06T00:16:11.574Z",
     "product": {
       "key": "20002026",
       "name": "2000–2026",
@@ -39,7 +39,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:38.889Z",
+    "updatedAt": "2026-12-06T00:16:11.578Z",
     "product": {
       "key": "howstaleisyourai",
       "name": "How Stale Is Your AI?",
@@ -57,7 +57,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:38.891Z",
+    "updatedAt": "2026-12-06T00:16:11.576Z",
     "product": {
       "key": "stalejockpl",
       "name": "stale.jock.pl",
@@ -75,7 +75,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:38.892Z",
+    "updatedAt": "2026-12-06T00:16:11.577Z",
     "product": {
       "key": "warp",
       "name": "Warp",
@@ -93,7 +93,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:38.893Z",
+    "updatedAt": "2026-12-06T00:16:12.514Z",
     "product": {
       "key": "musework",
       "name": "MuseWork",
@@ -111,7 +111,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:39.604Z",
+    "updatedAt": "2026-12-06T00:16:12.304Z",
     "product": {
       "key": "gemini3838liveextendedthinking",
       "name": "Gemini 3.8 & 3.8 Live Extended Thinking",
@@ -129,7 +129,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:39.706Z",
+    "updatedAt": "2026-12-06T00:16:12.418Z",
     "product": {
       "key": "monid",
       "name": "monid",
@@ -147,7 +147,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:39.785Z",
+    "updatedAt": "2026-12-06T00:16:12.527Z",
     "product": {
       "key": "chatmannet",
       "name": "chat-man.net",
@@ -165,7 +165,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:40.413Z",
+    "updatedAt": "2026-12-06T00:16:13.104Z",
     "product": {
       "key": "tiun",
       "name": "tiun.",
@@ -183,7 +183,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:40.473Z",
+    "updatedAt": "2026-12-06T00:16:13.192Z",
     "product": {
       "key": "tabpfn35",
       "name": "TabPFN-3.5",
@@ -201,7 +201,7 @@
     "attempts": 0,
     "transient": true,
     "lastError": "fetch failed",
-    "updatedAt": "2026-12-05T14:05:40.729Z",
+    "updatedAt": "2026-12-06T00:16:13.692Z",
     "product": {
       "key": "pizzabot",
       "name": "Pizza Bot",
