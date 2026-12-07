@@ -90071,5 +90071,771 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "basalt": {
+    "key": "basalt",
+    "name": "Basalt",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:36.546Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 30,
+    "targetAudience": "拥有 NVIDIA Blackwell 显卡的本地 LLM 推理开发者",
+    "tagline": "专为 Blackwell 架构优化的本地 MoE 大模型推理引擎",
+    "introduction": "Basalt 是一款面向 NVIDIA Blackwell GPU (sm_120) 的高性能本地推理引擎，支持 Qwen、DeepSeek 等主流 MoE 模型。它通过智能内存管理将 VRAM 无法容纳的专家权重卸载至系统 RAM，并兼容 OpenAI/Anthropic API 协议，实现低延迟本地部署。",
+    "caveats": [
+      "硬件门槛极高：仅支持 NVIDIA Blackwell 系列显卡（如 RTX 5090）或 DGX Spark，旧款显卡完全无法运行。",
+      "环境依赖复杂：要求 CUDA 13、GCC 13+ 及特定 glibc 版本，Ubuntu 22.04 等常见发行版需从源码编译或使用容器。"
+    ],
+    "alternatives": [
+      "llama.cpp",
+      "vLLM"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并检查环境，确保已安装 CUDA 13 和 CMake 3.24+，执行 `git clone https://github.com/jesdga95/basalt && cd basalt`。",
+      "步骤2：使用 CMake 构建二进制文件（指定 `-DBASALT_MODELS=all`），下载对应模型的 `.basalt` 权重文件，配置 `basalt_config.json` 后运行 `bin/basalt serve` 启动服务。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/jesdga95/basalt",
+    "githubRepo": "jesdga95/basalt",
+    "stars": "3634",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/jesdga95/basalt",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-07",
+      "daysSincePush": 0,
+      "openIssues": 333,
+      "forks": 683,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.7.1",
+        "publishedAt": "2026-12-06"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/jesdga95/basalt && cd basalt",
+      "pip install -r requirements.txt"
+    ]
+  },
+  "pandaprobe": {
+    "key": "pandaprobe",
+    "name": "PandaProbe",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:36.996Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要调试、评测并优化 LLM Agent 行为的开发者",
+    "tagline": "开源 Agent 工程平台，通过追踪与评测让代理从失败中学习",
+    "introduction": "PandaProbe 是一个专为 AI Agent 设计的开源工程平台，提供执行追踪（Trace）、质量评测（Evaluate）和反馈闭环（Learn）三大核心组件。它能记录模型调用、工具使用及延迟成本，帮助开发者可视化 Agent 的执行路径，并通过自动化评估识别任务失败原因，最终将错误证据转化为可复用的指导规则以优化 Agent 表现。",
+    "caveats": [
+      "采用 AGPL-3.0 协议，若用于商业 SaaS 服务需注意开源合规性风险",
+      "主要面向 Python 生态，非 Python 技术栈的 Agent 集成可能需要额外适配"
+    ],
+    "alternatives": [
+      "LangSmith",
+      "Arize Phoenix"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并安装依赖：git clone https://github.com/chirpz-ai/pandaprobe.git && cd pandaprobe && pip install -e .",
+      "步骤2：参考官方文档配置 SDK，在现有 Agent 代码中注入 PandaProbe 追踪器，运行一次包含潜在错误的任务以查看 Trace 视图和自动生成的改进建议"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://www.pandaprobe.com/",
+    "githubRepo": "chirpz-ai/pandaprobe",
+    "stars": "1969",
+    "license": "AGPL-3.0",
+    "ogImage": "https://www.pandaprobe.com/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-02",
+      "daysSincePush": 5,
+      "openIssues": 18,
+      "forks": 319,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.10.0",
+        "publishedAt": "2026-12-02"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/chirpz-ai/pandaprobe.git"
+    ]
+  },
+  "tinydvd": {
+    "key": "tinydvd",
+    "name": "TinyDVD",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:37.810Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有大量实体DVD且希望保留菜单特典的影音爱好者",
+    "tagline": "将DVD无损压缩至2GB并保留完整菜单与特典的本地化工具",
+    "introduction": "TinyDVD 是一款基于 Python 开发的开源工具，旨在将标准 DVD 光盘转换为约 2GB 的 .tdvd 格式文件。它通过智能编码在大幅减小体积的同时，完整保留了原始 DVD 的交互式菜单、导演评论音轨及花絮特典。软件提供原生桌面应用和内置 Web 服务器两种播放模式，支持通过局域网或 Tailscale 远程流式播放。",
+    "caveats": [
+      "仅支持 macOS 和 Linux 系统，Windows 用户无法直接使用；转换过程耗时较长且需要至少 13GB 的临时磁盘空间。",
+      "Web 播放器默认不支持 HTTPS，直接暴露于公网存在安全风险，官方强烈建议配合 Tailscale 等内网穿透工具使用。"
+    ],
+    "alternatives": [
+      "HandBrake",
+      "MakeMKV"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库后运行 ./install 脚本自动安装依赖（如 ffmpeg, sdl2 等）并配置环境，macOS 用户需确保已安装 Homebrew。",
+      "步骤2：启动 tinydvd 应用，插入 DVD 光盘点击 Import 进行转码；完成后使用 `tinydvd --serve` 启动本地 Web 服务，通过浏览器访问 localhost:8080 体验带密码保护的网页版 DVD 播放功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/boutell/tinydvd",
+    "githubRepo": "boutell/tinydvd",
+    "stars": "51",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/boutell/tinydvd",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-06",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install cmake pkg-config mpv sdl2 cairo pango zlib ffmpeg python@3.12"
+    ]
+  },
+  "icmarchitect": {
+    "key": "icmarchitect",
+    "name": "icm-architect",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:40.729Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用多Agent框架或希望简化工作流结构的开发者",
+    "tagline": "将流程转化为文件夹即代理架构的开源技能",
+    "introduction": "icm-architect 是一个遵循 Agent Skills 格式的开源技能，旨在通过“可解释上下文方法论”（ICM）将复杂流程重构为直观的文件夹结构。它利用编号目录表示序列、层级表示上下文范围、Markdown文件表示状态，从而替代传统的编排代码。该工具支持构建新工作区或重构现有仓库，确保任何兼容 SKILL.md 协议的 AI 代理都能读取并执行任务。",
+    "caveats": [
+      "需要手动将文件夹放入特定 Agent 的技能目录中，不同客户端路径配置略有差异",
+      "核心逻辑依赖 Markdown 文件和文件夹命名规范，对非结构化数据迁移需人工审核映射图"
+    ],
+    "alternatives": [
+      "LangChain",
+      "AutoGen"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库 `gh repo clone RinDig/icm-architect`，并将整个 `icm-architect` 文件夹复制到你的 Agent 技能目录（如 Claude Code 的 `~/.claude/skills/` 或 Codex 的 `~/.agents/skills/`）。",
+      "步骤2：在支持的 Agent 中发起对话，输入指令“ICM this”或“build me a workspace for [具体流程]”，观察其生成的文件夹结构与 AGENTS.md 入口文件。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/RinDig/icm-architect",
+    "githubRepo": "RinDig/icm-architect",
+    "stars": "7698",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-10-24",
+      "daysSincePush": 44,
+      "openIssues": 19,
+      "forks": 695,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone RinDig/icm-architect"
+    ]
+  },
+  "dlnew": {
+    "key": "dlnew",
+    "name": "dl.new",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:41.316Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "使用 Claude Code/OpenCode 等代理且希望固定预算的开发者",
+    "tagline": "为编程代理提供 DeepSeek/Kimi/GLM 的固定包周路由服务",
+    "introduction": "dl.new 是一个专为 AI 编程代理（如 Claude Code、OpenCode）设计的模型路由网关，聚合了 DeepSeek、Kimi、GLM 和 Hy4 等开源/低成本模型。它通过单一 API Key 接入，采用固定周费模式而非按 Token 计费，旨在消除用量波动带来的账单焦虑，并自动处理上下文缓存以优化成本。",
+    "caveats": [
+      "免费层仅包含 DeepSeek V4.1 Flash，高级模型（如 Kimi K3.1）需付费订阅 Plus 或 Max 计划才能解锁。",
+      "每周额度在周一 UTC 00:00 重置，若中途耗尽则请求暂停直至重置或升级，无法即时追加购买小额度。"
+    ],
+    "alternatives": [
+      "OpenRouter",
+      "LiteLLM"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 dl.new 官网，点击 'Get Started' 或使用 GitHub 账号登录以获取免费额度。",
+      "步骤2：在终端运行安装命令 `curl -fsSL https://dl.new/install.sh | sh`，随后在项目目录执行 `dl claude`（或其他代理名称）完成自动配置与启动。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://dl.new/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://dl.new/og.png?v=13",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "rootbar": {
+    "key": "rootbar",
+    "name": "Rootbar",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:42.278Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "多项目并行开发且使用 macOS 的开发者或重度用户",
+    "tagline": "macOS Dock 上方按项目自动归类窗口的效率工具",
+    "introduction": "Rootbar 是一款 macOS 原生应用，在 Dock 上方提供一条可交互的项目栏。它通过关联文件夹路径，自动将终端、编辑器窗口和浏览器标签页归类到对应项目中，支持实时预览与快速切换，旨在解决传统 ⌘ Tab 仅按应用分类导致的上下文混乱问题。",
+    "caveats": [
+      "系统兼容性限制严格：仅支持 Apple Silicon 芯片及 macOS 26 (Tahoe) 或更高版本，Intel Mac 无法运行。",
+      "免费试用期短：仅提供 3 天免费试用，之后需付费订阅才能继续使用。"
+    ],
+    "alternatives": [
+      "AltTab",
+      "Rectangle",
+      "Magnet"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 rootbar.app 下载并安装 .dmg 文件，确保你的 Mac 为 M系列芯片且已升级至最新测试版 macOS。",
+      "步骤2：首次启动后，添加一个包含代码项目的文件夹作为“Project”，然后打开该目录下的终端和 VS Code，尝试按下 Option+Space 呼出 Rootbar 查看窗口是否自动归类。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://rootbar.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://rootbar.app/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "musicrank": {
+    "key": "musicrank",
+    "name": "musicrank",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:46.631Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "音乐行业从业者、数据分析师及深度乐迷",
+    "tagline": "聚合全球12大平台榜单，一站式查看歌曲跨国表现",
+    "introduction": "MusicRank 是一个专注于音乐数据聚合的在线工具，整合了 Spotify、Apple Music、YouTube 等 12 个主流平台的 756 张实时榜单。用户只需输入歌曲名称或艺人，即可在一个界面中直观对比该作品在全球不同地区及平台上的排名变化与综合成绩，消除多平台切换查询的信息孤岛。",
+    "caveats": [
+      "数据更新频率依赖各源平台 API 限制，可能存在分钟级至小时级的延迟，非绝对实时。",
+      "部分小众地区或非英语系国家的榜单覆盖度可能不如头部市场完善，需结合具体需求验证。"
+    ],
+    "alternatives": [
+      "Chartmetric",
+      "Soundcharts"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://musicrank.org/ ，在首页搜索框中输入一首近期热门歌曲（如 'Espresso'）或艺人名称。",
+      "步骤2：查看生成的全球榜单聚合视图，尝试筛选特定国家或平台，观察同一首歌在不同市场的排名差异。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://musicrank.org/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "rex": {
+    "key": "rex",
+    "name": "Rex",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:46.962Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "需要跨设备无缝访问终端的开发者和运维人员",
+    "tagline": "Ghostty团队打造的免费终端复用器，实现多端无缝连接",
+    "introduction": "Rex是由Ghostty团队开发的终端复用工具，支持macOS、iOS/iPadOS及Windows平台。它通过本地服务器架构，允许用户从任何兼容设备安全地接入并控制远程或本地终端会话，强调数据隐私与免费使用。",
+    "caveats": [
+      "macOS版本要求系统为15.0或更高，旧版Mac无法安装",
+      "iOS版本要求iOS 26或更高（注：当前最新为iOS 18，此处可能指未来版本或特定测试版，普通用户暂不可用）"
+    ],
+    "alternatives": [
+      "tmux",
+      "Zellij"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.superlogical.com/rex/download，根据操作系统下载对应客户端（macOS直接下载，Windows/Linux需加入早期访问列表）",
+      "步骤2：在目标机器上运行 Rex Server，然后在另一台设备（如iPhone或Mac）上使用 Rex App 连接该服务器，体验终端会话的持久化与跨设备切换"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://www.superlogical.com/rex/download",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.superlogical.com/rex/og.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "nibbu": {
+    "key": "nibbu",
+    "name": "Nibbu",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:47.719Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "一次性买断",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Mac 且希望优化刘海屏交互与通知管理的用户",
+    "tagline": "将 Mac 刘海转化为多功能灵动岛，集成审批、媒体与社交动态",
+    "introduction": "Nibbu 是一款 macOS 原生应用，通过接管屏幕顶部刘海区域实现类似 iOS 灵动岛的交互体验。它聚合了音乐控制、会议状态、Claude Code 等 AI Agent 的权限审批以及社交媒体通知，支持从刘海直接展开为手机或平板视图进行快速操作。",
+    "caveats": [
+      "仅支持 macOS 26 Tahoe 及更高版本，旧系统无法安装",
+      "部分高级功能（如云端文件加密存储）需订阅 Nibbu Pro 服务"
+    ],
+    "alternatives": [
+      "NotchNook",
+      "Boring Notch"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 nibbu.online 下载并安装 .dmg 文件，确保系统已升级至 macOS 26",
+      "步骤2：在设置中连接 Claude Code 或添加社交媒体账号，尝试触发一次命令审批以体验刘海弹窗交互"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://nibbu.online/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://nibbu.online/img/og-card.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "opsh": {
+    "key": "opsh",
+    "name": "Opsh",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:51.298Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 5,
+    "targetAudience": "需要批量管理 Linux 服务器且重视操作审计的运维工程师",
+    "tagline": "基于 SSH 的终端 AI 助手，通过自然语言描述任务并安全执行远程命令",
+    "introduction": "Opsh 是一个运行在本地终端的 AI 代理，允许用户用自然语言描述运维任务，自动规划并在选定的 Linux 服务器上通过 SSH 执行。它内置了严格的安全机制，包括命令风险分类、执行前人工审批、敏感信息脱敏以及不可篡改的审计日志，支持 Anthropic、OpenAI 及本地模型等多种后端。",
+    "caveats": [
+      "直接以远程用户权限执行真实命令，误操作可能导致生产环境故障，必须仔细审查每个执行计划",
+      "首次使用需手动配置 API Key 并确保 ~/.ssh/config 正确导入主机列表，对纯新手有一定门槛"
+    ],
+    "alternatives": [
+      "Ansible",
+      "Claude Code"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `curl -fsSL https://opsh.dev/install.sh | sh` 安装二进制文件，重启 Shell 后输入 `opsh` 启动",
+      "步骤2：在 TUI 界面中运行 `/models` 选择提供商并粘贴 API Key，随后尝试输入一个只读任务（如“检查所有主机的磁盘空间”）体验其规划与执行流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://opsh.dev/",
+    "githubRepo": "opsh-dev/opsh",
+    "stars": "23",
+    "license": "MIT",
+    "ogImage": "https://opsh.dev/assets/opsh-terminal.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-06",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.5",
+        "publishedAt": "2026-12-06"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://opsh.dev/install.sh | sh"
+    ]
+  },
+  "ultramock": {
+    "key": "ultramock",
+    "name": "Ultramock",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:51.722Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速制作高质量产品宣传图或视频的独立开发者与设计师",
+    "tagline": "无需3D技能，在浏览器中生成专业级产品演示视频与静态图",
+    "introduction": "Ultramock 是一款基于 Web 的 3D 视觉创作工具，允许用户将应用截图或录屏导入预制的 3D 设备模型（如手机、笔记本）中。它通过简化的相机控制、景深模拟和关键帧动画功能，让用户无需掌握 Blender 等复杂软件即可生成用于营销和展示的精美图像及视频。此外，它支持 MCP 协议，可与 AI 编程助手联动进行自动化场景编辑。",
+    "caveats": [
+      "依赖浏览器性能，渲染高分辨率视频时可能对显卡有一定要求且耗时较长",
+      "高级模板和导出分辨率可能受限于付费订阅层级"
+    ],
+    "alternatives": [
+      "Rotato",
+      "Mockup World",
+      "Adobe Dimension"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 ultramock.io 并注册账号，安装 Chrome 扩展以便直接捕获当前浏览器标签页作为素材",
+      "步骤2：选择一个预设的设备模板（如 iPhone 15 Pro），导入截图，调整相机角度和光照，尝试使用“Auto-motion”功能生成一段简单的旋转展示视频并导出"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.ultramock.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.ultramock.io/META.jpg?v=2026-11-06",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "strata": {
+    "key": "strata",
+    "name": "Strata",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:53.318Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 15,
+    "targetAudience": "拥有独立显卡或大内存 Mac 的本地 AI 爱好者与开发者",
+    "tagline": "免账号本地运行 Qwen4 等大模型的开源桌面应用",
+    "introduction": "Strata 是一款基于 C++ 开发的开源桌面客户端，旨在让用户在本地计算机上无缝运行包括 Qwen4、Qwen3.8 及腾讯 Hy4-Flash 在内的多种大型语言模型。它通过提供针对不同显存规格优化的量化模型包（如 Strata Compact/Balanced/Ultra），实现了无需云端账号即可进行聊天、代码生成及图像处理的离线体验。",
+    "caveats": [
+      "对硬件要求较高，虽然最低支持 6GB 显存，但流畅运行推荐模型通常需要 12GB 以上显存或 16GB+ 统一内存的 Mac。",
+      "首次使用需手动下载数 GB 至数十 GB 不等的模型权重文件，且不同量化版本在精度与速度间存在权衡，需根据硬件自行选择。"
+    ],
+    "alternatives": [
+      "Ollama",
+      "LM Studio"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应操作系统的最新安装包并安装。",
+      "步骤2：启动应用后，在模型库中选择适配你硬件显存的 Qwen4 量化包（如 12GB 显存选 Strata Compact）进行下载并加载测试对话。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/Niko1221/Strata",
+    "githubRepo": "Niko1221/Strata",
+    "stars": "54974",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/Niko1221/Strata",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-05",
+      "daysSincePush": 1,
+      "openIssues": 2452,
+      "forks": 6346,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.2.28",
+        "publishedAt": "2026-12-05"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone Niko1221/Strata"
+    ]
+  },
+  "2026yearincode": {
+    "key": "2026yearincode",
+    "name": "2026 Year in Code",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:55.505Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望快速生成并分享年度编码成就的开发者",
+    "tagline": "输入用户名即可生成可分享的GitHub年度编码故事卡",
+    "introduction": "该工具通过读取GitHub公开API数据，将用户的提交记录、连续打卡天数、星标数及编程语言分布转化为可视化的年度故事。用户无需登录或授权，仅需输入用户名即可实时生成包含多种样式和配色的分享卡片。",
+    "caveats": [
+      "依赖GitHub API速率限制，高并发下可能加载失败或数据延迟",
+      "仅展示2026年数据，无法回溯往年历史或自定义时间范围"
+    ],
+    "alternatives": [
+      "GitHub Wrapped (官方/第三方类似)",
+      "Spotify Wrapped (概念参考)"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://git-wrapped.com/2026，在首页输入框中填入任意活跃的GitHub用户名",
+      "步骤2：点击生成按钮，观看自动播放的年度编码故事动画，并在结束后选择喜欢的卡片样式进行下载或分享"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://git-wrapped.com/2026",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://git-wrapped.com/og/git-wrapped-2026.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "qwen435ba3b": {
+    "key": "qwen435ba3b",
+    "name": "Qwen4-35B-A3B",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:55.735Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "具备多卡GPU资源的大模型开发者与研究者",
+    "tagline": "Qwen4系列首个开放权重多模态MoE模型，支持百万上下文",
+    "introduction": "该模型是Qwen4系列中首个采用混合专家（MoE）架构的多模态大语言模型，总参数量约57B但激活参数仅3.5B，兼顾性能与推理效率。它原生支持图像-文本输入，并具备长达1M token的上下文窗口能力，适用于复杂文档分析与长视频理解场景。",
+    "caveats": [
+      "尽管为MoE架构，全量加载仍需大量显存（建议24GB+ VRAM或量化版本），普通消费级显卡难以直接运行原始FP16权重",
+      "目前无官方在线Demo，用户必须自行部署vLLM/SGLang等推理引擎才能体验完整功能"
+    ],
+    "alternatives": [
+      "Llama-3.2-Vision",
+      "InternVL2",
+      "Qwen2.5-VL"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保环境已安装Python及CUDA驱动，通过pip install vllm安装推理框架",
+      "步骤2：执行命令 'vllm serve \"Qwen/Qwen4-35B-A3B\"' 启动服务，随后使用curl调用OpenAI兼容接口进行图文问答测试"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "githubRepo": null,
+    "stars": null,
+    "license": "Apache-2.0",
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "hidetherest": {
+    "key": "hidetherest",
+    "name": "HideTheRest",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:55.846Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "一次性买断",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "需要屏蔽屏幕干扰区域的 Mac 用户",
+    "tagline": "通过快捷键在 Mac 任意应用上绘制遮罩以隐藏干扰区域",
+    "introduction": "HideTheRest 是一款 macOS 原生工具，允许用户在任意应用程序上方绘制矩形区域进行黑屏、模糊或隐藏处理。它不依赖浏览器扩展或系统权限修改，而是作为顶层覆盖层工作，支持跨窗口和显示器保存布局配置。",
+    "caveats": [
+      "仅支持 macOS 平台，Windows 和 Linux 用户无法使用",
+      "遮罩层可能遮挡底层应用的交互元素，需精确调整位置以避免误操作"
+    ],
+    "alternatives": [
+      "HazeOver",
+      "Focus"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网购买并下载 .dmg 安装包，完成安装后授予辅助功能权限（如需）",
+      "步骤2：打开任意应用（如 YouTube 或 Slack），按下 ⌃⇧H 启动编辑器，拖拽鼠标框选需要隐藏的侧边栏或推荐流，按 Return 键确认生效"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://hidetherest.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://hidetherest.com/assets/og/hidetherest-share-2026-12.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "howenigmaworks": {
+    "key": "howenigmaworks",
+    "name": "How Enigma Works",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07T08:09:58.461Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "密码学爱好者、历史研究者及科普教育者",
+    "tagline": "互动式恩尼格玛密码机原理拆解与模拟工具",
+    "introduction": "该项目通过静态网页形式，提供从基础电路到完整机械结构的恩尼格玛密码机逐步拆解教程。内置基于 Three.js 的 3D 可视化模型，支持用户实时调整转子、反射器及插线板设置，并生成可分享的加密链接以进行消息传递。",
+    "caveats": [
+      "依赖 WebGL 渲染 3D 组件，老旧设备或禁用硬件加速的浏览器可能出现卡顿或显示异常",
+      "作为纯前端静态站点，无后端存储功能，所有加密状态仅存在于 URL 哈希中，关闭页面即丢失未保存的设置"
+    ],
+    "alternatives": [
+      "Enigma Simulator (CyberScape)",
+      "Cryptii Enigma"
+    ],
+    "scenarios": [
+      "teaching",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://raemond.com/enigma/ 阅读交互式原理图解，点击“Machine”进入模拟界面",
+      "步骤2：在模拟界面中尝试调整转子顺序和初始位置，输入一段文本观察灯光变化，并复制生成的分享链接发送给他人验证解密效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://raemond.com/enigma/",
+    "githubRepo": "RaemondBW/enigma",
+    "stars": "7",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/RaemondBW/enigma",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-06",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": []
   }
 }
