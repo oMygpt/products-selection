@@ -91606,5 +91606,858 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "chromedevtoolsmcp": {
+    "key": "chromedevtoolsmcp",
+    "name": "chrome-devtools-mcp",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:27.799Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用AI编码助手进行前端调试与自动化测试的开发者",
+    "tagline": "让AI编码代理直接控制并调试真实Chrome浏览器",
+    "introduction": "chrome-devtools-mcp 是一个基于 Model-Context-Protocol (MCP) 的服务器，允许 Claude、Cursor 等 AI 编码代理通过 Puppeteer 控制实时 Chrome 实例。它提供网络请求分析、控制台日志读取、截图及性能追踪等功能，将 DevTools 的强大能力赋予 AI 以实现可靠的自动化调试。",
+    "caveats": [
+      "默认开启 Google 使用统计收集，需手动添加 --no-usage-statistics 参数禁用",
+      "仅官方支持 Google Chrome 和 Chrome for Testing，其他 Chromium 内核浏览器不保证兼容"
+    ],
+    "alternatives": [
+      "Playwright MCP",
+      "Puppeteer Core"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保本地已安装 Node.js LTS 版本和最新稳定版 Chrome，并在 MCP 客户端配置文件中添加 npx chrome-devtools-mcp@latest 启动命令",
+      "步骤2：在 AI 对话中尝试指令如“打开 example.com 并检查控制台错误”或“记录当前页面的性能 Trace”，观察 AI 是否成功调用工具返回结果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "githubRepo": "ChromeDevTools/chrome-devtools-mcp",
+    "stars": "62451",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/ChromeDevTools/chrome-devtools-mcp",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 0,
+      "openIssues": 78,
+      "forks": 5270,
+      "archived": false,
+      "latestRelease": {
+        "tag": "chrome-devtools-mcp-v1.15.0",
+        "publishedAt": "2026-12-02"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone ChromeDevTools/chrome-devtools-mcp"
+    ]
+  },
+  "clx06": {
+    "key": "clx06",
+    "name": "Clx 0.6",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:28.536Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要分发独立 Lua 原生可执行文件的开发者",
+    "tagline": "将 Lua 5.5 脚本编译为无依赖原生可执行文件的 AOT 编译器",
+    "introduction": "clx 是一个跨平台的 Lua 5.5 提前编译（AOT）工具，能将 Lua 脚本直接转换为独立的 C++ 原生二进制文件。它消除了对 Lua 解释器或虚拟机的运行时依赖，生成的程序启动速度快且体积小巧。该工具完全兼容标准 Lua 语言特性及 C API，并通过了官方 Lua 5.5.1 测试套件验证。",
+    "caveats": [
+      "Linux 预构建二进制包要求 glibc >= 2.39，旧版发行版需从源码编译",
+      "目前处于 Beta 阶段，部分极端性能场景可能不如专用 JIT 实现，且动态加载功能需额外开启"
+    ],
+    "alternatives": [
+      "LuaJIT",
+      "MoonScript"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并运行 ./build.sh install (macOS/Linux) 或 build.bat install (Windows) 完成本地环境搭建",
+      "步骤2：使用命令 clx examples/hello/hello.lua 编译示例脚本，随后运行生成的 ./hello 可执行文件以验证零依赖运行效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://samyeyo.github.io/clx/",
+    "githubRepo": "samyeyo/clx",
+    "stars": "211",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/samyeyo/clx",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-05",
+      "daysSincePush": 3,
+      "openIssues": 0,
+      "forks": 11,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.6.0",
+        "publishedAt": "2026-12-05"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/samyeyo/clx.git"
+    ]
+  },
+  "minimail": {
+    "key": "minimail",
+    "name": "Minimail",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:29.008Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "拥有多个 Gmail 账号且使用 Claude Code 的开发者",
+    "tagline": "基于 Bun 的多 Gmail 极简客户端，原生支持 AI 代理操作邮件",
+    "introduction": "Minimail 是一款运行在本地 Mac 上的极简邮件客户端，专为管理多个 Gmail 账号设计。它通过键盘驱动交互（如 Cmd+K 命令面板）提供高效的收件箱体验，并深度集成 Claude 进行摘要、草稿生成和语法修正，无需额外 API Key。此外，它暴露 MCP 接口，允许 Claude Code 等 AI 代理直接搜索、阅读或发送邮件。",
+    "caveats": [
+      "强依赖本地环境：必须安装 Bun 运行时，且部分 AI 功能依赖本地已登录的 Claude CLI，非纯 Web 服务。",
+      "平台限制与隐私权衡：目前主要面向 macOS 优化（Dock 角标通知），虽无云端服务器但需授予 Gmail 修改权限给本地应用。"
+    ],
+    "alternatives": [
+      "Superhuman",
+      "Thunderbird",
+      "Gmail (Web)"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已安装 Bun 和 Claude CLI，克隆仓库后运行 `bun install`，随后执行 `bun run demo` 并在浏览器访问 localhost:8787 体验模拟数据。",
+      "步骤2：若要连接真实邮箱，运行 `bun start` 启动本地服务，按提示授权 Gmail 账号，并尝试使用 `Cmd+J` 让 Claude 自动起草回复或通过 MCP 配置让 AI 代理接管邮件处理。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8787,
+    "directUrl": "https://github.com/riseandignite/minimail",
+    "githubRepo": "riseandignite/minimail",
+    "stars": "52",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/riseandignite/minimail",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 6,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "bun install",
+      "bun run demo",
+      "bun run app",
+      "bun start"
+    ]
+  },
+  "postbird": {
+    "key": "postbird",
+    "name": "Postbird",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:32.462Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "追求极致启动速度与低内存占用的 PostgreSQL 开发者",
+    "tagline": "基于 Electrobun 的极速轻量级 Postgres GUI 客户端",
+    "introduction": "Postbird 是一款使用 TypeScript、Electrobun 和 Bun 重写的跨平台 PostgreSQL 图形界面客户端。它利用操作系统原生 Webview 实现亚 80 毫秒冷启动和约 45MB 的空闲内存占用，提供完整的数据库浏览、内联编辑及隐私优先的本地 AI SQL 助手功能。",
+    "caveats": [
+      "macOS 版本要求系统为 14+，旧版 macOS 用户无法直接安装官方构建包",
+      "AI 助手功能依赖本地已安装的 CLI 工具（如 Claude Code, Ollama）或配置云端 API Key，开箱即用需额外环境准备"
+    ],
+    "alternatives": [
+      "DBeaver",
+      "TablePlus",
+      "pgAdmin"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网或 GitHub Releases 页面下载对应操作系统的安装包（macOS 推荐 Homebrew: brew install --cask postbird）",
+      "步骤2：安装后打开应用，添加一个本地或远程 PostgreSQL 连接，尝试在查询编辑器中使用 Cmd+K/Ctrl+K 调用 AI 助手生成 SQL 语句"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://postbirdapp.com/",
+    "githubRepo": "Paxa/postbird",
+    "stars": "1713",
+    "license": "MIT",
+    "ogImage": "https://postbirdapp.com/assets/og-image.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 0,
+      "openIssues": 14,
+      "forks": 131,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.9.3",
+        "publishedAt": "2026-12-07"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone git@github.com:Paxa/postbird.git",
+      "bun install",
+      "bun start",
+      "bun test",
+      "bun run test:ui",
+      "bun run dist"
+    ]
+  },
+  "platenreader": {
+    "key": "platenreader",
+    "name": "Platen Reader",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:32.926Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "追求极简、无追踪体验的 macOS EPUB/MOBI 阅读者",
+    "tagline": "macOS 原生极速 EPUB 阅读器，双击即读零配置",
+    "introduction": "Platen Reader 是一款基于 Swift 开发的 macOS 原生电子书阅读器，采用文档驱动架构，支持 EPUB、MOBI、AZW3 等主流格式。它摒弃了传统书库管理概念，通过 WKWebView 结合 foliate-js 实现秒级渲染，主打“双击即开”的 Preview 式交互体验。软件完全离线运行，除可选更新检查外无任何网络请求，确保用户隐私与数据本地化。",
+    "caveats": [
+      "仅支持 macOS 平台，且编译或运行需要 Xcode 16+ 和 macOS 14+ 环境，对旧系统不友好。",
+      "目前处于 M1 开发阶段（非最终稳定版），部分高级功能如固定布局书籍的高亮笔记可能受限或不完整。"
+    ],
+    "alternatives": [
+      "Calibre",
+      "Apple Books"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库 `gh repo clone shahidhussain/platen-reader`，使用 Xcode 打开 `PlatenReader.xcodeproj` 并运行 PlatenReader Scheme 进行本地构建。",
+      "步骤2：准备一个无 DRM 的 EPUB 文件，在应用中使用 File > Open 直接打开，测试双击翻页、目录跳转及书签功能，验证其“无导入步骤”的流畅度。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/shahidhussain/platen-reader",
+    "githubRepo": "shahidhussain/platen-reader",
+    "stars": "20",
+    "license": "MPL-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/shahidhussain/platen-reader",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.31",
+        "publishedAt": "2026-11-29"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone shahidhussain/platen-reader"
+    ]
+  },
+  "triggerdev": {
+    "key": "triggerdev",
+    "name": "Trigger.dev",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:35.312Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "构建长时运行 AI 代理的 TypeScript 开发者",
+    "tagline": "基于 TypeScript 的持久化 AI 代理与任务编排平台",
+    "introduction": "Trigger.dev 是一个开源平台，允许开发者使用 TypeScript 构建具备重试、队列和可观测性的持久化 AI 代理及工作流。它解决了传统 Serverless 环境中的超时限制，支持长时间运行的任务、人机交互（Human-in-the-loop）以及实时前端数据流传输。",
+    "caveats": [
+      "虽然核心代码开源，但生产环境部署通常依赖其托管云服务或复杂的自托管基础设施配置。",
+      "主要面向 TypeScript/Node.js 生态，非 JS 技术栈团队集成成本较高。"
+    ],
+    "alternatives": [
+      "Temporal.io",
+      "LangGraph"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `npx @trigger.dev/cli@latest init` 初始化一个新的 Trigger.dev 项目并登录账号。",
+      "步骤2：创建一个简单的 Task，例如调用 LLM API 并模拟耗时操作，通过 `trigger.dev dev` 命令在本地观察任务执行日志和状态流转。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3030,
+    "directUrl": "https://trigger.dev/",
+    "githubRepo": "triggerdotdev/trigger.dev",
+    "stars": "16923",
+    "license": "Apache-2.0",
+    "ogImage": "https://trigger.dev/assets/og-image-hAiXVmBp.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 0,
+      "openIssues": 279,
+      "forks": 1570,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v4.9.4",
+        "publishedAt": "2026-12-08"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "buffy": {
+    "key": "buffy",
+    "name": "Buffy",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:36.849Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "希望零成本使用无限AI编码与自动化任务的开发者及极客用户",
+    "tagline": "广告支持的免费无限AI编码助手，支持多端同步与本地运行",
+    "introduction": "Freebuff 是一款由 Codebuff 团队开发的 AI 代理平台，通过广告收入模式提供免费的无限次模型调用。它集成了 DeepSeek V4.1 Flash 等高性能模型，支持在桌面、浏览器、终端和移动端并行运行编码代理，实现代码生成、网站构建及日常任务自动化。",
+    "caveats": [
+      "商业模式依赖广告支持，部分高级模型（如 GPT-6 Luna）或特定功能可能需要付费订阅才能解锁完整权限",
+      "虽然宣称免费无限，但实际体验中可能因服务器负载出现速率限制或降级至较小上下文窗口的模型"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Windsurf",
+      "GitHub Copilot"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 freebuff.com 下载并安装 Freebuff Desktop 客户端，或通过 npm install -g freebuff 安装 CLI 版本",
+      "步骤2：启动应用后，尝试输入自然语言指令（如“创建一个简单的 React 待办事项列表”），观察其如何自动识别文件结构、编写代码并运行检查"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://freebuff.com/",
+    "githubRepo": "CodebuffAI/freebuff",
+    "stars": "14574",
+    "license": "Apache-2.0",
+    "ogImage": "https://freebuff.com/opengraph-image.png?v=2026-12-07-suite-2",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 0,
+      "openIssues": 329,
+      "forks": 1585,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install -g freebuff",
+      "git clone https://github.com/CodebuffAI/freebuff.git",
+      "bun install",
+      "bun up",
+      "bun dev"
+    ]
+  },
+  "weavecodemax": {
+    "key": "weavecodemax",
+    "name": "Weave Code Max",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:37.261Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "寻求低成本自动化编码辅助的个人开发者或小团队",
+    "tagline": "每月10美元的低成本AI编程代理订阅服务",
+    "introduction": "Weave Code Max 是一款基于 Web 的 AI 编程代理产品，主打高性价比的月度订阅模式。它通过云端运行智能算法来理解工程任务，旨在为开发者提供自动化的代码生成、调试及优化支持，降低传统高端 AI 编程工具的使用门槛。",
+    "caveats": [
+      "缺乏公开的 GitHub 仓库或技术文档，透明度较低，可能存在数据隐私顾虑",
+      "官网描述侧重于“工程团队数据分析”，与“Coding Agent”定位存在语义模糊，实际功能边界需试用确认"
+    ],
+    "alternatives": [
+      "Cursor",
+      "GitHub Copilot",
+      "Replit Agent"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://app.weaveos.com/start?plan=max 注册账号并选择 Max 套餐进行支付绑定",
+      "步骤2：在控制台输入一个具体的小型编码任务（如编写 Python 爬虫或修复特定 Bug），观察其自主执行能力与结果质量"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "https://app.weaveos.com/start?plan=max",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://app.weaveos.com/opengraph-image.png?opengraph-image.3gtz1py5qzl-f.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "callhomebycasco": {
+    "key": "callhomebycasco",
+    "name": "Callhome by Casco",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:37.788Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要测试 Webhook 回调的 AI Agent 开发者",
+    "tagline": "专为 Coding Agent 设计的零配置 MCP 回调捕获服务",
+    "introduction": "Callhome 是一个基于 Model Context Protocol (MCP) 的开源 webhook 回调捕手，允许 AI 编码助手通过 Streamable HTTP 直接创建临时收件箱并监听 HTTP、HTTPS 及 DNS 回调。它无需注册或 API Key，支持 JA4 指纹识别和模拟响应规则，旨在简化 Agent 在开发过程中对网络交互的自测与调试流程。",
+    "caveats": [
+      "公共实例有严格配额限制（每 IP 每小时仅 30 次创建，默认 TTL 30 分钟），不适合长期监控任务。",
+      "作为安全敏感工具，其公共域名可能受到部分企业防火墙或 CSP 策略的限制，导致回调无法到达。"
+    ],
+    "alternatives": [
+      "Webhook.site",
+      "Beeceptor"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `claude mcp add --transport http callhome https://mcp.callhome.dev` 将 Callhome 接入 Claude Code 或其他支持 MCP 的客户端。",
+      "步骤2：向 Agent 发送指令“创建一个 inbox 并等待 HTTP 回调”，Agent 将自动调用 `create_inbox` 获取 URL，你可通过 curl 触发请求来验证回调捕获功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://callhome.dev/",
+    "githubRepo": "casco-hq/callhome",
+    "stars": "4",
+    "license": "Apache-2.0",
+    "ogImage": "https://callhome.dev/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-08",
+      "daysSincePush": 0,
+      "openIssues": 1,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "claude mcp add --transport http callhome https://mcp.callhome.dev"
+    ]
+  },
+  "frostbyte": {
+    "key": "frostbyte",
+    "name": "Frostbyte",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:39.160Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Claude Code/Cursor 等 Agent 的开发者",
+    "tagline": "专为 AI 编程代理设计的项目跟踪与状态同步平台",
+    "introduction": "Frostbyte 是一个面向 AI 编程代理（如 Claude Code、Codex）的项目管理工具，旨在将想法、Bug 和用户请求转化为可执行的发布计划。它通过统一的仪表盘让多个 Agent 读取并更新任务状态，确保人类开发者与 AI 助手对项目进度保持一致认知，支持 MCP 协议连接及细粒度的权限控制。",
+    "caveats": [
+      "目前主要依赖 Web 端交互，缺乏独立的本地客户端或深度 IDE 集成插件（除文档提及的配置外），可能增加上下文切换成本。",
+      "作为新兴工具，其生态兼容性高度依赖对特定 Agent（如 Claude/Cursor）的支持程度，若更换主力编码模型可能需要重新配置工作流。"
+    ],
+    "alternatives": [
+      "Linear",
+      "Notion"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 getfrostbyte.dev 注册账号，创建新项目并导入初始的任务列表（Ideas/Bugs）。",
+      "步骤2：按照文档指引配置 MCP 连接，尝试让 Claude Code 或其他 Agent 读取项目状态并执行一个简单任务，观察 Dashboard 上的自动更新情况。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://getfrostbyte.dev/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://getfrostbyte.dev/images/marketing/promo-project-tracker.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "moforpullrequests": {
+    "key": "moforpullrequests",
+    "name": "Mo for Pull Requests",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:41.832Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要自动化回归测试与PR质量保障的开发团队",
+    "tagline": "基于AI Agent的自动化QA工程师，无需编写代码即可对Web及移动端应用进行探索性测试并生成Bug报告。",
+    "introduction": "Mo是一个自主AI QA代理，能够接收自然语言描述的测试流程，自动在Web、iOS或Android应用中执行探索性测试。它通过并行会话运行多个测试用例，利用第二个Agent复现疑似功能缺陷，最终输出包含复现步骤和录屏的详细Bug报告，旨在替代传统的手动QA流程。",
+    "caveats": [
+      "对于私有环境或本地开发服务器，必须配置Momentic提供的专用CLI隧道才能访问，增加了网络配置复杂度。",
+      "免费额度仅为每月50美元用量，重度使用或大型项目可能迅速耗尽额度导致服务中断。"
+    ],
+    "alternatives": [
+      "Momentic (自身)",
+      "Testim",
+      "Mabl"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 momentic.ai/mo 注册账号，准备一个可公开访问的Web URL（如Staging环境）或下载Momentic CLI用于隧道连接本地应用。",
+      "步骤2：在Dashboard中创建新的Bug Bash任务，输入具体的业务流程描述（例如：“用户从首页点击登录，输入错误密码应显示提示”），观察Agent如何拆解用例并生成测试报告。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://momentic.ai/mo",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://momentic.ai/images/og/mo.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "agnostai": {
+    "key": "agnostai",
+    "name": "Agnost AI",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:42.227Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要监控生产环境 AI Agent 行为与修复逻辑的开发者",
+    "tagline": "基于 OpenTelemetry 的 AI Agent 自动评测与 PR 修复平台",
+    "introduction": "Agnost AI 是一个面向生产环境的 LLM 可观测性与 Agent 监控平台。它通过接入 OpenTelemetry 追踪数据，自动识别 Agent 在真实对话中的静默失败（如重复搜索、幻觉回答、未执行工具调用），并将这些失败转化为持续运行的评估用例，最终自动生成代码修复建议并发起 Pull Request。",
+    "caveats": [
+      "强依赖 OpenTelemetry 标准，若现有 Agent 架构未埋点或使用了非标准日志格式，集成成本较高",
+      "自动生成的 PR 仅包含代码/提示词修改建议，仍需人工审查以确保业务逻辑的正确性"
+    ],
+    "alternatives": [
+      "LangSmith",
+      "Braintrust",
+      "Arize Phoenix"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 agnost.ai 官网，点击 'Connect Agnost with our MCP' 获取配置指令，或在 Cursor 中安装 Agnost MCP 插件",
+      "步骤2：运行提供的初始化命令以连接你的项目，观察仪表盘如何从 Trace 中提取‘重复搜索’或‘答案矛盾’等典型失败案例，并查看其生成的修复 Prompt 示例"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://agnost.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://agnost.ai/agnost/link-preview.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "artiecatalog": {
+    "key": "artiecatalog",
+    "name": "Artie Catalog",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:43.911Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 10,
+    "targetAudience": "需要实时数据同步与血缘追踪的数据工程团队",
+    "tagline": "Artie Catalog：为AI Agent提供实时数据血缘的免费托管目录",
+    "introduction": "Artie Catalog 是 Artie 平台推出的免费托管数据目录服务，旨在连接现有数据仓库以可视化表级依赖关系。它通过集成实时 CDC（变更数据捕获）管道，自动追踪从源数据库到 Snowflake、BigQuery 等目标端的数据流向，帮助团队和 AI Agent 快速理解数据血缘结构。",
+    "caveats": [
+      "Catalog 功能深度绑定 Artie 的实时复制基础设施，若不使用其付费版 Data Replication 或 Managed Kafka，可能无法发挥完整价值。",
+      "目前主要支持主流云数仓（Snowflake/BigQuery/Databricks），对本地部署或非标准数据源的兼容性有限。"
+    ],
+    "alternatives": [
+      "DataHub",
+      "Amundsen",
+      "Collibra"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 artie.com 并点击 'Get Started' 或 'Try Artie Catalog'，使用工作邮箱注册账号。",
+      "步骤2：在控制台配置一个测试用的 Postgres 源和一个 Snowflake/BigQuery 目标，启动一条简单的 CDC 管道，观察 Catalog 中自动生成的血缘图谱。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.artie.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.artie.com/og/artie-2026-10-29.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "ofintechdesk": {
+    "key": "ofintechdesk",
+    "name": "OfinTech Desk",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:43.920Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要数据溯源与隐私保护的财务及会计团队",
+    "tagline": "可追溯至账本原始凭证的开源财务AI工作台",
+    "introduction": "OfinTech Desk 是一款专为财务团队设计的开源 AI 助手，通过读取总账、预算和合同等内部文档提供基于事实的回答。其核心机制在于“数字溯源”，确保每个生成的财务指标都能链接到具体的会计分录或源文件，并支持本地部署以保障数据隐私。",
+    "caveats": [
+      "依赖 Docker 环境且官方提示完整安装配置约需 15 分钟，非一键即用型产品",
+      "作为垂直领域工具，对非标准 ERP 或特定行业会计准则的兼容性需自行验证连接器"
+    ],
+    "alternatives": [
+      "QuickBooks Online",
+      "Xero"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `curl -fsSL https://ofintech.ai/install.sh | sh` 启动自动化安装脚本，确保已安装 Docker",
+      "步骤2：导入示例公司 Harbor Line Logistics 的演示账本，尝试询问“Q3 利润率下降的原因”以体验数字溯源功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://ofintech.ai/",
+    "githubRepo": "OfinTech/ofinTech-Desk",
+    "stars": "103",
+    "license": "Apache-2.0",
+    "ogImage": "https://ofintech.ai/assets/shots/answer-en.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 0,
+      "openIssues": 15,
+      "forks": 19,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.5.0",
+        "publishedAt": "2026-11-24"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://ofintech.ai/install.sh | sh",
+      "pip install -r engine/requirements.txt",
+      "docker compose up -d --build"
+    ]
+  },
+  "magicpatterns": {
+    "key": "magicpatterns",
+    "name": "Magic Patterns",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:45.367Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速将代码转化为可交互原型的开发者与设计师",
+    "tagline": "连接代码库与AI代理，实现产品原型的高效协作与生成",
+    "introduction": "Magic Patterns 是一个基于 Web 的产品原型协作平台，核心机制在于直接连接用户的代码仓库。它利用 AI 代理解析现有代码结构，自动生成或修改可交互的前端原型，从而缩短从设计意图到代码实现的反馈闭环。",
+    "caveats": [
+      "高度依赖对 GitHub/GitLab 等代码托管平台的授权访问，存在潜在的数据隐私顾虑",
+      "生成的原型质量受限于原始代码的规范性与复杂度，复杂业务逻辑可能无法完美还原"
+    ],
+    "alternatives": [
+      "V0 by Vercel",
+      "Bolt.new"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 magicpatterns.com 并使用 GitHub 账号登录以建立代码库连接",
+      "步骤2：选择一个现有的前端项目仓库，尝试通过自然语言指令让 AI 修改组件样式或添加新页面，观察实时预览效果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "https://www.magicpatterns.com",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "fishaudio": {
+    "key": "fishaudio",
+    "name": "Fish Audio",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:50.095Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要高表现力语音合成与克隆的开发者及内容创作者",
+    "tagline": "具备极致情感控制与低延迟的实时语音合成与克隆平台",
+    "introduction": "Fish Audio 提供基于深度学习的流式语音转文字（STT）与高表现力文本转语音（TTS）服务，支持通过自然语言描述或标签精确控制语调、情绪及节奏。其核心优势在于极低的推理延迟和强大的声音克隆能力，仅需少量音频样本即可生成逼真且富有情感的语音，适用于构建智能语音代理、有声书制作及视频配音等场景。",
+    "caveats": [
+      "虽然提供免费额度，但高质量长时音频生成或企业级 API 调用可能产生较高费用，需仔细核对定价页。",
+      "作为云端 API 服务，对网络稳定性要求较高，且在数据隐私敏感场景下需评估合规性风险。"
+    ],
+    "alternatives": [
+      "ElevenLabs",
+      "PlayHT"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 fish.audio 官网并注册账号，进入控制台查看免费额度及 API Key 获取方式。",
+      "步骤2：使用官方提供的 Playground 或 SDK，上传一段参考音频进行声音克隆测试，并通过添加情感标签（如 'happy', 'whisper'）对比不同参数下的语音输出效果。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://fish.audio/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://img.ogis.dev/?template=fish&logo=https%3A%2F%2Fdocs.fish.audio%2Flogo%2Fdark.png&title=Fish+Audio&description=TTS+and+voice+cloning+with+unmatched+emotion+control.&subtitle=The+Most+Expressive+AI+Speech",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "coheretranscribe20": {
+    "key": "coheretranscribe20",
+    "name": "Cohere Transcribe 2.0",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T08:09:51.434Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速多语言语音转文字的开发者和研究人员",
+    "tagline": "Cohere推出的支持14种语言的开源语音识别模型在线演示",
+    "introduction": "Cohere Transcribe 2.0 是 Cohere Labs 发布的新一代自动语音识别（ASR）模型，重点优化了多语言场景下的转录准确率与鲁棒性。该模型目前通过 Hugging Face Spaces 提供在线交互 Demo，用户可直接上传音频文件进行实时测试，无需本地部署即可体验其核心能力。",
+    "caveats": [
+      "在线 Demo 运行在 CPU 上，处理长音频或高并发请求时速度较慢且可能超时",
+      "仅展示基础转录功能，未公开详细的技术报告或微调指南，生产环境集成需自行评估 API 稳定性"
+    ],
+    "alternatives": [
+      "Whisper (OpenAI)",
+      "NVIDIA NeMo ASR"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Hugging Face Spaces 上的 cohere-transcribe-2.0 页面，点击 'Upload audio' 按钮选择一段清晰的语音文件（建议先试短音频）。",
+      "步骤2：观察右侧输出的文本结果，尝试切换不同语言选项（如中文、西班牙语等），对比其在非英语语境下的识别准确度与标点恢复情况。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 7860,
+    "directUrl": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/CohereLabs/cohere-transcribe-2.0.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+    "health": null,
+    "quickCommands": []
   }
 }
