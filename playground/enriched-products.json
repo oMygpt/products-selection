@@ -92459,5 +92459,840 @@
     "demoUrl": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
     "health": null,
     "quickCommands": []
+  },
+  "sellbird": {
+    "key": "sellbird",
+    "name": "Sellbird",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:09:56.561Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有 Claude/ChatGPT 订阅的独立开发者或销售",
+    "tagline": "运行在本地 Agent 中的开源冷邮件自动化外联平台",
+    "introduction": "Sellbird 是一个开源的外联自动化代理，直接集成在用户的 Claude Code、Claude Desktop 或 Codex 环境中。它利用用户现有的 AI 订阅能力，自动执行从目标客户挖掘、邮箱验证、个性化邮件撰写到发送及回复处理的全流程。所有操作默认在本地运行，且关键动作（如发送）需人工审批，确保数据隐私与控制权。",
+    "caveats": [
+      "必须依赖外部 LLM API Key (Claude/OpenAI) 才能运行核心逻辑，无内置模型",
+      "AGPL-3.0 协议对商业闭源集成有严格限制，二次开发需注意合规性"
+    ],
+    "alternatives": [
+      "Instantly.ai",
+      "Lemlist"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并安装依赖 `git clone https://github.com/ethanplusai/sellbird.git && pip install -e .`",
+      "步骤2：配置环境变量后运行 `sellbird connect`，在 Claude/Codex 中询问 'What needs me?' 体验 Agent 交互卡片"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://github.com/ethanplusai/sellbird",
+    "githubRepo": "ethanplusai/sellbird",
+    "stars": "10060",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/ethanplusai/sellbird",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 0,
+      "openIssues": 150,
+      "forks": 2031,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.5.0",
+        "publishedAt": "2026-11-25"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/ethanplusai/sellbird.git",
+      "pip install -e .",
+      "pip install -e .        # once, to get the new `sellbird` command"
+    ]
+  },
+  "contextmode": {
+    "key": "contextmode",
+    "name": "context-mode",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:09:56.591Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Claude Code/Codex 等编码代理的开发者",
+    "tagline": "将工具输出移出上下文窗口的本地插件，节省 Token 并保护隐私",
+    "introduction": "Context Mode 是一个专为编码代理（如 Claude Code、Codex）设计的本地插件。它通过在本地沙箱中运行命令并将完整输出索引到 SQLite 数据库，仅向代理提供精简后的关键信息或按需检索的内容，从而大幅减少上下文窗口占用。该方案支持离线运行且无遥测数据上传，确保代码与日志数据完全保留在用户本地机器上。",
+    "caveats": [
+      "需要预先安装 Node.js 环境及对应的编码代理 CLI 工具（如 claude/codex），非独立 Web 应用。",
+      "虽然核心插件免费开源，但配套的 Context Mode Gateway（用于跨会话记忆和搜索）是独立的付费订阅服务。"
+    ],
+    "alternatives": [
+      "MCP Servers (Model Context Protocol)",
+      "Cursor Rules / .cursorrules"
+    ],
+    "scenarios": [
+      "claude-code",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已安装 Claude Code 或 Codex CLI，并在终端执行 `claude plugin marketplace add mksglu/context-mode` 添加插件源。",
+      "步骤2：运行 `claude plugin install context-mode@context-mode` 完成安装，随后启动一个涉及大量文件读取或命令输出的任务，观察上下文 Token 消耗是否显著降低。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/mksglu/context-mode",
+    "githubRepo": "mksglu/context-mode",
+    "stars": "35561",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/mksglu/context-mode",
+    "canEmbed": false,
+    "demoUrl": "https://contextmode.ai/docs/engine/sandbox?utm_source=github&utm_medium=readme&utm_content=usecases",
+    "health": {
+      "pushedAt": "2026-12-10",
+      "daysSincePush": 0,
+      "openIssues": 14,
+      "forks": 2448,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v2.2.11",
+        "publishedAt": "2026-12-08"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "claude plugin marketplace add mksglu/context-mode",
+      "claude plugin install context-mode@context-mode",
+      "claude plugin update context-mode@context-mode",
+      "claude plugin list",
+      "claude plugin marketplace remove context-mode",
+      "codex plugin marketplace add mksglu/context-mode"
+    ]
+  },
+  "unsloth": {
+    "key": "unsloth",
+    "name": "Unsloth",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:09:56.750Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "希望本地运行和微调大模型的开发者与研究者",
+    "tagline": "首个支持本地运行与训练大模型的跨平台桌面应用",
+    "introduction": "Unsloth 是一款专为本地部署设计的 AI 模型运行时，支持在 Windows、macOS 和 Linux 上直接运行及微调 LLM、扩散模型等多种架构。它通过优化内核显著降低显存占用并提升训练速度，同时提供图形化界面简化模型加载、推理及 Agent 集成流程。",
+    "caveats": [
+      "虽然支持 CPU 和多厂商 GPU，但高性能推理与训练强烈依赖 NVIDIA 显卡及 CUDA 环境，AMD/Intel 支持仍在完善中",
+      "作为桌面应用，首次启动或加载大型模型时可能需要下载数 GB 至数十 GB 的权重文件，对磁盘空间和网络带宽有较高要求"
+    ],
+    "alternatives": [
+      "Ollama",
+      "LM Studio"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网或 GitHub Releases 页面，根据操作系统（Windows/macOS/Linux）下载对应的 Unsloth Desktop 安装包并完成安装",
+      "步骤2：启动应用后，从内置模型库中选择一个小参数量的模型（如 Qwen 或 Gemma 系列）进行加载，尝试简单的对话交互以验证本地推理功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://github.com/unslothai/unsloth",
+    "githubRepo": "unslothai/unsloth",
+    "stars": "83014",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+    "canEmbed": false,
+    "demoUrl": "https://colab.research.google.com/github/unslothai/unsloth/blob/main/studio/Unsloth_Studio_Colab.ipynb",
+    "health": {
+      "pushedAt": "2026-12-10",
+      "daysSincePush": 0,
+      "openIssues": 742,
+      "forks": 7989,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.931-beta",
+        "publishedAt": "2026-12-08"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://unsloth.ai/install.sh | sh",
+      "Codex lean mode requires Codex 0.147.0 or newer. It uses shorter instructions and",
+      "docker run -d --name unsloth --gpus all --ipc=host -p 8000:8000 -p 8888:8888 -v \"$PWD\":/workspace/host -v unsloth-workspace:/workspace -v \"$HOME/.cache/huggingface\":/workspace/.cache/huggingface -v unsloth-studio:/opt/unsloth-studio unsloth/unsloth && docker logs -f unsloth",
+      "curl -LsSf https://astral.sh/uv/install.sh | sh",
+      "uv venv unsloth_env --python 3.13",
+      "uv pip install unsloth --torch-backend=auto"
+    ]
+  },
+  "locallyuncensored": {
+    "key": "locallyuncensored",
+    "name": "Locally Uncensored",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:09:57.225Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "希望零配置本地运行多模态AI的普通用户及开发者",
+    "tagline": "集聊天、生图、视频与编码代理于一体的本地AI桌面应用",
+    "introduction": "Locally Uncensored 是一款开源的桌面端 AI 集成工具，允许用户在本地机器上同时运行聊天模型、图像生成、视频合成及代码辅助代理。它通过封装底层技术栈，消除了对 Docker、终端命令或复杂配置文件的需求，提供“安装即用”的体验。对于硬件资源不足的用户，它还提供了可选的云端算力切换功能以运行大型模型。",
+    "caveats": [
+      "本地运行高分辨率图像或视频生成需要独立显卡支持（建议 6GB+ VRAM），纯 CPU 环境体验受限且速度较慢。",
+      "虽然核心软件免费开源，但使用其官方托管的云端大模型服务需额外购买积分包或订阅月费。"
+    ],
+    "alternatives": [
+      "LM Studio",
+      "Ollama + Open WebUI"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应操作系统（Windows/macOS/Linux）的最新安装包并完成安装。",
+      "步骤2：启动应用后，在设置中选择一个适合你硬件配置的本地模型（如 Llama 3 或 Stable Diffusion 变体），尝试进行对话或生成一张图片以验证本地推理能力。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "githubRepo": "PurpleDoubleD/locally-uncensored",
+    "stars": "6683",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/PurpleDoubleD/locally-uncensored",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 1,
+      "openIssues": 44,
+      "forks": 975,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v3.1.6",
+        "publishedAt": "2026-12-08"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/PurpleDoubleD/locally-uncensored.git",
+      "npm install"
+    ]
+  },
+  "viktorjobs": {
+    "key": "viktorjobs",
+    "name": "Viktor Jobs",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:02.143Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "希望自动化跨工具工作流的企业团队",
+    "tagline": "嵌入Slack/Teams的全公司共用AI员工，按结果交付",
+    "introduction": "Viktor是一款深度集成于Slack和Microsoft Teams的自主AI代理，通过连接9800+第三方工具实现端到端任务执行。它不仅能读取数据，还能主动生成报告、编写代码或管理营销活动，并在关键决策前征求用户确认以确保安全可控。",
+    "caveats": [
+      "高度依赖现有协作平台（Slack/Teams）及已集成的SaaS工具生态，独立使用价值有限",
+      "作为商业闭源产品，其内部推理逻辑与数据处理隐私合规细节不透明"
+    ],
+    "alternatives": [
+      "Zapier Agents",
+      "Microsoft Copilot Studio"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 viktor.com 点击 'Start free'，使用企业邮箱注册并授权连接 Slack 或 Microsoft Teams 账号",
+      "步骤2：在聊天频道中 @Viktor 并下达一个具体指令（如“对比最近三个供应商报价”），观察其如何调用连接的工具并返回结构化结果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://viktor.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://viktor.com/assets/og/home-ai-employee.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "lenz": {
+    "key": "lenz",
+    "name": "Lenz",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:02.807Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要确保AI生成内容事实准确性的专业创作者与企业",
+    "tagline": "独立于写作模型的多源事实核查与引用验证平台",
+    "introduction": "Lenz 提供一套五阶段自动化验证流水线，通过跨厂商的独立搜索和多模型评审面板，对文档中的事实陈述、数据及引用进行深度核查。它不依赖生成内容的同一模型进行自我评估，而是基于主要来源和公共证据给出判定、置信度及修正建议，适用于 Word、PDF、Google Docs 以及 ChatGPT/Claude 等场景。",
+    "caveats": [
+      "服务为商业付费模式，官网提及 €10,000 质保条款可能隐含较高的使用门槛或企业级合约要求。",
+      "GitHub 仓库仅包含研究复现代码而非产品核心引擎，普通用户无法直接部署本地版 Lenz 服务。"
+    ],
+    "alternatives": [
+      "Perplexity Pro",
+      "Consensus",
+      "Scite.ai"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 lenz.io 官网，注册账号并选择 Workbench（工作台）入口上传一份包含事实陈述的 PDF 或 Word 草稿。",
+      "步骤2：运行核查流程，观察系统如何将文本拆分为独立陈述，并查看每个被标记问题背后的多源证据链及不同模型评审员的意见分歧记录。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://lenz.io/",
+    "githubRepo": "lenzhq/lenz-research",
+    "stars": "1",
+    "license": "MIT",
+    "ogImage": "https://lenz.io/media/og-image.png?v=10",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-07",
+      "daysSincePush": 2,
+      "openIssues": 0,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "pip install -r requirements.txt"
+    ]
+  },
+  "nearauth": {
+    "key": "nearauth",
+    "name": "NearAuth",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:02.845Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 10,
+    "targetAudience": "需要无感持续认证的企业IT管理员与安全团队",
+    "tagline": "基于手机与电脑近场感知的无感持续身份认证服务",
+    "introduction": "NearAuth 提供基于物理距离的持续身份验证机制，利用蓝牙或超声波技术检测用户手机与电脑的邻近状态。当设备分离时自动锁定会话，无需输入验证码或点击推送通知，旨在消除传统 MFA 的用户摩擦并抵御钓鱼攻击。该服务通过集成现有身份提供商（IdP）实现企业级部署。",
+    "caveats": [
+      "依赖特定硬件传感器精度，在复杂电磁环境或金属遮挡下可能出现误判导致频繁锁屏",
+      "主要面向 B2B 场景，个人用户无法独立使用，且免费额度仅限 12 人，扩展需付费"
+    ],
+    "alternatives": [
+      "YubiKey",
+      "Duo Security"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 nearauth.ai 官网，点击 'Contact us' 或 'Free consultation' 提交企业信息以获取试用资格或演示账号",
+      "步骤2：在测试环境中配置 IdP 集成，模拟员工携带手机靠近电脑登录，随后将手机移开观察会话是否自动终止"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://nearauth.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://nearauth.ai/static/imgFiles/killTheLogin.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "texthyper": {
+    "key": "texthyper",
+    "name": "Texthyper",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:03.113Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "需要构建个人知识库并与AI协同工作的深度阅读者",
+    "tagline": "开源稍后读工具，支持高亮笔记并无缝对接主流AI助手",
+    "introduction": "Texthyper 是一款开源的稍后读（Read-it-later）应用，核心功能包括从浏览器、社交媒体或邮件一键保存文章全文，并提供无干扰的阅读界面与多色高亮笔记功能。其独特之处在于通过 MCP (Model Context Protocol) 服务器和 JSON API，允许用户将整理好的书库和高亮内容直接共享给 Claude、ChatGPT 等 AI 助手进行检索与分析。所有数据均支持完整导出（Markdown/JSON/HTML），确保用户对内容的永久所有权。",
+    "caveats": [
+      "目前处于早期阶段，GitHub Star 数极少且社区生态尚未成熟，长期维护依赖单一开发者。",
+      "虽然代码开源可自部署，但官方托管服务对前1000个账户免费，后续商业定价策略及限制条款尚不明确。"
+    ],
+    "alternatives": [
+      "Omnivore",
+      "Readwise Reader"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 texthyper.com 注册账号，安装 Chrome/Safari 扩展或下载 iOS/Android 客户端。",
+      "步骤2：保存一篇长文，使用不同颜色高亮关键段落，并在设置中生成 API Token，尝试在 Cursor 或 Claude Desktop 中配置 MCP 以查询你的高亮内容。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://texthyper.com/",
+    "githubRepo": "texthyper/texthyper",
+    "stars": "1",
+    "license": "MIT",
+    "ogImage": "https://texthyper.com/og-image-yellow.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-07",
+      "daysSincePush": 2,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install postgresql@18 libvips"
+    ]
+  },
+  "amnify": {
+    "key": "amnify",
+    "name": "Amnify",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:07.483Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 10,
+    "targetAudience": "需要自动化安全修复与合规的 DevSecOps 团队",
+    "tagline": "AI 安全代理自动扫描代码云环境并直接提交修复 PR",
+    "introduction": "Amnify 是一个由多个 AI 安全代理组成的平台，持续扫描代码库、云配置及运行中的应用以发现漏洞。其核心机制是将传统的安全告警转化为可直接合并的 Pull Request，涵盖 SAST、CSPM、CVE 追踪及自动化渗透测试，旨在通过“修复即交付”模式减少开发者的安全运维负担。",
+    "caveats": [
+      "作为商业 SaaS 产品，无公开免费试用或本地部署选项，需联系销售获取访问权限",
+      "AI 生成的修复代码仍需人工审查以确保业务逻辑正确性，并非完全无人值守"
+    ],
+    "alternatives": [
+      "Snyk",
+      "Semgrep",
+      "GitHub Advanced Security"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.amnify.ai/ 点击 'Book a demo' 或 'Get started' 进行企业级注册申请",
+      "步骤2：在等待审批期间，研究其 'Autofix' 模块文档，了解如何将现有 CI/CD 流水线与其 API 集成以接收 PR"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.amnify.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://amnify.ai/assets/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "whalesyncworkflows": {
+    "key": "whalesyncworkflows",
+    "name": "Whalesync Workflows",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:07.887Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要跨工具数据同步与自动化的非技术团队",
+    "tagline": "连接Notion、Airtable等工具实现双向实时同步",
+    "introduction": "Whalesync是一款无代码数据同步平台，支持在Notion、Airtable、Supabase、Webflow等主流SaaS工具间建立双向实时数据流。它通过可视化配置替代传统API开发，确保数据在不同系统间保持一致性，并内置监控与安全机制以保障企业级数据流转的稳定性。",
+    "caveats": [
+      "复杂逻辑处理依赖外部AI代理或自定义脚本，原生工作流引擎功能相对基础",
+      "免费额度有限，高频或大数据量同步需升级至付费计划"
+    ],
+    "alternatives": [
+      "Zapier",
+      "Make (Integromat)",
+      "Airplane.dev"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网点击'Start Free'注册账号，授权连接一个测试用的Notion或Airtable账户",
+      "步骤2：创建一个简单的双向同步任务（如将Notion数据库条目同步至Airtable），观察数据变更后的实时回写效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.whalesync.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.whalesync.com/_astro/og-home.Rz5EfNSC.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "nanobanana3": {
+    "key": "nanobanana3",
+    "name": "Nano Banana 3",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:08.446Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 1,
+    "targetAudience": "需要高精度图像生成与矢量化的设计师及开发者",
+    "tagline": "Google推出的支持透明背景、图层拆分及SVG输出的新一代图像模型",
+    "introduction": "Nano Banana 3 是 Google 在 AI Studio 中提供的实验性图像生成模型，主打专业级设计工作流。它突破了传统位图生成的限制，原生支持透明 PNG 输出、自动图层拆分以及分层 SVG 矢量格式，并具备高达 8K 的分辨率处理能力。该模型旨在通过结构化输出减少后期修图成本，直接服务于 UI 设计与插画创作场景。",
+    "caveats": [
+      "目前仅通过 Google AI Studio 网页端访问，无独立 API 或本地部署包，依赖网络稳定性",
+      "作为实验性功能（Preview），生成结果的一致性与复杂指令遵循能力可能不如稳定版模型"
+    ],
+    "alternatives": [
+      "Midjourney v6",
+      "Adobe Firefly",
+      "Stable Diffusion XL"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：使用 Google 账号登录 aistudio.google.com，在模型选择器中定位到 'gemini-nano-banana-3' 或相关预览版本",
+      "步骤2：输入包含“transparent background”、“vector style”或“layered elements”的提示词，测试其生成透明 PNG 或 SVG 的能力"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://aistudio.google.com/prompts/new_chat?model%3Dgemini-nano-banana-3&followup=https://aistudio.google.com/prompts/new_chat?model%3Dgemini-nano-banana-3&ltmpl=aistudio&passive=1209600&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1612610994:1796890203292853",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "switchai": {
+    "key": "switchai",
+    "name": "Switch AI",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:09.086Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要在Slack/Teams中协同管理多AI代理的团队负责人",
+    "tagline": "在Slack或Teams中统一管理任意厂商AI代理并监控安全与成本",
+    "introduction": "Switch AI 是一个开源的代理编排平台，允许用户将来自不同供应商（如Claude、Codex等）的AI代理接入Slack、Teams或Discord等工作流工具。它通过“房间”机制实现人与AI的共享上下文协作，并提供内置的安全扫描（Switch Trust）和成本ROI分析功能，支持自托管或使用其云端服务。",
+    "caveats": [
+      "核心高级功能（如深度安全审计和详细ROI报表）可能依赖付费版或企业级配置，开源版本主要聚焦基础连接能力。",
+      "虽然支持多种IM平台，但实际体验高度依赖于所选AI模型提供商的API稳定性及配额限制，本地运行需自行解决网络穿透问题。"
+    ],
+    "alternatives": [
+      "LangChain Hub",
+      "AutoGen Studio"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网点击 'Try the Switch Cloud Beta' 进行注册，或通过 GitHub 仓库获取 Docker 部署命令进行本地自托管安装。",
+      "步骤2：在设置中连接 Slack 或 Teams 工作区，创建一个新频道作为 'Room'，然后按照文档指引添加一个现有的 AI Agent（如 Claude Code）进入该房间，测试多人多Agent协同对话场景。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://www.switchagents.ai/",
+    "githubRepo": "sandbox-quantum/switch",
+    "stars": "5304",
+    "license": null,
+    "ogImage": "https://cdn.prod.website-files.com/6a26f9dd113918ff685f6913/6ad2a98f00bd10bfb0ae0b61_switch-og-home.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-10",
+      "daysSincePush": 0,
+      "openIssues": 595,
+      "forks": 433,
+      "archived": false,
+      "latestRelease": {
+        "tag": "switch-console-v0.42.1",
+        "publishedAt": "2026-12-09"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "claude mcp add switch-docs --transport http https://docs.switchagents.ai/mcp",
+      "codex mcp add switch-docs --url https://docs.switchagents.ai/mcp"
+    ]
+  },
+  "canaryfile": {
+    "key": "canaryfile",
+    "name": "Canaryfile",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:11.695Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "注重隐私且需快速安全分享文件的个人用户",
+    "tagline": "基于后量子加密技术的端到端文件传输服务",
+    "introduction": "Canaryfile 提供无需账号的即时文件传输体验，所有数据在用户设备本地使用 AES-256-GCM 进行加密。其核心亮点在于采用混合 ML-KEM + X25519 的后量子密钥封装机制保护文件密钥，旨在抵御未来量子计算攻击并保障传输隐私。",
+    "caveats": [
+      "目前无公开 GitHub 源码或详细技术白皮书，安全性依赖厂商自述",
+      "作为 Web 服务，大文件上传可能受浏览器内存限制或网络稳定性影响"
+    ],
+    "alternatives": [
+      "Wormhole.app",
+      "File.io"
+    ],
+    "scenarios": [
+      "instant-web",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://canaryfile.com/ ，点击页面中央的上传区域选择本地文件",
+      "步骤2：等待加密完成生成链接，尝试在不同设备或无痕模式下打开链接验证解密与下载流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://canaryfile.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "kairos32": {
+    "key": "kairos32",
+    "name": "Kairos 3.2",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:11.881Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "具身智能与机器人仿真算法研究人员",
+    "tagline": "面向具身智能体的可操控世界-动作模型演示",
+    "introduction": "Kairos 3.2 是一个专注于可操控性（Steerability）的世界-动作模型，旨在为具身智能体提供高保真的环境模拟与动作预测能力。该模型通过 Hugging Face Spaces 提供在线交互 Demo，允许用户直观体验模型在复杂物理环境中的状态演化与控制响应。",
+    "caveats": [
+      "仅展示推理效果，未公开完整训练代码或权重下载链接",
+      "在线 Demo 可能因 GPU 资源竞争出现排队或响应延迟"
+    ],
+    "alternatives": [
+      "Genie",
+      "UniSim"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Hugging Face Spaces 上的 Kairos 3.2 项目页面",
+      "步骤2：在界面中调整控制参数或输入指令，观察虚拟环境中智能体的动作反馈与世界状态变化"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 7860,
+    "directUrl": "https://huggingface.co/spaces/kairos-agi/Kairos3.2",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/kairos-agi/Kairos3.2.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/kairos-agi/Kairos3.2",
+    "health": null,
+    "quickCommands": []
+  },
+  "demoly": {
+    "key": "demoly",
+    "name": "Demoly",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:13.323Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速生成产品演示视频的独立开发者或营销团队",
+    "tagline": "输入网址即可由AI代理自动生成专业产品演示视频",
+    "introduction": "Demoly 是一个基于 AI Agent 的在线工具，能够自动访问目标产品网站并录制交互过程。它通过智能分析页面结构，将静态链接转化为包含旁白、字幕和品牌定制元素的动态演示视频或交互式指南，大幅缩短制作周期。",
+    "caveats": [
+      "对于需要复杂登录验证或多步表单提交的 SaaS 产品，自动化录制可能失败或产生错误画面",
+      "生成的视频风格受限于模板库，高度定制化需求可能需要手动后期编辑"
+    ],
+    "alternatives": [
+      "Arcade",
+      "Storylane"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 demoly.ai 官网，使用邮箱或 Google 账号注册并登录账户",
+      "步骤2：在仪表盘输入一个公开的产品 URL（如个人博客或简单 SaaS 落地页），点击生成按钮观察 AI 如何自动导航并录制屏幕"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://demoly.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn.demoly.ai/demoly/brand/og-image-v2.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "thestickerkitchen": {
+    "key": "thestickerkitchen",
+    "name": "The Sticker Kitchen",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:13.463Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "希望将照片转化为实体贴纸的个人用户或礼品购买者",
+    "tagline": "上传照片即可定制并邮寄六张高品质乙烯基贴纸的电商服务",
+    "introduction": "The Sticker Kitchen 是一个基于 Web 的定制化印刷服务平台，核心功能是将用户上传的单张照片自动处理为六款不同设计的贴纸。平台提供从设计预览、订单确认到物理打印及邮寄的一站式服务，最终交付物为一张包含六个贴纸的高品质洗碗机安全乙烯基贴纸页。",
+    "caveats": [
+      "属于实体商品交易，存在物流等待时间且无法即时获取数字文件",
+      "价格固定为10美元含运费，对于仅需少量贴纸的用户而言性价比可能低于本地打印"
+    ],
+    "alternatives": [
+      "StickerMule",
+      "Redbubble"
+    ],
+    "scenarios": [],
+    "experienceGuide": [
+      "步骤1：访问官网 thestickerkitchen.com，点击 'Order a fresh batch' 按钮进入下单流程",
+      "步骤2：上传一张清晰的照片（如宠物或人物），在预览界面查看生成的六种贴纸样式，确认后填写收货地址完成支付"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://thestickerkitchen.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://thestickerkitchen.com/sticker-kitchen-chef.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "sphere": {
+    "key": "sphere",
+    "name": "Sphere",
+    "date": "2026-12-10",
+    "updatedAt": "2026-12-10T08:10:17.143Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "关注去中心化社交与链上资产管理的 Web3 用户",
+    "tagline": "集成钱包、Nostr 社交与应用生态的 Unicity 桌面级 Web 客户端",
+    "introduction": "Sphere 是 Unicity 网络的核心 Web 钱包，提供类似桌面的多标签页交互体验。它集成了代币/NFT 资产管理、基于 Nostr 协议的私信与群组聊天功能，并通过 Sphere Connect 协议支持外部 dApp 的连接与授权操作。",
+    "caveats": [
+      "依赖特定后端服务（sphere-api/wallet-api），若官方服务不可用则核心功能瘫痪",
+      "主网资产具有真实价值，误操作或私钥泄露将导致直接经济损失"
+    ],
+    "alternatives": [
+      "MetaMask",
+      "Rainbow Wallet"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://sphere.unicity.network，点击创建新钱包并妥善保存助记词",
+      "步骤2：在设置中切换至 Testnet2 网络，尝试通过 'Top Up' 获取测试代币并体验发送/接收流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://unicity.ai",
+    "githubRepo": "unicity-sphere/sphere",
+    "stars": "9626",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/unicity-sphere/sphere",
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-03",
+      "daysSincePush": 6,
+      "openIssues": 54,
+      "forks": 57,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install"
+    ]
   }
 }
