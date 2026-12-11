@@ -93294,5 +93294,911 @@
     "quickCommands": [
       "npm install"
     ]
+  },
+  "minimaxcode": {
+    "key": "minimaxcode",
+    "name": "MiniMax Code",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:23.099Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要终端编码代理与多模态工作流编排的开发者",
+    "tagline": "基于 TypeScript 的开源智能编码代理运行时与协调器",
+    "introduction": "MiniMax Code 是一个开源的智能编码代理框架，提供终端 TUI、无头 CLI 及 SDK 接口。它内置 Bunny 多工作线协调器，支持通过 QuickJS WebAssembly 进行工具编排，并兼容 OpenAI、Anthropic 和 Gemini 等多种模型协议。",
+    "caveats": [
+      "依赖 Node.js 22.19+ 或更高版本，旧环境需升级运行时",
+      "部分高级功能如远程 MCP OAuth 和沙箱执行需额外配置权限"
+    ],
+    "alternatives": [
+      "Aider",
+      "OpenHands"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并安装依赖：`gh repo clone MiniMax-AI/minimax-code && cd minimax-code && npm install`",
+      "步骤2：配置 API Key（支持 BYOK）后运行 `mcode` 启动交互式终端代理，尝试使用 `/space` 创建并行任务空间"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/MiniMax-AI/minimax-code",
+    "githubRepo": "MiniMax-AI/minimax-code",
+    "stars": "3141",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/MiniMax-AI/minimax-code",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-10",
+      "daysSincePush": 0,
+      "openIssues": 225,
+      "forks": 427,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.8.5",
+        "publishedAt": "2026-12-07"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone MiniMax-AI/minimax-code"
+    ]
+  },
+  "hermesagent": {
+    "key": "hermesagent",
+    "name": "Hermes Agent",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:23.567Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "希望构建具备自我进化能力且可部署在云端的开发者",
+    "tagline": "Nous Research 出品的具备闭环学习能力的自进化 AI 代理框架",
+    "introduction": "Hermes Agent 是一个支持多模型接入的自主代理框架，核心特性在于内置了从经验中创建技能、自我改进及跨会话记忆检索的学习闭环。它提供丰富的终端后端（如 Docker、SSH、Serverless）和多平台网关（Telegram/Discord/CLI），允许用户将代理部署在低成本 VPS 或云端环境中实现持久化运行。",
+    "caveats": [
+      "需要自行配置 LLM API Key（支持 OpenRouter/Nous Portal 等），无内置免费额度",
+      "高级功能如 Honcho 用户建模和 Serverless 持久化依赖特定第三方服务集成"
+    ],
+    "alternatives": [
+      "AutoGen",
+      "LangChain Agents"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端执行官方一键安装脚本 `curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash` 完成基础环境部署",
+      "步骤2：使用 `hermes model` 命令配置你的 LLM Provider（如 OpenAI 或 Nous Portal），随后通过 CLI 启动对话以测试其技能生成与记忆检索功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/NousResearch/hermes-agent",
+    "githubRepo": "NousResearch/hermes-agent",
+    "stars": "270449",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/NousResearch/hermes-agent",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 0,
+      "openIssues": 55403,
+      "forks": 61792,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.2",
+        "publishedAt": "2026-12-11"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash"
+    ]
+  },
+  "worldmonitor": {
+    "key": "worldmonitor",
+    "name": "WorldMonitor",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:25.899Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要实时地缘政治、市场及基础设施情报的分析师与开发者",
+    "tagline": "聚合全球OSINT数据的实时地缘政治情报仪表盘与MCP服务器",
+    "introduction": "WorldMonitor 是一个基于 TypeScript 开发的开源实时情报平台，聚合了来自1368个提供商的976个新闻与OSINT数据源。它通过62种地图图层展示战争、航运、航班、市场及网络攻击等信号，并利用算法关联多源数据以提前发现潜在危机。除了Web端可视化仪表盘，它还提供了CLI工具、API接口以及 MCP (Model Context Protocol) 服务器，方便AI代理直接调用结构化情报数据。",
+    "caveats": [
+      "AGPL-3.0 协议具有强传染性，若将其核心代码集成到闭源商业产品中需严格评估法律合规风险",
+      "部分高级数据源或高频更新可能依赖后端服务稳定性，极端情况下存在延迟或断流风险"
+    ],
+    "alternatives": [
+      "Dataminr",
+      "Bellingcat",
+      "TradingView"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://www.worldmonitor.app/ ，无需登录即可浏览默认的全球实时态势地图，尝试切换“Conflict”、“Markets”或“Cyber”等不同图层查看数据密度。",
+      "步骤2：对于开发者，可在终端运行 `npx worldmonitor tools` 列出所有可用的 MCP 工具，或通过 `npm install -g worldmonitor` 安装 CLI 版本体验终端仪表盘功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://www.worldmonitor.app/",
+    "githubRepo": "koala73/worldmonitor",
+    "stars": "92515",
+    "license": "AGPL-3.0",
+    "ogImage": "https://www.worldmonitor.app/favico/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 0,
+      "openIssues": 354,
+      "forks": 14512,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v2.11.11",
+        "publishedAt": "2026-12-07"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://www.worldmonitor.app/install.sh | bash",
+      "git clone https://github.com/koala73/worldmonitor.git",
+      "npm install",
+      "npx worldmonitor tools          # run ad-hoc — list every MCP tool (no key needed)",
+      "npm install -g worldmonitor     # or install the `worldmonitor` (alias `wm`) command",
+      "brew install worldmonitor       # or install it with Homebrew"
+    ]
+  },
+  "playback": {
+    "key": "playback",
+    "name": "Playback",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:26.372Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 30,
+    "targetAudience": "注重数据隐私且使用 Supabase 的独立开发者或初创团队",
+    "tagline": "基于 Supabase 的自托管会话回放与热力图分析工具",
+    "introduction": "Playback 是一款开源的用户行为分析套件，提供会话回放、点击热力图及漏斗分析功能。其核心架构去中心化，所有数据直接存储于用户自有的 Supabase 数据库中，无需依赖第三方 SaaS 服务。支持 Web 网站及 React Native/Expo 移动应用，通过简单的脚本注入或 SDK 集成即可实现全平台统一监控。",
+    "caveats": [
+      "强绑定 Supabase 生态，若不使用 Supabase 则无法直接部署后端存储层",
+      "目前处于早期阶段（GitHub Star < 10），社区支持文档和稳定性可能不如成熟商业产品"
+    ],
+    "alternatives": [
+      "PostHog",
+      "Hotjar",
+      "LogRocket"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网提供的 Live Demo (playback-dashboard-demo.vercel.app) 查看预置数据的回放与热力图效果，确认 UI 交互是否符合预期",
+      "步骤2：克隆 GitHub 仓库 Scylark/recap，按照 docs/quickstart-web.md 指南，创建一个免费的 Supabase 项目并配置环境变量，运行 `npm run demo` 在本地启动仪表盘进行真实数据接入测试"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://recap-dashboard-demo.vercel.app/",
+    "githubRepo": "Scylark/recap",
+    "stars": "2",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/Scylark/recap",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 0,
+      "openIssues": 2,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone Scylark/recap"
+    ]
+  },
+  "langbot": {
+    "key": "langbot",
+    "name": "LangBot",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:27.864Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要多平台AI客服或社区机器人的开发者与运营者",
+    "tagline": "将AI代理无缝接入各类聊天平台的开源中间件",
+    "introduction": "LangBot是一个开源的即时通讯机器人平台，旨在将LLM能力快速部署到Slack、Discord、Telegram、微信等主流聊天应用中。它提供可视化的工作流编辑器和知识库管理功能，支持通过插件扩展连接Dify、n8n等外部服务，实现自动回复、社区管理及任务自动化。用户既可选择云端托管，也可通过一行命令在本地服务器自托管。",
+    "caveats": [
+      "自托管版本需自行配置各聊天平台的API密钥及Webhook回调地址，网络环境复杂时调试成本较高",
+      "部分高级功能或特定平台（如企业微信）的深度集成可能需要额外开发适配器或依赖第三方服务"
+    ],
+    "alternatives": [
+      "Chatwoot",
+      "Botpress"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub 仓库 langbot-app/LangBot，复制 README 中的 macOS/Linux 一键安装命令 `curl -fsSL https://langbot.app/install.sh | bash` 并在终端执行以启动本地服务",
+      "步骤2：打开浏览器访问默认端口（通常为 localhost:3000 或控制台提示的地址），进入 Web 控制台，尝试创建一个简单的 Echo Bot 并绑定一个 Telegram 或 Discord 测试频道进行消息收发验证"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/langbot-app/LangBot",
+    "githubRepo": "langbot-app/LangBot",
+    "stars": "22372",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 0,
+      "openIssues": 71,
+      "forks": 2128,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v4.12.1",
+        "publishedAt": "2026-12-08"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://langbot.app/install.sh | bash"
+    ]
+  },
+  "hindsight": {
+    "key": "hindsight",
+    "name": "Hindsight",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:27.975Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 10,
+    "targetAudience": "需要构建具备长期记忆与自我进化能力的 AI Agent 开发者",
+    "tagline": "让 AI 代理从经验中学习的开源记忆系统",
+    "introduction": "Hindsight 是一个专为 AI 代理设计的记忆系统，旨在通过‘保留、回忆、反思’机制让代理从历史交互中学习而非仅仅检索。它利用 Docker 容器化部署后端服务，提供 Python/Node.js SDK 及 MCP 接口，支持将复杂的状态管理和知识图谱逻辑封装为简单的 API 调用，从而提升代理在长周期任务中的决策准确性。",
+    "caveats": [
+      "必须配置有效的 LLM API Key（如 OpenAI）才能运行核心推理功能，否则无法启动服务",
+      "依赖 Docker 环境进行服务端部署，对本地资源有一定要求，且数据持久化需手动管理 Volume"
+    ],
+    "alternatives": [
+      "Mem0",
+      "Zep",
+      "LangChain Memory"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保本地已安装 Docker，并获取一个可用的 LLM API Key（例如 OPENAI_API_KEY）。",
+      "步骤2：执行 README 提供的 docker run 命令启动 Hindsight 服务，随后使用 pip install hindsight-client 安装客户端，尝试连接 localhost:8888 进行首次记忆写入测试。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8888,
+    "directUrl": "https://github.com/hindsightai/hindsight",
+    "githubRepo": "hindsightai/hindsight",
+    "stars": "69971",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 0,
+      "openIssues": 205,
+      "forks": 8509,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.3.2",
+        "publishedAt": "2026-12-10"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "docker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY -v hindsight-data:/home/hindsight/.pg0 images.hindsight.ai/hindsight:latest",
+      "docker compose up",
+      "pip install hindsight-api",
+      "pip install hindsight-client -U                                  # Python",
+      "npm install @vectorize-io/hindsight-client                        # Node.js / TypeScript",
+      "curl -fsSL https://hindsight.ai/get-cli | bash          # CLI"
+    ]
+  },
+  "kilodesktop": {
+    "key": "kilodesktop",
+    "name": "Kilo Desktop",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:32.150Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "需要并行运行多个AI编码代理的开发者",
+    "tagline": "支持多代理并排运行的开源AI编码桌面应用",
+    "introduction": "Kilo Desktop 是 Kilo AI 编码代理的官方桌面客户端，基于 Electron 和 React 构建。它允许用户在单一窗口中并行运行多个编码代理会话，集成聊天、文件变更、Git 操作及终端功能。该应用完全开源，支持 macOS、Windows 和 Linux，并可无缝对接 VS Code、JetBrains 等主流 IDE 插件体系。",
+    "caveats": [
+      "Linux 版本以 DEB 包形式发布且不支持自动更新，需手动下载新版本覆盖安装",
+      "从源码构建的版本未签名且无自动更新机制，仅适合开发调试用途"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Windsurf"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 kilo.ai 官网下载对应操作系统的安装包（macOS/Windows/Linux），或克隆 GitHub 仓库后执行 pnpm install --frozen-lockfile && pnpm dev 进行本地运行",
+      "步骤2：启动应用后配置 API Key（支持自备密钥或本地模型），尝试在一个窗口内开启两个不同的 Agent 会话，分别处理不同模块的代码修改任务以体验并行能力"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://kilo.ai/",
+    "githubRepo": "Kilo-Org/kilo-desktop",
+    "stars": "28",
+    "license": null,
+    "ogImage": "https://kilo.ai/kilocode-social.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 0,
+      "openIssues": 70,
+      "forks": 15,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "pnpm install --frozen-lockfile",
+      "pnpm dev"
+    ]
+  },
+  "encore": {
+    "key": "encore",
+    "name": "Encore",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:32.574Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要自动化部署后端基础设施的全栈开发者",
+    "tagline": "让 AI Agent 安全构建并部署代码至自有云的后端引擎",
+    "introduction": "Encore 是一个面向 AI Agent 的 agentic 开发平台，允许代理在本地运行完整技术栈并自动配置 AWS/GCP 基础设施。它通过内置的 CI/CD、安全护栏及多语言 SDK（Go/TS/Python/Rust），实现从代码编写到云端部署的全流程自动化，支持为每个 Pull Request 创建独立的云环境。",
+    "caveats": [
+      "核心编译器与运行时深度绑定其专有架构，迁移成本较高且非完全通用标准",
+      "虽然提供开源 SDK，但完整的云编排与 Agent 协作功能依赖其商业云平台服务"
+    ],
+    "alternatives": [
+      "Railway",
+      "Render",
+      "Fly.io"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 Encore CLI 工具，并在终端执行 `encore app create` 初始化一个示例项目",
+      "步骤2：使用 `encore run` 启动本地服务，观察自动生成的 API 文档与基础设施拓扑图，体验一键部署到测试云环境的功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://encore.dev/",
+    "githubRepo": "encoredev/encore.dev",
+    "stars": "37",
+    "license": "MPL-2.0",
+    "ogImage": "https://encore.dev/assets/branding/social_card_agentic.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-07-29",
+      "daysSincePush": 134,
+      "openIssues": 4,
+      "forks": 8,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.30.0",
+        "publishedAt": "2024-01-22"
+      },
+      "activityTier": "slowing"
+    },
+    "quickCommands": []
+  },
+  "qwen4webgpu": {
+    "key": "qwen4webgpu",
+    "name": "Qwen4 WebGPU",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:32.685Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "拥有高性能显卡且希望零配置体验本地大模型的开发者",
+    "tagline": "基于WebGPU技术在浏览器端直接运行Qwen4-35B-A3B模型",
+    "introduction": "该项目利用WebGPU技术，允许用户在支持该标准的现代浏览器中直接加载并推理Qwen4-35B-A3B大语言模型。它无需安装Python环境或下载庞大的模型权重文件至本地硬盘，通过云端托管的静态资源实现“打开即跑”的轻量化本地AI体验。",
+    "caveats": [
+      "对硬件要求极高，需配备显存充足（通常建议8GB+）的独立显卡及最新版本的Chrome/Edge浏览器，否则无法加载或运行极慢。",
+      "首次加载需从CDN下载数GB的模型分片数据，受网络带宽影响显著，且长时间运行可能导致浏览器标签页崩溃或发热严重。"
+    ],
+    "alternatives": [
+      "Ollama",
+      "LM Studio"
+    ],
+    "scenarios": [
+      "instant-web",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：使用最新版 Chrome 或 Edge 浏览器访问 Hugging Face Spaces 链接 https://huggingface.co/spaces/webml-community/Qwen4-WebGPU",
+      "步骤2：等待页面底部的进度条完成模型权重下载（视网速可能需几分钟），随后在输入框发送简单指令测试响应速度。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-uploads.huggingface.co/production/uploads/61b253b7ac5ecaae3d1efe0c/q3e9UdQZbz0G3LCMFN4K-.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU",
+    "health": null,
+    "quickCommands": []
+  },
+  "musclefyi": {
+    "key": "musclefyi",
+    "name": "Muscle.fyi",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:34.516Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "健身爱好者、物理治疗师及解剖学初学者",
+    "tagline": "交互式3D人体肌肉图谱，点击即知训练与拉伸方法",
+    "introduction": "Muscle.fyi 提供包含191块肌肉的交互式3D人体模型，支持前/后视图及浅层/深层切换。用户可通过点击模型或搜索名称查看每块肌肉的功能、重要性及对应的138种训练动作演示，所有核心信息均具备纯文本降级方案以保障可访问性。",
+    "caveats": [
+      "依赖 WebGL 渲染，低端移动设备或禁用 JavaScript 时仅能浏览静态文字索引",
+      "训练建议为通用解剖学参考，缺乏针对个体伤病或特殊体质的个性化医疗指导"
+    ],
+    "alternatives": [
+      "Visible Body",
+      "Anatomy.app"
+    ],
+    "scenarios": [
+      "teaching",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://muscle.fyi/，等待 3D 模型加载完成（若加载慢可先阅读右侧文字索引）",
+      "步骤2：在模型上点击任意肌肉（如肱二头肌），观察高亮区域并阅读下方弹出的功能描述与关联训练动作列表"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://muscle.fyi/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://muscle.fyi/og.en.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "underlay": {
+    "key": "underlay",
+    "name": "Underlay",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:36.692Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需在 Mac 上原生运行 Arch Linux 的开发者",
+    "tagline": "在 Apple Silicon Mac 上以全屏应用形式运行 Arch Linux",
+    "introduction": "Underlay 是一款基于 Rust 开发的 macOS 桌面应用，利用虚拟化技术在 Apple Silicon Mac 上直接运行完整的 Arch Linux ARM 系统。它通过独占屏幕、键盘和触控板输入，并调用 Mac GPU 进行渲染，实现了接近原生的 Linux 体验，同时保持 macOS 在后台运行以便快速切换。",
+    "caveats": [
+      "仅支持 macOS 26+ 及 Apple Silicon 芯片，Intel Mac 无法使用",
+      "Linux 虚拟机内不支持摄像头硬件，且视频解码未启用硬件加速"
+    ],
+    "alternatives": [
+      "UTM",
+      "Parallels Desktop"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：从 GitHub Releases 下载 Underlay.dmg，拖入 Applications 并在系统设置中允许打开",
+      "步骤2：首次启动选择 KDE/GNOME/Hyprland 等桌面环境，等待自动下载安装 Arch Linux 镜像后进入全屏 Linux 界面"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://seg6.space/underlay/",
+    "githubRepo": "seg6/underlay",
+    "stars": "33",
+    "license": "GPL-3.0",
+    "ogImage": "https://seg6.space/underlay/media/poster.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-11"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "bond": {
+    "key": "bond",
+    "name": "Bond",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:37.629Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 3,
+    "targetAudience": "邮件与Slack重度依赖的管理者及执行助理",
+    "tagline": "自动聚合邮件会议生成待办清单的AI生产力工具",
+    "introduction": "Bond是一款基于AI的生产力应用，通过深度集成Gmail、Slack和日历，自动提取关键行动项并生成动态更新的待办清单。它不仅能识别未完成的承诺，还能在任务完成后自动勾选，旨在解决信息过载导致的遗忘问题。",
+    "caveats": [
+      "原生桌面客户端仅支持Apple Silicon (M1/M2/M3)芯片的Mac，Intel Mac用户需使用网页版",
+      "需要授权访问个人邮箱和即时通讯数据，对隐私敏感用户存在心理门槛"
+    ],
+    "alternatives": [
+      "Motion",
+      "Reclaim.ai"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 bondapp.io，根据硬件选择下载 Mac 客户端或进入 Web 版本",
+      "步骤2：授权连接 Gmail 和 Slack 账户，观察系统如何从最近的消息中自动提取出带有优先级的待办事项"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.bondapp.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.bondapp.io/opengraph-image.png?opengraph-image.230thxvcss5u0.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "spark": {
+    "key": "spark",
+    "name": "Spark",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:39.009Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Apple Silicon Mac 的设计师、创作者及重度图片收藏者",
+    "tagline": "基于本地 AI 的 Mac 原生视觉素材管理与语义搜索工具",
+    "introduction": "Spark 是一款专为 macOS 设计的本地化视觉资产管理应用，支持通过自然语言描述、颜色提取或笔记内容在本地快速检索图片与视频。它利用 Apple Silicon 芯片性能实现离线语义搜索，无需上传数据至云端，同时提供从 Eagle/Mymind 迁移、智能集合自动归类以及与 Claude/Cursor 等 AI 编码助手集成的工作流能力。",
+    "caveats": [
+      "严格依赖硬件环境：仅支持 Apple Silicon (M1/M2/M3+) 且 macOS 14+ 系统，Intel Mac 用户无法使用。",
+      "非开源且为商业软件：无 GitHub 仓库，需购买许可证，且核心功能完全绑定 Mac 生态，跨平台协作受限。"
+    ],
+    "alternatives": [
+      "Eagle",
+      "Pixy",
+      "Adobe Bridge"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 sparkformac.com 下载 .dmg 安装包，安装后首次启动需授予“照片”和“文件系统”访问权限以建立索引。",
+      "步骤2：导入一批包含不同颜色和内容的图片，尝试在搜索栏输入如“红色的汽车”或“日落剪影”，验证本地 AI 语义搜索的准确率与响应速度。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://sparkformac.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://sparkformac.com/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "ink": {
+    "key": "ink",
+    "name": "Ink",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:39.181Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "需要润色AI草稿并保留事实细节的写作者与学者",
+    "tagline": "去除AI腔调同时校验事实完整性的智能改写工具",
+    "introduction": "Ink 是一款专注于消除文本“机器味”的 AI 人性化重写工具，通过替换刻板短语、调整句式节奏来使内容更自然。其核心机制在于内置的事实校验系统，能自动比对原文中的姓名、数字、日期及引用，确保在重写过程中不丢失关键信息。产品提供从基础免费试用到支持长文档学术模式的分级服务，并集成于 ChatGPT/Claude 插件及 iOS 端。",
+    "caveats": [
+      "免费版本存在500字输入限制，且计费基于提交字数而非输出字数，需注意成本控制。",
+      "事实校验功能虽强但非完美，官方明确提示可能漏检细微改动，用户仍需人工复核关键数据。"
+    ],
+    "alternatives": [
+      "QuillBot",
+      "Undetectable.ai"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 ink.ego.ist 官网，点击 'Try Ink' 按钮进入应用界面（注意查看是否有免登录额度或需注册）。",
+      "步骤2：粘贴一段典型的 AI 生成文本（如包含具体数据和引用的段落），观察重写后的语气变化以及右侧/底部是否出现关于缺失事实的警告提示。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://ink.ego.ist/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://ink.ego.ist/opengraph-image?fd21a840e59e53c6",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "cekura": {
+    "key": "cekura",
+    "name": "Cekura",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:41.574Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 10,
+    "targetAudience": "语音AI开发者、产品经理及QA测试团队",
+    "tagline": "面向语音AI的评测基准与强化学习环境平台",
+    "introduction": "Cekura 提供针对语音 AI 系统的评估工具、基准测试及强化学习（RL）环境。它支持在发布前测试语音代理，并在生产环境中监控实时通话，将失败案例自动转化为回归测试以构建自我改进循环。此外，平台还提供高质量的语音数据和用于训练前沿模型的 RL 环境。",
+    "caveats": [
+      "主要面向企业级用户，个人开发者可能难以获取免费试用权限或面临较高的接入成本。",
+      "深度集成需要对接现有的语音 AI 基础设施，非开箱即用的独立应用，技术门槛较高。"
+    ],
+    "alternatives": [
+      "Hamming",
+      "Braintrust Data"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.cekura.ai/ 并点击 'Get Started' 或 'Request Demo' 按钮提交企业信息申请账号。",
+      "步骤2：若获得访问权限，尝试上传一段语音 Agent 的交互日志或使用其提供的 CK-STS-Index 基准对比不同模型的表现。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.cekura.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.cekura.ai/og-home.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "trunkdynamicci": {
+    "key": "trunkdynamicci",
+    "name": "Trunk Dynamic CI",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:43.869Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 15,
+    "targetAudience": "追求高效CI/CD且受限于成本或等待时间的工程团队",
+    "tagline": "智能跳过无关CI任务，加速合并并降低测试成本",
+    "introduction": "Trunk Dynamic CI 通过机器学习分析代码变更与历史行为，动态决定每个PR需要运行的具体CI任务，从而大幅减少无效计算。它提供学习模式以量化潜在节省，并结合智能合并队列、自动隔离不稳定测试（Flaky Tests）及并行批次处理功能，确保在提升开发速度的同时维持主干稳定性。",
+    "caveats": [
+      "作为SaaS服务，深度集成GitHub/GitLab等托管平台，对自托管或非主流CI环境支持有限",
+      "初期配置和信任建立需要时间，完全启用前建议先在“学习模式”下观察数据准确性"
+    ],
+    "alternatives": [
+      "Graphite",
+      "Bazel Remote Execution",
+      "CircleCI Workflows"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 trunk.io 官网，点击 'Get Started' 使用 GitHub 账号授权登录并连接目标仓库",
+      "步骤2：进入 Dashboard 开启 'Learning Mode'，提交几个包含不同模块修改的 PR，观察系统如何标记哪些任务被判定为可跳过以及预计节省的时间"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://trunk.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://trunk.io/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "ideogram46dev": {
+    "key": "ideogram46dev",
+    "name": "Ideogram 4.6 Dev",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:44.433Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "具备高性能GPU且追求极致文字渲染的AI图像开发者",
+    "tagline": "首个开源权重的高精度文字渲染与结构化提示图像模型",
+    "introduction": "Ideogram 4.6 Dev 是 Ideogram 推出的首个完全开源权重的文生图基础模型，专为设计领域优化。它支持结构化 JSON 提示词、多语言精准文字渲染及原生 2K 分辨率输出，在保持高视觉质量的同时提供了对布局、颜色和边界的精细控制能力。",
+    "caveats": [
+      "本地运行需至少 24GB 显存（推荐 A100/RTX 3090/4090），普通消费级显卡难以流畅推理",
+      "开源权重采用非商业许可协议（Non-Commercial License），商用场景需通过官方 API 或购买授权"
+    ],
+    "alternatives": [
+      "Flux.1-dev",
+      "Stable Diffusion 3.5 Large"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆 GitHub 仓库 ideogram-oss/ideogram-4，执行 `pip install -e .` 安装依赖，并从 Hugging Face 下载 nf4 或 fp8 量化权重",
+      "步骤2：使用 README 中提供的 Python 脚本加载模型，尝试输入包含特定文字内容（如海报标题）的结构化 JSON Prompt，验证其文字渲染准确率与排版效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 7860,
+    "directUrl": "https://ideogram.ai/",
+    "githubRepo": "ideogram-oss/ideogram-4",
+    "stars": "2966",
+    "license": "Apache-2.0",
+    "ogImage": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-06-30",
+      "daysSincePush": 163,
+      "openIssues": 27,
+      "forks": 292,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "slowing"
+    },
+    "quickCommands": [
+      "pip install .",
+      "pip install -e ."
+    ]
+  },
+  "paranormalactivitymonitor": {
+    "key": "paranormalactivitymonitor",
+    "name": "Paranormal Activity Monitor",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T08:09:45.611Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "使用 AI 编码代理且运行 macOS 的开发者",
+    "tagline": "专为清理 AI 编码代理遗留后台进程设计的 macOS 监控工具",
+    "introduction": "Paranormal Activity Monitor 是一款 macOS 原生应用，旨在解决 AI 编码代理（如 Cursor、Copilot 等）在任务结束后遗留高资源占用进程的问题。它通过过滤系统活动监视器数据，专门识别并展示由已知代理工具启动的任务及其所属项目路径，允许用户一键终止这些“幽灵”进程以释放系统资源。",
+    "caveats": [
+      "仅支持 macOS 14 (Sonoma) 及以上版本，不兼容旧版系统或 Windows/Linux。",
+      "依赖对特定编码代理工具的识别规则，若代理更新或使用非标准启动方式，可能无法准确归类或显示为空列表。"
+    ],
+    "alternatives": [
+      "Activity Monitor (macOS 自带)",
+      "htop / btop (终端进程管理器)"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 DMG 安装包，将应用拖入 Applications 文件夹并启动（已签名公证，无需额外安全设置）。",
+      "步骤2：运行一次 AI 编码代理任务后打开本应用，观察是否列出相关进程；尝试右键点击进程行查看其关联的项目文件夹，并测试悬停停止功能以验证清理效果。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.backspace.vision/paranormal-activity-monitor",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.backspace.vision/pam-assets/social-card.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
