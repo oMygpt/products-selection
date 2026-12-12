@@ -16,5 +16,203 @@
       "categoryType": "models",
       "deliveryForm": "api"
     }
+  },
+  "khazixskills": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:00.047Z",
+    "product": {
+      "key": "khazixskills",
+      "name": "khazix-skills",
+      "date": "2026-12-12",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "directUrl": "https://github.com/KKKKhazix/khazix-skills",
+      "githubRepo": "KKKKhazix/khazix-skills",
+      "tagline": "卡兹克开源的日用 AI Skills 合集",
+      "description": "卡兹克开源的日用 AI Skills 合集",
+      "categoryType": "agent",
+      "deliveryForm": "github"
+    }
+  },
+  "securityauditskill": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:00.049Z",
+    "product": {
+      "key": "securityauditskill",
+      "name": "security-audit-skill",
+      "date": "2026-12-12",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "directUrl": "https://github.com/cloudflare/security-audit-skill",
+      "githubRepo": "cloudflare/security-audit-skill",
+      "tagline": "让编码 agent 对整库做安全审计的 skill",
+      "description": "让编码 agent 对整库做安全审计的 skill",
+      "categoryType": "agent",
+      "deliveryForm": "github"
+    }
+  },
+  "frugl": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:00.050Z",
+    "product": {
+      "key": "frugl",
+      "name": "frugl",
+      "date": "2026-12-12",
+      "url": "https://ambujone.github.io/frugl/",
+      "directUrl": "https://ambujone.github.io/frugl/",
+      "githubRepo": "ambujone/frugl",
+      "tagline": "普通笔记本微调 1B 模型，先算清内存",
+      "description": "普通笔记本微调 1B 模型，先算清内存",
+      "categoryType": "productivity",
+      "deliveryForm": "github"
+    }
+  },
+  "hronika": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:00.132Z",
+    "product": {
+      "key": "hronika",
+      "name": "Hronika",
+      "date": "2026-12-12",
+      "url": "https://www.producthunt.com/products/hronika",
+      "directUrl": "https://www.hronika.io/",
+      "githubRepo": null,
+      "tagline": "给 agent 的版本控制，每步存检查点可回退",
+      "description": "给 agent 的版本控制，每步存检查点可回退\n\n给 AI agent 的每一步做检查点，可撤销回放",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "claudeexplore": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:00.621Z",
+    "product": {
+      "key": "claudeexplore",
+      "name": "Claude Explore",
+      "date": "2026-12-12",
+      "url": "https://claude.ai/explore",
+      "directUrl": "https://claude.ai/explore",
+      "githubRepo": null,
+      "tagline": "浏览并二次创作 Claude artifact 小应用",
+      "description": "浏览并二次创作 Claude artifact 小应用",
+      "categoryType": "vertical",
+      "deliveryForm": "web"
+    }
+  },
+  "tacitheadphones": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:00.751Z",
+    "product": {
+      "key": "tacitheadphones",
+      "name": "Tacit Headphones",
+      "date": "2026-12-12",
+      "url": "https://www.tacit.ai/reserve",
+      "directUrl": "https://www.tacit.ai/reserve",
+      "githubRepo": null,
+      "tagline": "不出声对口型，耳机把话变成 AI 提示词（需自备硬件：Tacit Founder Edition 耳机（2027 年秋美国发货））",
+      "description": "不出声对口型，耳机把话变成 AI 提示词",
+      "categoryType": "devtools",
+      "deliveryForm": "web"
+    }
+  },
+  "githubunwrapped": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:00.864Z",
+    "product": {
+      "key": "githubunwrapped",
+      "name": "GitHub Unwrapped",
+      "date": "2026-12-12",
+      "url": "https://github-unwrapped.netlify.app",
+      "directUrl": "https://github-unwrapped.netlify.app",
+      "githubRepo": null,
+      "tagline": "任意 GitHub 账号的动画年度总结，免登录",
+      "description": "任意 GitHub 账号的动画年度总结，免登录",
+      "categoryType": "devtools",
+      "deliveryForm": "web"
+    }
+  },
+  "vibekids": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:01.357Z",
+    "product": {
+      "key": "vibekids",
+      "name": "Vibe Kids",
+      "date": "2026-12-12",
+      "url": "https://vibekids.io/",
+      "directUrl": "https://vibekids.io/",
+      "githubRepo": null,
+      "tagline": "孩子用说话做游戏，AI 讲清改了哪行代码",
+      "description": "孩子用说话做游戏，AI 讲清改了哪行代码",
+      "categoryType": "devtools",
+      "deliveryForm": "web"
+    }
+  },
+  "altertable": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:01.397Z",
+    "product": {
+      "key": "altertable",
+      "name": "Altertable",
+      "date": "2026-12-12",
+      "url": "https://altertable.ai",
+      "directUrl": "https://altertable.ai",
+      "githubRepo": null,
+      "tagline": "面向人和 agent 的 AI 原生数据平台",
+      "description": "面向人和 agent 的 AI 原生数据平台",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
+  },
+  "rsyes": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:01.800Z",
+    "product": {
+      "key": "rsyes",
+      "name": "RSYes",
+      "date": "2026-12-12",
+      "url": "https://rsyes.com/",
+      "directUrl": "https://rsyes.com/",
+      "githubRepo": null,
+      "tagline": "约局只回 yes，没有拒绝没有群聊",
+      "description": "约局只回 yes，没有拒绝没有群聊",
+      "categoryType": "vertical",
+      "deliveryForm": "web"
+    }
+  },
+  "pane": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-12T08:09:01.890Z",
+    "product": {
+      "key": "pane",
+      "name": "Pane",
+      "date": "2026-12-12",
+      "url": "https://pane.pedrothomaz.pt/",
+      "directUrl": "https://pane.pedrothomaz.pt/",
+      "githubRepo": null,
+      "tagline": "天气与日程驱动的 Mac 活壁纸抽象画（需自备硬件：Apple 芯片 Mac（macOS 14+））",
+      "description": "天气与日程驱动的 Mac 活壁纸抽象画",
+      "categoryType": "productivity",
+      "deliveryForm": "web"
+    }
   }
 }
