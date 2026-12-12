@@ -94200,5 +94200,543 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "securityauditskill": {
+    "key": "securityauditskill",
+    "name": "security-audit-skill",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:43.839Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "使用 Claude Code/OpenCode 等 Agent 的开发者",
+    "tagline": "让编码 Agent 自动执行全库安全审计与威胁建模",
+    "introduction": "这是一个专为编码 Agent（如 Claude Code、OpenCode）设计的技能包，能将 Agent 转化为安全审计员。它通过多阶段工作流对代码库进行静态分析、依赖审查和威胁建模，生成包含攻击路径、影响评估及修复建议的详细报告，并支持在 CI 中持续审查变更。",
+    "caveats": [
+      "审计过程消耗大量 Token，中等规模仓库单次运行成本约 $17-51，耗时 1-2.5 小时",
+      "默认仅进行静态代码阅读，不执行代码，因此发现结果需人工二次确认而非直接视为漏洞证明"
+    ],
+    "alternatives": [
+      "Semgrep",
+      "Snyk"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并将 skills/security-audit 目录复制到你的 Agent 技能目录（如 ~/.claude/skills/），确保 Node.js >= 18 环境就绪",
+      "步骤2：在目标代码库中启动新会话，向 Agent 发送指令 'security audit this codebase'，观察其规划的多 Agent 协作流程及最终生成的审计报告"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/cloudflare/security-audit-skill",
+    "githubRepo": "cloudflare/security-audit-skill",
+    "stars": "85893",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/cloudflare/security-audit-skill",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 2,
+      "openIssues": 165,
+      "forks": 5985,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill"
+    ]
+  },
+  "khazixskills": {
+    "key": "khazixskills",
+    "name": "khazix-skills",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:43.910Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Claude Code/Codex 等 Agent 的开发者",
+    "tagline": "遵循 Agent Skills 标准的实用 AI 技能合集",
+    "introduction": "该项目提供了一套遵循 Agent Skills 开放标准的结构化指令集，兼容 Claude Code、Codex 等 40+ AI 编程助手。核心功能包括多模型协作调度、自动化磁盘清理、AI 资讯查询及项目文档对齐等，旨在通过标准化 Skill 格式提升 Agent 在特定场景下的执行效率与规范性。",
+    "caveats": [
+      "部分 Skill（如磁盘清理、联网调研）需要 Agent 具备文件系统读写及网络访问权限，纯网页聊天界面无法运行",
+      "安装时需完整复制包含脚本和参考资料的整个文件夹，仅复制 SKILL.md 会导致功能缺失"
+    ],
+    "alternatives": [
+      "Anthropic Official Skills",
+      "Cursor Rules Community"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在支持 Agent Skills 的工具（如 Claude Code）中，输入自然语言指令让 Agent 自动从 GitHub 仓库克隆指定 Skill 到本地目录",
+      "步骤2：尝试调用 'neat-freak' 技能整理当前项目文档，或使用 'agent-cast' 让主助手调用其他本地安装的 AI 模型进行代码审查"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/KKKKhazix/khazix-skills",
+    "githubRepo": "KKKKhazix/khazix-skills",
+    "stars": "23636",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/KKKKhazix/khazix-skills",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 2,
+      "openIssues": 12,
+      "forks": 2525,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.4.3",
+        "publishedAt": "2026-12-09"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "Codex 在终端运行："
+    ]
+  },
+  "hronika": {
+    "key": "hronika",
+    "name": "Hronika",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:44.170Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "构建复杂工作流或长上下文 Agent 的开发者",
+    "tagline": "为 AI Agent 提供检查点保存、回退与重放能力的版本控制工具",
+    "introduction": "Hronika 通过 SDK 或 API 拦截并记录 Agent 的每一步推理请求与工具调用结果，将其存储为独立检查点。当上下文污染或逻辑错误时，开发者可执行 undo/redo 操作回退至任意历史状态，并在不重复触发副作用（如发送邮件、写入数据库）的前提下进行确定性重放。",
+    "caveats": [
+      "依赖云端服务：需在 app.hronika.io 注册并获取 API Key，数据存储在第三方服务器，非纯本地运行。",
+      "侵入性集成：需修改现有 Agent 代码以显式调用 save/undo 接口，无法无感接入黑盒 Agent。"
+    ],
+    "alternatives": [
+      "LangSmith",
+      "Braintrust"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 app.hronika.io 注册账号，创建项目并获取 HRONIKA_API_KEY 和 PROJECT_ID。",
+      "步骤2：在本地项目中运行 npm install hronika，配置 .env 文件，编写简单脚本模拟一次 inference_request 和 inference_result，随后调用 hronika.undo() 验证回退功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://www.hronika.io/",
+    "githubRepo": "jigjoy-ai/hronika",
+    "stars": "8",
+    "license": "MIT",
+    "ogImage": "https://www.hronika.io/opengraph-image.png?opengraph-image.294qkd5gouxrb.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 0,
+      "openIssues": 8,
+      "forks": 3,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install hronika"
+    ]
+  },
+  "frugl": {
+    "key": "frugl",
+    "name": "frugl",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:44.686Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需在低配笔记本上微调或运行小模型的开发者和研究者",
+    "tagline": "专为受限内存设计的LLM训练与推理编译器，自动优化显存占用。",
+    "introduction": "frugl 是一种基于 Rust 的编程语言和编译器，旨在让大语言模型的训练和推理适应有限的硬件内存。它通过静态分析在运行前估算内存需求，若超出限制则提供具体的代码修改建议（如降低精度或重计算策略）。支持将模型编译为 C、Metal 或 CUDA 代码，显著降低 PyTorch 等框架的默认内存开销。",
+    "caveats": [
+      "目前处于 pre-alpha 阶段，仅验证了部分小模型（最大全量微调约 3B，LoRA 约 8B），大型模型支持有限且稳定性待测。",
+      "需要用户具备编写底层训练逻辑的能力，并非开箱即用的黑盒工具，学习曲线较陡。"
+    ],
+    "alternatives": [
+      "Unsloth",
+      "llama.cpp"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://ambujone.github.io/frugl/ 使用在线计算器输入 Hugging Face 模型 ID 和内存上限，查看 frugl 是否能规划出可行的训练方案。",
+      "步骤2：在本地安装 Homebrew 并执行 `brew install ambujone/tap/frugl`，随后克隆仓库示例，尝试用 `frugl new` 生成 SmolLM2-135M 的训练脚本并运行微调测试。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://ambujone.github.io/frugl/",
+    "githubRepo": "ambujone/frugl",
+    "stars": "5",
+    "license": "Apache-2.0",
+    "ogImage": "https://ambujone.github.io/frugl/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-12",
+      "daysSincePush": 0,
+      "openIssues": 5,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.5.4",
+        "publishedAt": "2026-12-12"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install ambujone/tap/frugl",
+      "git clone https://github.com/ambujone/frugl && cd frugl",
+      "cargo install --path crates/frugl-cli"
+    ]
+  },
+  "githubunwrapped": {
+    "key": "githubunwrapped",
+    "name": "GitHub Unwrapped",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:48.504Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望快速生成个性化年度代码总结的开发者",
+    "tagline": "输入用户名即可生成动画版 GitHub 年度回顾故事",
+    "introduction": "GitHub Unwrapped 是一款基于 Next.js 和 Motion 构建的开源工具，通过调用 GitHub API 获取公开数据，将用户的贡献记录、编程语言分布及仓库活跃度转化为类似 Spotify Wrapped 的交互式动画卡片。它支持无需登录直接查看任意公开账号的年度总结，并允许用户保存分享图片或进行双人对比。",
+    "caveats": [
+      "未配置 GitHub Token 时受限于浏览器端匿名请求频率（约每小时8-10次），可能导致加载失败或延迟",
+      "仅统计公开活动，若用户关闭了私有贡献显示，生成的报告将无法反映其真实工作量"
+    ],
+    "alternatives": [
+      "GitHub Octoverse",
+      "GitStar History"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://github-unwrapped.netlify.app/ 或在顶部输入框填入任意知名开发者用户名（如 torvalds）并点击 Unwrap",
+      "步骤2：体验动画卡片流转，尝试使用 /vs/username1/username2 路径功能对比两个开发者的代码产出差异"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github-unwrapped.netlify.app/",
+    "githubRepo": "nikhils4/github-unwrapped",
+    "stars": "40",
+    "license": "MIT",
+    "ogImage": "https://gh-unwrapped.com/opengraph-image?f67bba2357ff5721",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-12",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/nikhils4/github-unwrapped.git",
+      "npm install"
+    ]
+  },
+  "claudeexplore": {
+    "key": "claudeexplore",
+    "name": "Claude Explore",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:48.527Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 1,
+    "targetAudience": "希望快速复用或修改 Claude 生成小应用的开发者与创作者",
+    "tagline": "浏览、试用并二次创作 Claude Artifact 的社区画廊",
+    "introduction": "Claude Explore 是 Anthropic 推出的官方功能模块，允许用户浏览由其他用户通过 Claude 生成的交互式 Artifact（如代码片段、UI 原型、数据可视化等）。它支持直接在线预览和交互体验这些内容，并提供一键“Remix”功能，将现有 Artifact 导入自己的对话中作为上下文进行二次开发或修改。该功能旨在降低创意复用的门槛，促进基于 AI 生成内容的协作与迭代。",
+    "caveats": [
+      "仅支持在 Claude.ai 网页端使用，且需要有效的 Claude Pro/Team 订阅才能解锁完整的 Remix 和高级 Artifact 生成功能。",
+      "Artifact 的可运行性依赖于前端技术栈，部分复杂逻辑可能无法在浏览器沙箱中完美执行，需下载源码本地调试。"
+    ],
+    "alternatives": [
+      "Vercel v0",
+      "Replit Ghostwriter"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://claude.ai/explore 并登录你的 Claude 账号，浏览首页展示的热门 Artifact 分类（如游戏、工具、可视化）。",
+      "步骤2：点击任意一个感兴趣的 Artifact 进入详情页，尝试与其交互，然后点击右上角的 'Remix' 按钮，观察如何将其带入新的对话中进行修改或扩展。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "https://claude.ai/explore",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://claude.ai/images/claude_ogimage.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "tacitheadphones": {
+    "key": "tacitheadphones",
+    "name": "Tacit Headphones",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:48.638Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 15,
+    "targetAudience": "追求极致隐私与静音交互的早期硬件尝鲜者",
+    "tagline": "通过耳机捕捉无声口型，将默念转化为AI提示词",
+    "introduction": "Tacit Headphones 是一款集成静默语音识别技术的硬件设备，利用传感器捕捉用户嘴唇和面部肌肉的微动作。它将“不出声对口型”的行为实时解码为文本指令，从而在不发出声音的情况下向 AI 模型发送提示词，实现隐蔽且高效的交互。",
+    "caveats": [
+      "交付周期极长，Founder Edition 预计 2027 年秋季才发货，存在技术迭代风险",
+      "目前无公开软件 SDK 或 GitHub 仓库，生态兼容性未知，依赖厂商专有闭环"
+    ],
+    "alternatives": [
+      "Apple Vision Pro (Eye Tracking)",
+      "Meta Ray-Ban Smart Glasses"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.tacit.ai/reserve 查看预订资格及定金政策",
+      "步骤2：关注官方后续发布的开发者文档或固件更新计划，评估其 API 开放程度"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://www.tacit.ai/reserve",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn.prod.website-files.com/6afb7a73815c08f4296e4ac4/6b0dd43af59b38678136c9bc_og-reserve.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "altertable": {
+    "key": "altertable",
+    "name": "Altertable",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:49.295Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 15,
+    "targetAudience": "需要统一数据视图并赋能AI Agent的数据团队或初创公司",
+    "tagline": "连接多源数据，为人与AI Agent提供统一上下文的数据平台",
+    "introduction": "Altertable是一个AI原生的数据湖仓平台，支持将业务记录、产品事件和系统日志整合到单一存储中。它通过联邦SQL引擎允许跨Postgres、Snowflake等现有系统查询，并自动维护dlt管道和dbt模型，使AI Agent能基于共享定义和权限进行数据分析与异常调查。",
+    "caveats": [
+      "作为新兴垂直领域SaaS，目前无公开GitHub仓库或社区文档，技术透明度较低",
+      "依赖企业已有数据基础设施（如Snowflake/Postgres），纯独立部署场景可能受限"
+    ],
+    "alternatives": [
+      "Databricks",
+      "Snowflake Cortex",
+      "Hex"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 altertable.ai 官网，点击 'Get Started' 或 'Request Demo' 注册账户",
+      "步骤2：在控制台尝试连接一个测试数据库（如Postgres）或上传CSV文件，体验其自动构建数据管道及Agent问答功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://altertable.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://altertable.ai/assets/marketing/social/home.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "pane": {
+    "key": "pane",
+    "name": "Pane",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:52.955Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "追求极简美学与隐私保护的 macOS 用户",
+    "tagline": "将天气、日程与设备状态转化为抽象动态壁纸的 Mac 应用",
+    "introduction": "Pane 是一款专为 macOS 设计的活壁纸应用，通过读取本地天气、太阳位置、日历及系统负载数据，实时生成色彩柔和的动态抽象艺术场景。它支持从用户照片中提取颜色生成无限变体，所有数据处理均在本地完成，确保隐私安全且无网络依赖。",
+    "caveats": [
+      "仅支持 Apple 芯片（M系列）且运行 macOS 14+ 的设备，Intel Mac 无法使用",
+      "核心功能依赖本地传感器与日历权限，部分高级场景或无限照片生成功能可能涉及付费订阅"
+    ],
+    "alternatives": [
+      "Wallpaper Engine",
+      "Lively Wallpaper"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 pane.pedrothomaz.pt 下载适用于 Apple Silicon Mac 的安装包并安装",
+      "步骤2：授予应用访问日历和定位权限，尝试上传一张个人照片，观察其如何被转化为七种不同构图的动态抽象画"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://pane.pedrothomaz.pt/",
+    "githubRepo": "PTthe13/pane-site",
+    "stars": "0",
+    "license": null,
+    "ogImage": "https://pane.pedrothomaz.pt/img/og.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.3.4",
+        "publishedAt": "2026-12-11"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "vibekids": {
+    "key": "vibekids",
+    "name": "Vibe Kids",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:53.422Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "希望孩子通过自然语言学习编程逻辑的家长",
+    "tagline": "面向儿童的AI游戏创作平台，用对话生成代码并解释原理",
+    "introduction": "Vibe Kids 是一个专为儿童设计的 AI 辅助编程环境，允许孩子通过自然语言描述来创建可玩的游戏。系统内置了赛车、飞行和3D世界等模板，AI 助手在生成代码的同时，会以通俗易懂的方式向孩子解释变量、循环和条件判断等核心编程概念。该平台支持跨设备访问，旨在通过“说-看-改”的闭环让孩子直观理解软件构建过程。",
+    "caveats": [
+      "依赖云端 AI 服务，对网络稳定性有要求且存在隐私数据上传风险",
+      "高级功能或更多算力可能受限于订阅计划，免费额度（Energy）耗尽后需等待恢复或付费"
+    ],
+    "alternatives": [
+      "Scratch",
+      "Code.org"
+    ],
+    "scenarios": [
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 vibekids.io 官网，点击 'Start your kids building' 注册家长账号并创建第一个孩子档案（设置昵称和颜色）。",
+      "步骤2：选择一个预设游戏模板（如赛车），尝试输入指令 'Make the sky purple'，观察右侧代码变化及 AI 对变量使用的解释，随后尝试添加新元素如 'Add a dragon'。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://vibekids.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://vibekids.io/og/default.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "unplugstays": {
+    "key": "unplugstays",
+    "name": "Unplug Stays",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T14:06:53.629Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "追求极致静谧与暗夜星空体验的自然爱好者",
+    "tagline": "基于暗夜与安静程度评分的国家公园住宿指南",
+    "introduction": "Unplug Stays 是一个垂直领域的旅行信息聚合平台，专门针对美国国家公园及周边自然区域。它通过独特的“Unplug Score”算法，综合考量光污染（暗夜质量）和环境噪音水平，对露营地、小木屋及豪华露营地进行排名，帮助用户快速筛选出真正适合远离城市喧嚣的住宿地点。",
+    "caveats": [
+      "数据覆盖范围目前主要局限于美国本土及部分特定自然区域，非全球通用工具",
+      "评分模型依赖静态或历史数据，实时天气或临时活动导致的噪音变化可能未被反映"
+    ],
+    "alternatives": [
+      "Hipcamp",
+      "The Dyrt"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 unplugstays.com/parks，浏览首页列出的热门国家公园列表",
+      "步骤2：点击如 'Wrangell-St. Elias' 等以暗夜著称的公园，查看其下属住宿点的 Unplug Score 排名详情"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://unplugstays.com/parks",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://img.unplugstays.com/hubs/great-smoky-mountains/hero_01f933f3f3.webp",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
