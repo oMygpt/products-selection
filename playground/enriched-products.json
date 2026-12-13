@@ -95543,5 +95543,102 @@
       "activityTier": "active"
     },
     "quickCommands": []
+  },
+  "egron": {
+    "key": "egron",
+    "name": "Egron",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T14:06:39.633Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "注重隐私且使用 macOS 15+ 的高级用户或开发者",
+    "tagline": "开源 macOS 防火墙，可视化监控并拦截应用联网",
+    "introduction": "Egron 是一款专为 macOS 设计的开源网络监控与防火墙工具，提供类似 Little Snitch 的逐应用连接控制能力。它通过系统扩展实时展示所有出站连接，支持基于域名、IP、端口及协议的细粒度规则配置，并内置已知追踪器拦截和加密 DNS 功能。核心防护功能完全免费且无限制，Pro 版本以一次性买断形式提供高级订阅列表和多配置文件管理。",
+    "caveats": [
+      "仅支持 macOS 15 (Sequoia) 及以上版本，旧版系统无法安装运行",
+      "首次启动必须手动在系统设置中批准“内容过滤器”权限，否则只能监控无法拦截"
+    ],
+    "alternatives": [
+      "Little Snitch",
+      "LuLu"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载最新 DMG 安装包，将 Egron.app 拖入 Applications 文件夹并启动",
+      "步骤2：跟随设置向导授权系统扩展，尝试打开浏览器访问新网站，观察 Egron 弹出的连接请求提示并测试允许/拒绝规则生效情况"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/Azzurriii/egron",
+    "githubRepo": "Azzurriii/egron",
+    "stars": "227",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/Azzurriii/egron",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 16,
+      "forks": 6,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.7.2",
+        "publishedAt": "2026-12-13"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone Azzurriii/egron"
+    ]
+  },
+  "coado": {
+    "key": "coado",
+    "name": "Coado",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T14:06:39.951Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "追求稳定出品且希望记录冲煮参数的咖啡爱好者",
+    "tagline": "手机优先的咖啡冲煮引导计时器与风味日志",
+    "introduction": "Coado 是一款专为移动端设计的咖啡冲煮辅助工具，提供实时分步计时引导（如闷蒸、注水阶段）以帮助用户精准控制萃取过程。它同时充当个人咖啡日志，自动关联豆子信息、冲煮参数与风味评分，支持离线使用并允许用户通过扫码或链接快速录入咖啡豆数据。",
+    "caveats": [
+      "高级分析功能（如详细的风味图谱和趋势统计）需订阅 Coado+ 服务",
+      "作为 Web App，其体验高度依赖浏览器对 PWA 的支持程度，部分旧设备可能无法完美实现离线缓存"
+    ],
+    "alternatives": [
+      "Coffee Guru",
+      "Beanconqueror"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.coado.app/ ，无需注册直接点击“Start Brewing”进入主界面",
+      "步骤2：选择一种冲煮方式（如 V60），跟随屏幕上的倒计时提示完成一次模拟冲煮，并在结束后尝试添加一条带有评分的记录"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.coado.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://coado.app/assets/og-image.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
