@@ -94782,5 +94782,766 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "gpui": {
+    "key": "gpui",
+    "name": "GPUI",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:01.604Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "追求极致性能与原生体验的 Rust 桌面应用开发者",
+    "tagline": "Zed 团队出品的 GPU 加速 Rust UI 框架，支持跨平台原生渲染",
+    "introduction": "GPUI 是一个由 Zed 编辑器团队开发的 GPU 加速用户界面框架，旨在通过直接调用 Metal、DirectX 或 wgpu 实现每帧 8ms 的高性能渲染。它采用类似 React 的声明式视图模型和 Tailwind 风格的链式布局 API，但摒弃了虚拟 DOM，通过显式的状态通知机制在 Rust 中构建轻量级、响应迅速的原生桌面及 WebAssembly 应用。",
+    "caveats": [
+      "目前处于 Pre-1.0 阶段，API 频繁变动且无向后兼容保证，不适合生产环境长期维护的项目",
+      "依赖较新的 Rust 稳定版工具链，且在 Linux 等平台上可能需要手动配置特定的图形驱动补丁以解决上游依赖 Bug"
+    ],
+    "alternatives": [
+      "Iced",
+      "Tauri",
+      "Flutter"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已安装最新稳定版 Rust (rustup update stable)，克隆仓库并进入目录运行 cargo run -p gpui --example hello_world 查看基础窗口渲染效果",
+      "步骤2：参考官方 Get Started Guide，尝试使用 div().flex().gap_3() 等链式方法构建一个包含按钮交互的简单计数器界面，体验其无虚拟 DOM 的状态更新流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://gpui.rs/",
+    "githubRepo": "zed-industries/gpui",
+    "stars": "6180",
+    "license": null,
+    "ogImage": "https://gpui.rs/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 291,
+      "forks": 527,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone zed-industries/gpui"
+    ]
+  },
+  "ponytail": {
+    "key": "ponytail",
+    "name": "Ponytail",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:02.134Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 AI 编程代理（如 Claude Code）的开发者",
+    "tagline": "让 AI 编程代理像资深工程师一样精简代码、高效交付的技能插件",
+    "introduction": "Ponytail 是一个专为 AI 编程代理设计的技能插件，旨在通过优化提示词和交互逻辑，使代理生成更简洁、高质量的代码。它声称能显著减少代码量、耗时和 Token 消耗，同时保持高测试覆盖率，适用于多种主流 AI 编码助手。",
+    "caveats": [
+      "主要依赖特定 AI 代理环境（如 Codex/Claude Code），非通用 IDE 插件",
+      "效果高度依赖于底层模型能力，不同模型表现可能有差异"
+    ],
+    "alternatives": [
+      "Cursor Rules",
+      "Aider"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已安装支持插件机制的 AI 编程代理（如 Codex CLI），运行命令 `codex plugin marketplace add DietrichGebert/ponytail` 添加市场源",
+      "步骤2：执行 `codex plugin add ponytail@ponytail` 安装技能，随后在对话中尝试要求代理重构一段冗余代码，观察其是否输出更精简且带测试的实现"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/DietrichGebert/ponytail",
+    "githubRepo": "DietrichGebert/ponytail",
+    "stars": "210971",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/DietrichGebert/ponytail",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 355,
+      "forks": 12590,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v5.4.0",
+        "publishedAt": "2026-12-12"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "codex plugin marketplace add DietrichGebert/ponytail",
+      "codex plugin add ponytail@ponytail"
+    ]
+  },
+  "weaver": {
+    "key": "weaver",
+    "name": "Weaver",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:02.339Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 5,
+    "targetAudience": "需要统一多模型 API 入口的开发者与 AI 工具用户",
+    "tagline": "基于 HMM 分类器的智能模型路由代理，兼容主流 LLM API",
+    "introduction": "Weaver (Weave Router) 是一个开源的 API 代理网关，通过隐马尔可夫模型（HMM）分类器策略自动为每个请求选择最合适的底层模型。它兼容 Anthropic、OpenAI 和 Gemini 等主流 API 协议，支持流式传输、工具调用及视觉输入，旨在简化多模型环境下的开发配置与维护成本。",
+    "caveats": [
+      "自托管版本依赖 Docker 和 Go 1.26+ 环境，且默认使用 stub classifier，生产部署需额外配置真实分类器逻辑",
+      "官方推荐使用的托管服务（Managed Router）虽提供免费额度，但高级功能或高并发场景可能涉及付费订阅（如 Weave Max）"
+    ],
+    "alternatives": [
+      "LiteLLM",
+      "OpenRouter"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保本地安装 Node.js 18+，运行 `npx @weave-os/router` 启动交互式安装向导，选择要集成的编码工具（如 Claude Code 或 Codex CLI）并获取 Router Key",
+      "步骤2：在选定的编码工具中发起一个包含复杂推理或代码生成的任务，观察终端日志或 Dashboard 中实际调用的底层模型是否根据任务类型动态切换"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/weave-os/router",
+    "githubRepo": "weave-os/router",
+    "stars": "6390",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/weave-os/router",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 493,
+      "forks": 482,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx @weave-os/router",
+      "npx @weave-os/router --claude",
+      "npx @weave-os/router --codex",
+      "npx @weave-os/router --copilot",
+      "npx @weave-os/router --opencode",
+      "npx @weave-os/router --pi"
+    ]
+  },
+  "horin": {
+    "key": "horin",
+    "name": "horin",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:02.687Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "追求隐私、键盘操作及AI集成的macOS用户",
+    "tagline": "无需登录的原生macOS日历，内置MCP服务供Agent调用",
+    "introduction": "horin是一款基于Rust和Tauri构建的极简原生macOS日历应用，完全无需账号登录即可通过系统EventKit同步Google、iCloud等账户数据。它主打键盘优先交互与隐私保护，并内置可选的本地MCP服务器，允许Claude Code等AI Agent直接读取日程、查找空闲时间或创建事件。",
+    "caveats": [
+      "仅支持macOS 14+系统，且依赖Apple Silicon或Intel架构，无法在Windows/Linux运行",
+      "MCP功能默认关闭，需手动在设置中开启并配置客户端连接，非开箱即用"
+    ],
+    "alternatives": [
+      "Fantastical",
+      "Notion Calendar"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：使用Homebrew安装应用 `brew install --cask pwittchen/tap/horin`，启动后在系统设置中添加互联网账户以同步日历数据",
+      "步骤2：进入Settings开启MCP服务，并在终端执行 `claude mcp add --scope user horin -- /Applications/horin.app/Contents/MacOS/horin mcp` 以测试AI代理读取日程的能力"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "http://horin.app/",
+    "githubRepo": "pwittchen/horin",
+    "stars": "9",
+    "license": "Apache-2.0",
+    "ogImage": "http://horin.app/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-12",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.4.3",
+        "publishedAt": "2026-12-11"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install --cask pwittchen/tap/horin",
+      "npm install                         # frontend and Tauri CLI dependencies",
+      "claude mcp add --scope user horin -- /Applications/horin.app/Contents/MacOS/horin mcp"
+    ]
+  },
+  "offidia": {
+    "key": "offidia",
+    "name": "Offidia",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:06.796Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "追求极致离线、单文件便携性的笔记用户",
+    "tagline": "将编辑器与笔记封装在单个 HTML 文件中的离线应用",
+    "introduction": "Offidia 是一款完全自包含的笔记工具，其核心特性是将应用程序代码与用户数据存储在同一个 HTML 文件中。它支持块级编辑、Markdown 快捷语法以及类似 Notion 的多视图数据库功能（如看板、日历、图表等）。通过浏览器的 File System Access API，它能在 Chrome/Edge 中实现直接写回本地文件，无需服务器或账户即可实现真正的离线使用和数据便携性。",
+    "caveats": [
+      "自动保存至本地文件功能依赖浏览器对 File System Access API 的支持（主要限于 Chrome 和 Edge），其他浏览器可能仅支持导出下载。",
+      "由于所有逻辑和数据都在单个 HTML 文件中，随着笔记数量增加，文件体积会变大，可能导致加载或渲染性能下降。"
+    ],
+    "alternatives": [
+      "Obsidian",
+      "Notion",
+      "Logseq"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Pages 在线 Demo (https://cr545l.github.io/offidia/) 或下载 offidia.html 文件并在浏览器中打开。",
+      "步骤2：尝试输入 '/' 唤起块菜单创建标题或待办事项，并创建一个简单的数据库表格，体验多视图切换功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/cr545l/offidia",
+    "githubRepo": "cr545l/offidia",
+    "stars": "46",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/cr545l/offidia",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 9,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.4.95",
+        "publishedAt": "2026-12-13"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone cr545l/offidia"
+    ]
+  },
+  "plainwebpwb": {
+    "key": "plainwebpwb",
+    "name": "PlainWeb (pwb)",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:07.045Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "关注去中心化网络、隐私保护及底层协议开发的极客与开发者",
+    "tagline": "基于Rust构建的无服务器去中心化Web，支持分布式搜索与自定义域名解析",
+    "introduction": "PlainWeb (pwb) 是一个完全去中心化的Web基础设施，通过P2P网络替代传统URL和中央搜索引擎。它由浏览器、节点和核心库三层组成，利用洋葱路由电路进行内容获取与搜索，并原生支持 .plain 官方域名及多种用户自定义后缀。系统依赖分布式哈希表（DHT）和稀疏信用机制实现索引、排名与域名分配，无需中央服务器即可运行。",
+    "caveats": [
+      "目前处于早期实验阶段，生产环境就绪度文档明确指出了剩余的操作缺口，稳定性与性能可能不如成熟Web标准。",
+      "加入公共网络依赖特定的种子节点（Seed），若唯一公开种子宕机或过载，新节点接入将受阻，且普通用户无法自行添加受信任的种子。"
+    ],
+    "alternatives": [
+      "IPFS",
+      "Handshake",
+      "ZeroNet"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库 `gh repo clone plainprince/pwb`，根据 README 指引编译 Rust 组件，重点配置 `pwb-node` 以连接默认种子节点。",
+      "步骤2：启动 `pwb-browser`，尝试访问内置页面如 `welcome.plain` 体验渲染效果，或使用 `search.plain` 测试分布式搜索功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 7921,
+    "directUrl": "https://github.com/plainprince/pwb",
+    "githubRepo": "plainprince/pwb",
+    "stars": "146",
+    "license": "GPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/plainprince/pwb",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-12",
+      "daysSincePush": 0,
+      "openIssues": 2,
+      "forks": 12,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone plainprince/pwb"
+    ]
+  },
+  "roma": {
+    "key": "roma",
+    "name": "Roma",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:08.205Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "重度使用多个 AI Agent 的开发者与知识工作者",
+    "tagline": "连接多模型 AI 智能体的统一任务调度与待办中心",
+    "introduction": "Roma 是一个专为 AI 智能体设计的任务管理平台，能够自动将待办事项分派给 Claude、ChatGPT 或 Codex 等不同的 AI 代理。它通过连接用户的日常应用，提供统一的“任务指挥中心”，让用户在单一界面中监控由不同 AI 执行的任务进度、草稿及状态。",
+    "caveats": [
+      "目前处于早期阶段，核心功能高度依赖对第三方 AI API 的稳定连接，可能存在延迟或中断风险",
+      "作为聚合平台，隐私敏感数据（如医疗预约、财务信息）需经由 Roma 服务器中转至各 AI 提供商"
+    ],
+    "alternatives": [
+      "Taskade",
+      "Notion AI",
+      "Linear"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://roma.app/ 并注册账号，授权连接至少一个主流 AI 服务（如 OpenAI 或 Anthropic）",
+      "步骤2：创建一个自然语言任务（例如“帮我起草一封给房东的续约邮件”），观察系统如何将其分配给特定 Agent 并生成可编辑的草稿"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://roma.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://roma.app/social/home.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "tabifai": {
+    "key": "tabifai",
+    "name": "Tabifai",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:08.787Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要自动化采集公开数据并维护爬虫的开发者或业务人员",
+    "tagline": "自然语言描述需求，AI自动构建并维护数据采集管道",
+    "introduction": "Tabifai 是一个基于 AI Agent 的数据采集平台，用户只需通过自然语言描述所需数据（如“查找巴黎咖啡馆及其邮箱”），系统即可自动识别数据源、编写并测试爬虫脚本。它支持 Google Maps、Instagram 等常见来源，提供实时预览与人工审核机制，并将清洗后的数据通过 Webhook、数据库或表格形式交付，同时负责后续爬虫的持续维护以应对网站结构变更。",
+    "caveats": [
+      "依赖第三方 API 配额（如 Google SERP），高频采集可能产生额外成本或触发限流",
+      "复杂或非标准网站的爬虫生成成功率尚未经大规模验证，可能需要人工干预调整"
+    ],
+    "alternatives": [
+      "Apify",
+      "Browse AI"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 tabifai.com 注册账号，进入 Dashboard 后点击 'New Task' 按钮",
+      "步骤2：在输入框中用英文描述一个具体数据需求（例如：'Find all coffee shops in Lyon with their email addresses'），观察 AI 生成的爬虫逻辑与初步抓取结果，尝试连接一个 Notion 数据库进行数据导出测试"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://tabifai.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "noslopui": {
+    "key": "noslopui",
+    "name": "No Slop UI",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:11.931Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "使用 Claude Code/Codex 等 AI 编码助手的前端开发者",
+    "tagline": "消除 AI 生成界面“AI 味”的设计规范与审查技能",
+    "introduction": "No Slop UI 是一个专为 Claude Code、Codex 和 Cursor 等 AI 编程助手设计的前端设计规范插件。它通过注入具体的 UI 审查规则和禁用模式（如玻璃拟态、无意义渐变），强制 AI 在生成代码时遵循实用主义设计原则，从而减少需要人工反复修正的通用化、装饰性过强的“AI 味”界面。",
+    "caveats": [
+      "依赖 Node.js 22.20+ 环境，且需通过 npx skills 命令集成到特定项目中，非全局生效",
+      "主要作用于代码生成阶段的提示词约束，无法完全替代设计师对复杂交互逻辑的人工判断"
+    ],
+    "alternatives": [
+      "Taste Skill",
+      "Shadcn/ui"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保本地已安装 Node.js 22.20 或更高版本，进入你的前端项目根目录",
+      "步骤2：运行 `npx skills@1.10.1 add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui` 安装技能，随后在 Claude Code 中尝试让 AI 重构一个包含大量装饰性元素的仪表盘页面，观察其是否自动应用了更简洁的布局规则"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://no-slop-ui.dev/",
+    "githubRepo": "LeoStehlik/no-slop-ui",
+    "stars": "124",
+    "license": "MIT",
+    "ogImage": "https://no-slop-ui.dev/comparison.png",
+    "canEmbed": true,
+    "demoUrl": "https://wrenlore.com/demo/?ref=no-slop-ui",
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 8,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.8.3",
+        "publishedAt": "2026-12-12"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "floodlight": {
+    "key": "floodlight",
+    "name": "Floodlight",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:12.819Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "拥有大量本地多媒体文件且重视隐私的用户",
+    "tagline": "基于本地视觉模型的跨媒体语义搜索工具",
+    "introduction": "Floodlight 是一款 macOS 原生应用，利用约 250MB 的本地 AI 模型对照片、PDF、音视频进行深度索引。它支持通过自然语言描述（如“湖边的红色独木舟”）来检索文件内容，而非仅依赖文件名或元数据。所有数据处理均在本地完成，确保隐私安全，并支持精确到 PDF 页码和视频时间点的跳转。",
+    "caveats": [
+      "首次运行需下载约 250MB 的 AI 模型，且全量扫描大量历史文件时可能占用较高 CPU/GPU 资源导致发热。",
+      "目前主要面向 macOS 生态，Windows/Linux 用户无法直接使用，且对非标准格式文件的解析能力可能有限。"
+    ],
+    "alternatives": [
+      "Raycast",
+      "Alfred",
+      "Spotlight"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 macOS 安装包，安装后授予完全磁盘访问权限以允许扫描指定文件夹。",
+      "步骤2：等待后台模型下载及初步索引完成后，尝试使用自然语言描述（如“包含猫的图片”或“关于合同的PDF第3页”）进行搜索，验证结果是否精准定位到具体内容。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.floodlight.pro/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://floodlight.pro/og.png?v=2",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "pocketclear": {
+    "key": "pocketclear",
+    "name": "Pocket Clear",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:13.190Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "注重隐私、追求极简记账的个人或情侣用户",
+    "tagline": "离线优先的极简记账应用，无广告且不连接银行API",
+    "introduction": "Pocket Clear 是一款主打“5秒记账”的跨平台支出追踪工具，支持 iOS、macOS、Android 及 Chromebook。其核心机制在于完全离线运行与本地数据处理，通过手动快速录入或系统通知（如 Apple Pay、银行短信）实现半自动化记录，彻底避免传统记账 App 对银行账户 API 的依赖。近期版本引入了端侧 AI 功能，可在设备本地识别收据和银行消息，进一步降低输入摩擦同时保障数据隐私。",
+    "caveats": [
+      "高级分析功能（Pro Insights）及部分自动化特性可能需要订阅 Pro 版本才能解锁",
+      "作为移动端为主的应用，缺乏 Web 端直接访问入口，必须下载原生客户端使用"
+    ],
+    "alternatives": [
+      "MoneyWiz",
+      "YNAB (You Need A Budget)"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：前往官网 https://pocketclear.app/ 根据设备类型下载对应平台的 App Store 或 Google Play 链接并安装",
+      "步骤2：打开应用尝试使用“两键记账”功能记录一笔日常消费，并检查是否能在无网络状态下正常查看历史报表"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://pocketclear.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://pocketclear.app/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "sidepulse": {
+    "key": "sidepulse",
+    "name": "SidePulse",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:13.943Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "使用 MacBook Pro 或 USB-C 设备的 AI 编程代理重度用户",
+    "tagline": "通过物理 LED 灯实时可视化 AI 编码代理的工作状态",
+    "introduction": "SidePulse 是一款结合硬件与软件的开发者工具，旨在将 AI 编码代理（如 Codex、Claude Code）的状态转化为可见的物理灯光信号。它提供两种硬件形态：适配 MacBook Pro SD 卡槽的八灯版 Pro 和适配 USB-C 接口的双灯版 Dot。软件层通过监听代理事件自动更新 LED 状态，支持自定义动画脚本，让开发者无需盯着屏幕即可感知任务进度或等待输入的状态。",
+    "caveats": [
+      "必须购买专用硬件（Pro 起价 $29），且 Pro 版本严格限制于特定型号的 MacBook Pro（14/16 英寸带 SD 卡槽）。",
+      "作为早期产品，固件和软件仍在快速迭代中，部分高级功能可能依赖非官方维护的社区脚本或存在兼容性波动。"
+    ],
+    "alternatives": [
+      "Raycast (AI Agent Status)",
+      "Terminal Bell Notifications"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网购买 SidePulse Pro 或 Dot 硬件，并在终端运行 `curl -fsSL https://sidepulse.io/setup.sh | bash` 安装配套 CLI 和服务。",
+      "步骤2：启动一个 AI 编码代理任务（如 Claude Code），观察设备灯光变化：绿色闪烁代表工作中，常亮代表完成，橙色代表需要人工介入。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://sidepulse.io/",
+    "githubRepo": "inteliwear/sidepulse",
+    "stars": "326",
+    "license": "MIT",
+    "ogImage": "https://sidepulse.io/images/sidepulse-slot-side.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 1,
+      "openIssues": 70,
+      "forks": 58,
+      "archived": false,
+      "latestRelease": {
+        "tag": "android-v0.2.3",
+        "publishedAt": "2026-10-12"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://sidepulse.io/setup.sh | bash",
+      "git clone https://github.com/inteliwear/sidepulse.git",
+      "Codex tool failures and denied tool calls also stay Working while Codex handles",
+      "Codex `PermissionRequest` events are treated as Ask and remain sticky until the"
+    ]
+  },
+  "skiva": {
+    "key": "skiva",
+    "name": "Skiva",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:17.364Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": null,
+    "targetAudience": "具备硬件DIY能力且希望控制孩子游戏时间的家长",
+    "tagline": "基于NFC实体唱片与树莓派的自制复古游戏主机",
+    "introduction": "Skiva 是一款运行在 Raspberry Pi 5 上的自制复古游戏主机，通过 Rust 语言结合 libretro 核心实现 SNES、N64 等经典平台模拟。其核心交互逻辑是将游戏映射为嵌入 NFC 标签的 3D 打印迷你唱片，玩家放置唱片即启动对应游戏并加载独立存档，移除唱片则自动保存状态。系统还包含一个 Elixir 编写的 Web 仪表盘，允许家长远程管理每日游戏时长配额及发放额外时间。",
+    "caveats": [
+      "高度依赖特定硬件组合（树莓派5 + NFC读卡器 + 3D打印机），无现成购买渠道，组装调试门槛极高。",
+      "目前仅支持有限的模拟器核心（SNES/N64/GBA/PS1），且 N64 性能优化仍在进行中，非开箱即用体验。"
+    ],
+    "alternatives": [
+      "RetroPie",
+      "Batocera Linux"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问作者博客获取源码链接或 GitHub 仓库地址，准备 Raspberry Pi 5、PN532 NFC 模块及 3D 打印机模型文件。",
+      "步骤2：编译 Rust 后端程序并部署 libretro 核心，配置 NFC 标签与 ROM 文件的映射关系，测试“放置唱片启动游戏”的核心交互流程。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://simedw.com/2026/12/10/skiva-retro-console/images/hero-console-zelda.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "zetdva": {
+    "key": "zetdva",
+    "name": "Zetdva",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:18.945Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 10,
+    "targetAudience": "使用 iPhone 且佩戴蓝牙心率带的跑步爱好者",
+    "tagline": "基于 iOS 锁屏组件的实时心率区间监控与偏离提醒工具",
+    "introduction": "Zetdva 是一款专为 iOS 26+ 设计的运动辅助应用，核心功能是通过 Live Activities（实时活动）在锁屏界面直观展示当前心率区间。它连接外部蓝牙心率传感器，当用户心率超出预设目标区间时，会通过声音或触觉反馈进行即时提醒，帮助跑者维持训练强度。",
+    "caveats": [
+      "强依赖特定硬件环境：必须拥有支持 iOS 26+ 的 iPhone 以及兼容的蓝牙心率带/手表，无法仅凭手机摄像头或内置传感器实现高精度监测。",
+      "系统版本限制极高：iOS 26 目前为测试版或极新版本，普通用户难以获取稳定运行环境，且锁屏交互体验受系统底层权限严格管控。"
+    ],
+    "alternatives": [
+      "Strava",
+      "WorkoutDoors"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：确保 iPhone 已升级至 iOS 26+，并准备一个标准的蓝牙心率传感器（如 Polar H10 或 Apple Watch 开启广播模式）。",
+      "步骤2：安装 Zetdva 应用，授予蓝牙及通知权限，开始一次户外跑步，观察锁屏界面是否实时显示心率数值，并尝试加速使心率超标以触发声音提醒。"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://www.producthunt.com/products/zetdva",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "bugsnap": {
+    "key": "bugsnap",
+    "name": "BugSnap",
+    "date": "2026-12-13",
+    "updatedAt": "2026-12-13T08:09:19.039Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 1,
+    "targetAudience": "需要轻量级、隐私友好型前端报错监控的独立开发者或小型团队",
+    "tagline": "隐形报错组件，截图先打码再上报",
+    "introduction": "BugSnap 是一个仅约 20KB 的零依赖前端 Bug 报告小部件。它在页面发生错误时自动触发弹窗，收集控制台日志、网络请求及经过敏感信息（如密码、信用卡号）自动脱敏的 DOM 重绘截图。支持将报告直接推送到 GitHub Issue、Slack 或通过 Webhook 发送给 AI 编码助手进行自动化修复。",
+    "caveats": [
+      "截图功能基于 DOM 重绘而非像素抓取，复杂 Canvas/WebGL 内容可能无法准确还原视觉状态",
+      "默认使用官方托管收件箱，若需完全私有化部署需自行配置 Node.js 或 Cloudflare Workers 环境"
+    ],
+    "alternatives": [
+      "Sentry",
+      "LogRocket"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网获取 Project Key，并在 HTML 的 </body> 前插入一行 <script> 标签引入 BugSnap 组件",
+      "步骤2：在浏览器中故意触发一个 JS 错误或点击无效按钮，观察是否弹出包含脱敏截图和控制台日志的报告窗口"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://getbugsnap.pages.dev/",
+    "githubRepo": "karancdev/bugsnap",
+    "stars": "3",
+    "license": "MIT",
+    "ogImage": "https://getbugsnap.pages.dev/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-04"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": []
   }
 }

@@ -16,5 +16,41 @@
       "categoryType": "models",
       "deliveryForm": "api"
     }
+  },
+  "egron": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-13T08:08:57.535Z",
+    "product": {
+      "key": "egron",
+      "name": "Egron",
+      "date": "2026-12-13",
+      "url": "https://github.com/Azzurriii/egron",
+      "directUrl": "https://github.com/Azzurriii/egron",
+      "githubRepo": "Azzurriii/egron",
+      "tagline": "开源 macOS 防火墙，类似 Little Snitch，可逐应用拦截联网",
+      "description": "开源 macOS 防火墙，类似 Little Snitch，可逐应用拦截联网",
+      "categoryType": "productivity",
+      "deliveryForm": "github"
+    }
+  },
+  "coado": {
+    "attempts": 1,
+    "transient": false,
+    "lastError": "Bad control character in string literal in JSON at position 501 (line 15 column 18)",
+    "updatedAt": "2026-12-13T08:09:17.746Z",
+    "product": {
+      "key": "coado",
+      "name": "Coado",
+      "date": "2026-12-13",
+      "url": "https://www.coado.app/",
+      "directUrl": "https://www.coado.app/",
+      "githubRepo": null,
+      "tagline": "冲咖啡引导计时，记得上次怎么好喝",
+      "description": "冲咖啡引导计时，记得上次怎么好喝",
+      "categoryType": "vertical",
+      "deliveryForm": "web"
+    }
   }
 }
