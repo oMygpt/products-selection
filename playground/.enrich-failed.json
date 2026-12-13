@@ -16,23 +16,5 @@
       "categoryType": "models",
       "deliveryForm": "api"
     }
-  },
-  "rsyes": {
-    "attempts": 1,
-    "transient": false,
-    "lastError": "Expected ',' or ']' after array element in JSON at position 677 (line 24 column 59)",
-    "updatedAt": "2026-12-12T14:06:52.423Z",
-    "product": {
-      "key": "rsyes",
-      "name": "RSYes",
-      "date": "2026-12-12",
-      "url": "https://rsyes.com/",
-      "directUrl": "https://rsyes.com/",
-      "githubRepo": null,
-      "tagline": "约局只回 yes，没有拒绝没有群聊",
-      "description": "约局只回 yes，没有拒绝没有群聊",
-      "categoryType": "vertical",
-      "deliveryForm": "web"
-    }
   }
 }

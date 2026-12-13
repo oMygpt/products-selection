@@ -94738,5 +94738,49 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "rsyes": {
+    "key": "rsyes",
+    "name": "RSYes",
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-13T00:19:10.447Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 1,
+    "targetAudience": "讨厌群聊扯皮、追求即时线下社交的年轻人",
+    "tagline": "基于“只接受Yes”机制的极简即时约局工具",
+    "introduction": "RSYes 是一款旨在消除社交协调摩擦的应用，通过强制性的“Yes-only”邀请机制替代传统的 RSVP。用户发起计划后，受邀者只能选择接受或忽略（无拒绝选项），若无人响应则计划自动失效，从而避免尴尬并加速决策过程。该服务主要面向移动端浏览器优化，支持通过短信快速连接好友并创建仅限当日或次日的临时聚会。",
+    "caveats": [
+      "缺乏明确的拒绝反馈机制可能导致发起者误判朋友意愿，仅适合高信任度熟人圈子",
+      "目前主要依赖 Web/App 体验，未提供桌面端原生应用，跨设备同步体验可能受限"
+    ],
+    "alternatives": [
+      "Meetup",
+      "Eventbrite",
+      "WhatsApp Groups"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 rsyes.com，使用手机号和姓名完成快速注册登录",
+      "步骤2：点击首页绿色加号按钮创建一个“今天”或“明天”的计划，尝试邀请一位测试账号或真实好友，观察“无拒绝”交互逻辑及计划生成速度"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://rsyes.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
