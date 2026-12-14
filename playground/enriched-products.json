@@ -95640,5 +95640,573 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "nimbra": {
+    "key": "nimbra",
+    "name": "Nimbra",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:44.959Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "追求极致性能与隐私的邮件重度用户及开发者",
+    "tagline": "Rust原生构建、键盘优先且数据本地化的极速邮件客户端",
+    "introduction": "Nimbra是一款基于Rust语言开发并采用GPUI进行GPU渲染的原生跨平台邮件客户端，彻底摒弃了Electron架构以实现毫秒级启动和低内存占用。它支持Gmail、Outlook、IMAP和JMAP协议，提供全键盘操作逻辑，所有邮件数据加密存储于本地设备，确保隐私安全且支持离线使用。",
+    "caveats": [
+      "Linux版本目前仅官方支持Ubuntu 24.04及以上发行版，其他Linux发行版可能需要自行编译或存在兼容性问题",
+      "作为较新的开源项目，部分高级功能（如复杂的过滤规则或企业级集成）可能不如成熟商业软件完善"
+    ],
+    "alternatives": [
+      "Thunderbird",
+      "Spark Mail"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 nimbra.me 下载对应操作系统（macOS/Windows/Linux）的安装包并完成安装",
+      "步骤2：首次启动后添加邮箱账户，尝试使用快捷键 'E' 标记已读、'/' 搜索邮件，体验无鼠标操作的流畅性"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://nimbra.me/",
+    "githubRepo": "nimbra-mail/desktop",
+    "stars": "743",
+    "license": "MIT",
+    "ogImage": "https://nimbra.me/opengraph-image.png?opengraph-image.06_zf5oe9vdgt.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 20,
+      "forks": 52,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.62",
+        "publishedAt": "2026-12-13"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone nimbra-mail/desktop"
+    ]
+  },
+  "libredesk": {
+    "key": "libredesk",
+    "name": "LibreDesk",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:45.006Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要自托管全渠道客服系统的中小团队或开发者",
+    "tagline": "单二进制部署的开源全渠道智能客服工作台",
+    "introduction": "LibreDesk 是一款基于 Go 语言开发的开源客户支持平台，主打“单二进制”极简部署体验。它整合了邮件、网页实时聊天和 WhatsApp 三大核心渠道至统一收件箱，并内置 AI 助手与知识库功能以自动化处理常见咨询。通过 Docker 或直接运行二进制文件即可快速搭建私有化客服系统，适合对数据隐私有要求且希望降低运维复杂度的团队。",
+    "caveats": [
+      "依赖 Postgres 和 Redis 服务，虽为单二进制应用但需额外配置数据库环境，非纯零依赖启动。",
+      "WhatsApp 集成需自行申请 Meta Cloud API 权限及号码认证，存在外部合规门槛与潜在费用。"
+    ],
+    "alternatives": [
+      "Chatwoot",
+      "Zammad"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应平台的最新二进制包，或复制 docker-compose.yml 配置文件到本地目录。",
+      "步骤2：执行 `docker compose up -d` 启动服务（确保已配置好 Postgres/Redis），随后访问 http://localhost:9000 并使用命令行设置的 System 密码登录后台。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 9000,
+    "directUrl": "https://libredesk.io/",
+    "githubRepo": "abhinavxd/libredesk",
+    "stars": "4454",
+    "license": "AGPL-3.0",
+    "ogImage": "https://libredesk.io/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 147,
+      "forks": 580,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v2.10.0",
+        "publishedAt": "2026-12-02"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "docker compose up -d"
+    ]
+  },
+  "alpstugaesphome": {
+    "key": "alpstugaesphome",
+    "name": "ALPSTUGA ESPHome",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:45.416Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 45,
+    "targetAudience": "拥有IKEA ALPSTUGA且具备焊接/ESPHome经验的智能家居极客",
+    "tagline": "通过硬件改装修复IKEA空气监测仪精度并接入Wi-Fi的ESPHome固件",
+    "introduction": "该项目为IKEA ALPSTUGA空气监测仪提供定制ESPHome固件，通过内置Seeed XIAO ESP32-C3开发板直接访问Sensirion SEN63C传感器总线。它允许用户校准温度偏移和CO₂读数，并将PM、温湿度等数据通过Wi-Fi实时推送到Home Assistant，同时保留原有的Matter over Thread功能。",
+    "caveats": [
+      "需要拆解设备并进行精细焊接（连接I²C总线），存在损坏硬件风险且失去保修。",
+      "XIAO开发板自身发热可能轻微影响温度读数，需严格遵循文档中的隔热与布局建议。"
+    ],
+    "alternatives": [
+      "ESPHome官方示例",
+      "Tasmota"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库 `gh repo clone tuct/alpstuga-esphome` 并阅读README中的Wiring章节，准备Seeed XIAO ESP32-C3及焊接工具。",
+      "步骤2：按照图示将XIAO焊接至ALPSTUGA主板I²C接口，刷入ESPHome固件后在Home Assistant中配置温度偏移与CO₂自动校准参数。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 80,
+    "directUrl": "https://github.com/tuct/alpstuga-esphome",
+    "githubRepo": "tuct/alpstuga-esphome",
+    "stars": "53",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/tuct/alpstuga-esphome",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": {
+        "tag": "1.1.0",
+        "publishedAt": "2026-12-13"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone tuct/alpstuga-esphome"
+    ]
+  },
+  "nanocodec": {
+    "key": "nanocodec",
+    "name": "nanocodec",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:45.985Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要浏览器端视频编解码或低延迟流媒体开发的工程师",
+    "tagline": "基于 Rust/WASM 的浏览器端多格式视频编解码实验性工具",
+    "introduction": "nanocodec 是一个由 AI 辅助编写的开源项目，提供 H.264、HEVC、VVC、AV1、VP9 和 AV2 的 WebAssembly 解码器及低延迟 Rust 编码器。它允许在浏览器中直接处理视频帧，无需依赖原生解码支持，并提供了与参考编码器（如 x264/x265）的实时对比演示界面。",
+    "caveats": [
+      "软件处于实验阶段，明确声明不授予任何专利许可，商用需谨慎评估法律风险。",
+      "性能高度依赖浏览器对 WebAssembly SIMD 的支持，若不支持则回退至标量构建，速度显著下降。"
+    ],
+    "alternatives": [
+      "ffmpeg.wasm",
+      "libvpx (WebM)"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://cribbinsb.github.io/nanocodec/ ，确保使用 Chrome/Edge/Firefox/Safari 16.4+ 以启用 SIMD 加速。",
+      "步骤2：在 Demo 页面选择不同编码格式（如 HEVC 或 AV1），尝试上传本地视频或使用摄像头，观察“Blocks & PSNR map”视图中的运动矢量及实时编码质量对比。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://cribbinsb.github.io/nanocodec/",
+    "githubRepo": "cribbinsb/nanocodec",
+    "stars": "6",
+    "license": "BSD-3-Clause",
+    "ogImage": "https://opengraph.githubassets.com/1/cribbinsb/nanocodec",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-12",
+      "daysSincePush": 1,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.13.0",
+        "publishedAt": "2026-12-11"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone cribbinsb/nanocodec"
+    ]
+  },
+  "aiera": {
+    "key": "aiera",
+    "name": "AI Era",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:50.960Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "AI历史研究者、内容创作者及需要溯源的开发者",
+    "tagline": "带来源引用的1700年至今AI发展开放协作时间线",
+    "introduction": "该项目构建了一个从1700年延续至今的人工智能发展时间线，涵盖科学、经济、政策等多个领域。其核心机制是“人机协作+人工审核”，允许用户和AI代理通过MCP服务器或GitHub提交事件提案，所有条目必须附带明确来源引用并经人工复核后方可发布。数据以YAML格式存储并通过CI验证，最终生成静态网站供公众浏览与检索。",
+    "caveats": [
+      "项目处于早期阶段，2000年前的历史事件覆盖较少（仅7条），且依赖社区贡献，更新频率和内容完整性可能不稳定。",
+      "虽然提供MCP接口供AI代理使用，但普通用户若需本地部署或深度定制数据，需具备Node.js 24及pnpm环境配置能力。"
+    ],
+    "alternatives": [
+      "Wikipedia AI History",
+      "Timeline of Artificial Intelligence (Various Academic Sources)"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：直接访问 https://eraofai.org/ 浏览按世纪和领域分类的时间线，点击具体事件查看其来源引用详情。",
+      "步骤2：若为开发者或AI应用集成者，可运行 `claude mcp add ai-era -- npx -y ai-era-mcp` 将时间线作为知识源接入Claude等支持MCP的客户端，测试搜索特定年份AI突破的功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 4321,
+    "directUrl": "https://eraofai.org/",
+    "githubRepo": "Baukaalm/ai-era",
+    "stars": "7",
+    "license": "MIT",
+    "ogImage": "https://eraofai.org/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 3,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "claude mcp add ai-era -- npx -y ai-era-mcp",
+      "pnpm install",
+      "pnpm dev      # the site at http://localhost:4321/",
+      "pnpm verify   # format, lint, types, tests and event validation"
+    ]
+  },
+  "llmfit": {
+    "key": "llmfit",
+    "name": "llmfit",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:51.029Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "希望本地部署大模型的开发者和硬件爱好者",
+    "tagline": "一键检测硬件并推荐可运行的开源大模型",
+    "introduction": "llmfit 是一款基于 Rust 开发的命令行工具，通过自动扫描 CPU、RAM、GPU 及 VRAM 等硬件配置，精准计算不同量化格式（如 GGUF, AWQ）下模型的内存占用与推理速度。它提供交互式 TUI 和 Web 仪表盘，支持单机及 Kubernetes/Ray 集群模式，帮助用户快速确定当前设备能舒适运行哪些开源 LLM。",
+    "caveats": [
+      "性能估算基于理论模型，实际吞吐量受驱动版本、后台进程及散热影响可能有偏差",
+      "部分高级功能（如集群规划）需要用户具备 Kubernetes 或 Ray 的基础运维知识"
+    ],
+    "alternatives": [
+      "Ollama",
+      "LM Studio"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端执行 `curl -fsSL https://llmfit.axjns.dev/install.sh | sh` 完成安装，或直接使用 `brew install llmfit`",
+      "步骤2：运行 `llmfit` 启动交互界面，查看系统自动推荐的模型列表，并按 'K' 键探索集群模式下的并行部署方案"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/AlexsJones/llmfit",
+    "githubRepo": "AlexsJones/llmfit",
+    "stars": "40419",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/AlexsJones/llmfit",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-14",
+      "daysSincePush": 0,
+      "openIssues": 81,
+      "forks": 2802,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.1.24",
+        "publishedAt": "2026-12-13"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install AlexsJones/llmfit/llmfit",
+      "brew install llmfit",
+      "curl -fsSL https://llmfit.axjns.dev/install.sh | sh",
+      "curl -fsSL https://llmfit.axjns.dev/install.sh | sh -s -- --local",
+      "uv tool install -U llmfit",
+      "uvx llmfit"
+    ]
+  },
+  "medgemma2": {
+    "key": "medgemma2",
+    "name": "MedGemma 2",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:51.853Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 15,
+    "targetAudience": "医疗AI开发者与临床软件工程师",
+    "tagline": "Google推出的具备工具调用能力的开源医疗多模态大模型",
+    "introduction": "MedGemma 2 是基于 Gemma 4 架构构建的开源医疗专用模型，支持文本、图像及音频的多模态输入。其核心突破在于原生支持医疗工具调用（Tool Calling）与引用溯源，能够结合思维链推理执行 SQL/FHIR 查询以访问电子病历，并生成可验证的临床计算代码。该模型提供 E4B 和 26B 两种规格，分别适配边缘设备离线运行与服务器端高性能部署场景。",
+    "caveats": [
+      "硬件门槛较高：E4B 版本需至少 12GB 内存才能流畅运行，26B 版本则需 80GB+ 显存，普通消费级设备难以直接本地部署大参数版本。",
+      "非开箱即用产品：作为基础模型而非完整应用，开发者需自行搭建推理环境、集成 RAG 系统或对接医院 HIS/PACS 接口，且需严格遵循医疗合规性审查。"
+    ],
+    "alternatives": [
+      "Llama-3-Medical",
+      "BioMistral"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Google AI Studio 或 Hugging Face Hub 搜索 'MedGemma'，获取模型权重或通过 API 密钥申请试用权限。",
+      "步骤2：使用 Ollama 或 LM Studio 加载 E4B 量化版本，尝试上传一张 X 光片并询问“请分析影像异常并给出可能的诊断建议”，观察其是否触发工具调用逻辑或提供引用来源。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://developers.google.com/health-ai-developer-foundations/medgemma",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.gstatic.com/devrel-devsite/prod/v232d6f776a9644ee3096ba254fe535cb5225e90d24b04a7f40f8213a9d757ea9/developers/images/opengraph/google-blue.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "cabincrm": {
+    "key": "cabincrm",
+    "name": "CabinCRM",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:52.746Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "一次性买断",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "注重数据隐私且使用 Mac 的独立开发者或自由职业者",
+    "tagline": "本地单文件存储、支持 AI 交互的 Mac 原生轻量 CRM",
+    "introduction": "CabinCRM 是一款专为 Mac 设计的本地化客户关系管理工具，所有数据以单文件形式存储在用户设备中，彻底摒弃云端同步。它通过自然语言处理简化了跟进提醒与交易阶段管理，并深度集成 MCP 协议，允许 Claude Code、Cursor 等 AI 编程助手直接读写 CRM 数据，实现自动化业务流。",
+    "caveats": [
+      "仅支持 macOS 平台，Windows 和 Linux 用户无法使用",
+      "依赖本地文件系统，若未自行配置 Time Machine 或云备份，存在硬盘故障导致数据丢失的风险"
+    ],
+    "alternatives": [
+      "Notion",
+      "Obsidian (with Dataview)"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 .dmg 安装包并完成安装，启动后选择“Start Free Trial”无需绑定信用卡即可体验 14 天完整功能",
+      "步骤2：尝试在输入框中使用自然语言添加一条跟进任务（如“下周二上午10点给 Aisha 打电话”），验证其智能解析能力；随后在设置中启用 MCP 服务，测试通过 Cursor 或 Claude Desktop 查询当前逾期交易"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://cabincrm.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cabincrm.app/og.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "rdui": {
+    "key": "rdui",
+    "name": "rdui",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:55.758Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "对生成艺术、物理模拟或WebGPU技术感兴趣的开发者与创作者",
+    "tagline": "基于WebGPU的高性能反应扩散实时沙盒模拟器",
+    "introduction": "rdui是一个利用WebGPU技术在浏览器中实时渲染反应扩散（Reaction-Diffusion）系统的交互式沙盒。它允许用户通过调整化学参数和初始条件，即时观察并生成复杂的有机图案与流体动态效果，无需安装任何本地软件即可体验高性能图形计算。",
+    "caveats": [
+      "依赖WebGPU支持，旧版浏览器或不支持该技术的设备可能无法运行或性能极差",
+      "作为实验性工具，界面交互逻辑较为极简，缺乏详细的教程引导"
+    ],
+    "alternatives": [
+      "Shadertoy",
+      "Matter.js Playground"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://rdui.app/ ，确保使用最新版 Chrome 或 Edge 浏览器以启用 WebGPU",
+      "步骤2：在画布上点击或拖动鼠标注入“化学物质”，尝试调整右侧面板中的 Feed 和 Kill 参数，观察图案从斑点演变为迷宫状结构的过程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://rdui.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": "AGPL-3.0",
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "metroskop": {
+    "key": "metroskop",
+    "name": "Metroskop",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:55.973Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "对城市地下空间结构感兴趣的交通迷或游客",
+    "tagline": "基于真实数据的布拉格地铁3D透视可视化交互工具",
+    "introduction": "Metroskop 是一个基于 WebGL 技术的交互式 3D 地图，以真实海拔和深度数据重建了布拉格地铁 A、B、C 三条线路及所有车站。它通过“X光”视角展示隧道、自动扶梯、站厅入口及地面地形关系，允许用户自由旋转、缩放并点击站点查看纵向剖面图。",
+    "caveats": [
+      "仅支持布拉格地铁系统，不具备通用地图引擎功能",
+      "重度依赖浏览器 GPU 渲染性能，低端移动设备可能卡顿"
+    ],
+    "alternatives": [
+      "Google Maps 3D View",
+      "Citymapper"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://metroskop.cz/ ，等待 3D 模型加载完成",
+      "步骤2：使用鼠标滚轮缩放至某个车站，按住 Ctrl (Windows) 或 Option (Mac) 拖动鼠标旋转视角，观察站台与地面的垂直深度关系"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://metroskop.cz/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://metroskop.cz/og.jpg?v=7",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "artifactkit": {
+    "key": "artifactkit",
+    "name": "ArtifactKit",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-14T08:10:56.272Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要托管和版本化 AI 生成页面的开发者",
+    "tagline": "为 AI 生成的页面提供安全、可版本控制的自托管发布平台",
+    "introduction": "ArtifactKit 是一个开源工具包，允许用户将任意 AI 代理生成的 HTML 产物（如简报、计算器）发布到自有域名。它通过严格的 CSP 策略确保产物无法访问网络，支持多代理协作更新同一页面，并提供基于链接的无状态分享机制与版本历史管理。",
+    "caveats": [
+      "要求 Node.js 特定版本（22/24/26+），Node 23 会导致测试崩溃",
+      "默认限制单个 HTML 文件大小不超过 512KB，且禁止外部资源加载（仅允许白名单 CDN）"
+    ],
+    "alternatives": [
+      "Vercel",
+      "GitHub Pages"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库后运行 `npm install`，并确保使用兼容的 Node 版本（推荐 v22 或 v24）",
+      "步骤2：执行 `npm run demo` 启动本地服务，访问 http://localhost:8788 体验发布、分享和版本回滚功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8788,
+    "directUrl": "https://artifactkit.dev/",
+    "githubRepo": "lefthookhq/artifactkit",
+    "stars": "1",
+    "license": "MIT",
+    "ogImage": "https://artifactkit.dev/assets/og.png",
+    "canEmbed": false,
+    "demoUrl": "https://demo.artifactkit.dev/api/demo/token",
+    "health": {
+      "pushedAt": "2026-12-14",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.9.0",
+        "publishedAt": "2026-12-14"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install",
+      "docker run -d --name artifactkit-pg -e POSTGRES_PASSWORD=artifactkit -p 55444:5432 postgres:16-alpine"
+    ]
   }
 }
