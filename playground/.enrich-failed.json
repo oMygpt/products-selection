@@ -16,5 +16,203 @@
       "categoryType": "models",
       "deliveryForm": "api"
     }
+  },
+  "tabretake": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:39.282Z",
+    "product": {
+      "key": "tabretake",
+      "name": "TabRetake",
+      "date": "2026-12-15",
+      "url": "https://github.com/gnawbit/tabretake",
+      "directUrl": "https://github.com/gnawbit/tabretake",
+      "githubRepo": "gnawbit/tabretake",
+      "tagline": "JSON 步骤重放更新演示视频",
+      "description": "JSON 步骤重放更新演示视频\n\n录一次操作，UI 变了就重放，自动更新 README GIF 和竖版视频",
+      "categoryType": "vertical",
+      "deliveryForm": "github"
+    }
+  },
+  "clackety": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:39.284Z",
+    "product": {
+      "key": "clackety",
+      "name": "Clackety",
+      "date": "2026-12-15",
+      "url": "https://github.com/hunvreus/clackety",
+      "directUrl": "https://github.com/hunvreus/clackety",
+      "githubRepo": "hunvreus/clackety",
+      "tagline": "给网页加 23 种机械键盘声",
+      "description": "给网页加 23 种机械键盘声\n\n给网页加机械键盘音效的 JS/TS 库，23 套音包",
+      "categoryType": "vertical",
+      "deliveryForm": "github"
+    }
+  },
+  "grad": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:39.285Z",
+    "product": {
+      "key": "grad",
+      "name": "Grad",
+      "date": "2026-12-15",
+      "url": "https://github.com/gradiated/grad",
+      "directUrl": "https://github.com/gradiated/grad",
+      "githubRepo": "gradiated/grad",
+      "tagline": "把生产轨迹训成专用小模型",
+      "description": "把生产轨迹训成专用小模型\n\n把生产 trace 训成专用小模型的开源后训练栈",
+      "categoryType": "models",
+      "deliveryForm": "github"
+    }
+  },
+  "jasonharness": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:39.340Z",
+    "product": {
+      "key": "jasonharness",
+      "name": "Jason Harness",
+      "date": "2026-12-15",
+      "url": "https://reply.io/harness",
+      "directUrl": "https://reply.io/harness",
+      "githubRepo": "reply-team/jason-ai",
+      "tagline": "Claude Code/Codex 里的九角色开源 GTM 团队",
+      "description": "Claude Code/Codex 里的九角色开源 GTM 团队",
+      "categoryType": "agent",
+      "deliveryForm": "github"
+    }
+  },
+  "justdashboard": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:40.091Z",
+    "product": {
+      "key": "justdashboard",
+      "name": "Just Dashboard",
+      "date": "2026-12-15",
+      "url": "https://github.com/JustDashboard/Just-Dashboard",
+      "directUrl": "https://github.com/JustDashboard/Just-Dashboard",
+      "githubRepo": "JustDashboard/Just-Dashboard",
+      "tagline": "单台 Linux 服务器的私有一体化控制面板，全功能免费（需自备硬件：一台有 root 的 Linux 服务器（x86_64/arm64，systemd））",
+      "description": "单台 Linux 服务器的私有一体化控制面板，全功能免费",
+      "categoryType": "vertical",
+      "deliveryForm": "github"
+    }
+  },
+  "shannon": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:40.166Z",
+    "product": {
+      "key": "shannon",
+      "name": "Shannon",
+      "date": "2026-12-15",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "directUrl": "https://github.com/KeygraphHQ/shannon",
+      "githubRepo": "KeygraphHQ/shannon",
+      "tagline": "自主 AI 渗透测试：真实利用漏洞才出报告",
+      "description": "自主 AI 渗透测试：真实利用漏洞才出报告",
+      "categoryType": "devtools",
+      "deliveryForm": "github"
+    }
+  },
+  "skillvalidator": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:40.189Z",
+    "product": {
+      "key": "skillvalidator",
+      "name": "skill-validator",
+      "date": "2026-12-15",
+      "url": "https://skillland.io",
+      "directUrl": "https://skillland.io",
+      "githubRepo": "skillland-io/skill-validator",
+      "tagline": "给 SKILL.md 做 lint，每条规则都引用官方文档原句",
+      "description": "给 SKILL.md 做 lint，每条规则都引用官方文档原句",
+      "categoryType": "agent",
+      "deliveryForm": "github"
+    }
+  },
+  "hyperframes": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:40.243Z",
+    "product": {
+      "key": "hyperframes",
+      "name": "HyperFrames",
+      "date": "2026-12-15",
+      "url": "https://hyperframes.heygen.com",
+      "directUrl": "https://hyperframes.heygen.com",
+      "githubRepo": "heygen-com/hyperframes",
+      "tagline": "HeyGen 开源：写 HTML 渲染确定性 MP4 视频",
+      "description": "HeyGen 开源：写 HTML 渲染确定性 MP4 视频",
+      "categoryType": "devtools",
+      "deliveryForm": "github"
+    }
+  },
+  "physiclaw": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:40.999Z",
+    "product": {
+      "key": "physiclaw",
+      "name": "PhysiClaw",
+      "date": "2026-12-15",
+      "url": "https://docs.physiclaw.ai/en/",
+      "directUrl": "https://docs.physiclaw.ai/en/",
+      "githubRepo": "physiclaw/PhysiClaw",
+      "tagline": "用摄像头+触控笔真实操作手机的 AI 代理（需自备硬件：专用手机、摄像头与触控笔机械装置）",
+      "description": "用摄像头+触控笔真实操作手机的 AI 代理",
+      "categoryType": "agent",
+      "deliveryForm": "github"
+    }
+  },
+  "pomar": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:41.087Z",
+    "product": {
+      "key": "pomar",
+      "name": "Pomar",
+      "date": "2026-12-15",
+      "url": "https://bbodi.github.io/pomarlang/",
+      "directUrl": "https://bbodi.github.io/pomarlang/",
+      "githubRepo": null,
+      "tagline": "48ms 编译五万行的系统语言",
+      "description": "48ms 编译五万行的系统语言\n\n编译飞快、所有可变与分配都显式标注的系统语言",
+      "categoryType": "vertical",
+      "deliveryForm": "web"
+    }
+  },
+  "filament": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-15T08:09:41.094Z",
+    "product": {
+      "key": "filament",
+      "name": "Filament",
+      "date": "2026-12-15",
+      "url": "https://www.filament.dm/agents",
+      "directUrl": "https://www.filament.dm/agents",
+      "githubRepo": null,
+      "tagline": "朋友与各自 agent 的免费群聊",
+      "description": "朋友与各自 agent 的免费群聊\n\n让人和各家 AI 代理同在一个群聊的免费消息应用",
+      "categoryType": "agent",
+      "deliveryForm": "web"
+    }
   }
 }
