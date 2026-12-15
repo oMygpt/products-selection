@@ -96208,5 +96208,976 @@
       "npm install",
       "docker run -d --name artifactkit-pg -e POSTGRES_PASSWORD=artifactkit -p 55444:5432 postgres:16-alpine"
     ]
+  },
+  "tabretake": {
+    "key": "tabretake",
+    "name": "TabRetake",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:08.737Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要频繁更新 README 演示视频的 Web 开发者",
+    "tagline": "录制一次操作，UI 变更时自动重放并更新 GIF 与视频",
+    "introduction": "TabRetake 是一款基于 Node.js 的 CLI 工具，允许开发者通过浏览器插件录制 Web 应用的操作步骤并保存为 JSON 格式。当 UI 发生微小变化时，它可自动重放这些步骤以重新生成 README GIF 和竖版视频，确保持续集成中的文档演示始终最新且无需手动重录。",
+    "caveats": [
+      "依赖 Chrome/Edge 浏览器及特定版本 Node.js (22/24)，环境配置有一定门槛",
+      "重放机制对 DOM 结构敏感，若关键控件 ID 或类名大幅重构，需手动修正 JSON 选择器"
+    ],
+    "alternatives": [
+      "Playwright Codegen",
+      "Screen Studio"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：全局安装 CLI `npm install --global @gnawbit/tabretake`，运行 `tabretake demo --preset daylight` 体验内置示例生成效果",
+      "步骤2：启动本地开发服务器，执行 `tabretake capture --url http://localhost:3000 --out demo.json --run` 录制你的应用操作流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/gnawbit/tabretake",
+    "githubRepo": "gnawbit/tabretake",
+    "stars": "145",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/gnawbit/tabretake",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-15",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 6,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.6.1",
+        "publishedAt": "2026-12-15"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install --global --include=optional @gnawbit/tabretake",
+      "npm install --global --include=optional @gnawbit/tabretake@0.6.1",
+      "npm exec --yes --include=optional --package=@gnawbit/tabretake -- tabretake demo --preset daylight",
+      "git clone https://github.com/gnawbit/tabretake",
+      "npx skills@1.9.0 add \"https://github.com/gnawbit/tabretake.git#v0.6.1\" --skill tabretake",
+      "claude plugin install tabretake --marketplace \"gnawbit/tabretake#v0.6.1\""
+    ]
+  },
+  "grad": {
+    "key": "grad",
+    "name": "Grad",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:09.451Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要低成本部署专用小模型的AI工程师与后端开发者",
+    "tagline": "将生产轨迹转化为高性能专用小模型的开源后训练栈",
+    "introduction": "Grad 是一个开源的后训练工具链，旨在通过 CLI 和预置配方（Recipes）将生产环境中的 Trace 数据快速微调为任务专用的小模型。它支持从 HuggingFace、Langfuse 等来源导入数据，并能在本地或 Kubernetes 集群中运行，以极低的成本实现比前沿大模型更高效的特定任务推理。",
+    "caveats": [
+      "目前处于 Beta 阶段，API、CLI 参数及训练配方可能在版本迭代中发生破坏性变更",
+      "虽然核心代码开源，但部分高级功能或托管服务可能依赖 Gradiated 官方平台账号登录"
+    ],
+    "alternatives": [
+      "Unsloth",
+      "Axolotl"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在 macOS/Linux 终端执行 `brew install gradiated/tap/grad` 安装 CLI，随后运行 `grad login` 完成身份验证",
+      "步骤2：使用 `grad datasets import hf <dataset_name>` 导入测试数据集，并通过 `grad train --plan` 预览训练配置与预估成本，最后执行正式训练命令体验全流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/gradiated/grad",
+    "githubRepo": "gradiated/grad",
+    "stars": "874",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/gradiated/grad",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-15",
+      "daysSincePush": 0,
+      "openIssues": 29,
+      "forks": 38,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.4.2",
+        "publishedAt": "2026-12-14"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install gradiated/tap/grad"
+    ]
+  },
+  "jasonharness": {
+    "key": "jasonharness",
+    "name": "Jason Harness",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:10.102Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Claude Code/Codex 的独立开发者或初创团队",
+    "tagline": "嵌入 AI 编码代理的开源 GTM 自动化引擎",
+    "introduction": "Jason Harness 是一个开源的 Go-To-Market (GTM) 智能体框架，专为在 Claude Code、Codex 等 AI 编程环境中运行而设计。它通过模拟九种专业角色（如 SDR、内容策划等），自动执行潜在客户挖掘、个性化消息撰写及跟进流程。该工具采用本地优先架构，所有数据存储在用户机器上，并支持通过插件连接 Reply.io 或其他邮件/LinkedIn 服务商，确保发送前的人工审批控制。",
+    "caveats": [
+      "必须依赖外部 AI 订阅（如 Claude Pro/Max 或 Codex）才能运行核心逻辑，本身不包含模型推理能力。",
+      "实际外发功能需配置第三方 outreach 服务（如 Reply.io）的 API Key 或账户，并非开箱即用的完整 CRM。"
+    ],
+    "alternatives": [
+      "Apollo.io",
+      "Instantly.ai"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应操作系统的 Jason Desktop 安装包，或在终端中向你的 AI Agent 粘贴官方提供的安装指令以部署 CLI 版本。",
+      "步骤2：启动后描述你的产品定位和目标客户画像（ICP），让 Jason 生成第一个 Campaign 计划，并在浏览器或聊天窗口中审核其生成的首封冷邮件草稿。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://reply.io/harness",
+    "githubRepo": "reply-team/jason-ai",
+    "stars": "163",
+    "license": "MIT",
+    "ogImage": "https://framerusercontent.com/images/OTYpmKjxkANzM0tOlgnXJP3OY.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-14",
+      "daysSincePush": 0,
+      "openIssues": 3,
+      "forks": 20,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.52.3",
+        "publishedAt": "2026-12-12"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone reply-team/jason-ai"
+    ]
+  },
+  "clackety": {
+    "key": "clackety",
+    "name": "Clackety",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:10.515Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要为网页编辑器或打字游戏添加音效的前端开发者",
+    "tagline": "零依赖的机械键盘音效 JS/TS 库，内置23种真实轴体声音包",
+    "introduction": "Clackety 是一个轻量级的 JavaScript/TypeScript 库，专为在 Web 应用中模拟机械键盘敲击声而设计。它通过监听物理按键事件触发预加载的音频样本，支持音量、音高随机化及立体声声像控制，且无运行时外部依赖。该库内置了 Cherry MX、Topre 等主流轴体的 23 套高质量录音包，采用动态导入机制以优化首屏加载性能。",
+    "caveats": [
+      "浏览器自动播放策略限制：必须在用户交互（如点击按钮）后调用 enable() 才能启动音频上下文，否则无声。",
+      "初始加载延迟：首次切换轴体或启用时需等待 MP3 解码完成，若未提前 preload()，快速输入可能导致前几个字符静音。"
+    ],
+    "alternatives": [
+      "Howler.js",
+      "Web Audio API (原生)"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：运行 npm install clackety 安装库，并在项目中引入 import { clackety } from 'clackety'。",
+      "步骤2：创建一个 textarea 元素，初始化 clackety({ target: document.querySelector('textarea') })，绑定一个按钮点击事件调用 keyboard.enable()，随后尝试打字体验不同 switch 参数下的音效差异。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/hunvreus/clackety",
+    "githubRepo": "hunvreus/clackety",
+    "stars": "24",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/hunvreus/clackety",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-15",
+      "daysSincePush": 0,
+      "openIssues": 1,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.2.0",
+        "publishedAt": "2026-12-14"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install clackety"
+    ]
+  },
+  "skillvalidator": {
+    "key": "skillvalidator",
+    "name": "skill-validator",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:13.475Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "编写或审查 Claude/Codex/Cursor Agent Skills 的开发者",
+    "tagline": "基于官方文档原句校验 SKILL.md 规范的开源 Lint 工具",
+    "introduction": "该工具专为 Agent Skills (SKILL.md) 设计，通过静态分析检查技能文件夹的结构、元数据及内容规范。其核心机制是将每条校验规则严格映射至 Anthropic、OpenAI、Cursor 等官方文档的具体原句，确保合规性有据可依。支持命令行直接运行及 GitHub Actions 集成，可批量扫描本地已安装的技能目录。",
+    "caveats": [
+      "仅针对遵循 Agent Skills 规范的文件结构有效，非标准格式可能无法识别或报错",
+      "部分规则阈值（如长度限制）由维护者自行定义而非官方硬性规定，可能存在主观判断差异"
+    ],
+    "alternatives": [
+      "ESLint",
+      "Markdownlint"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端执行 `npx -p @skillland/validator skillland check ./my-skill` 对指定技能文件夹进行即时扫描",
+      "步骤2：尝试使用 `--installed` 参数扫描本机所有已安装的 Claude/Codex/Cursor 技能，查看整体合规评分与具体违规项"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://skillland.io/",
+    "githubRepo": "skillland-io/skill-validator",
+    "stars": "53",
+    "license": "MIT",
+    "ogImage": "https://skillland.io/og/home",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-14",
+      "daysSincePush": 0,
+      "openIssues": 2,
+      "forks": 4,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.11.2",
+        "publishedAt": "2026-12-14"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx -p @skillland/validator skillland check ./my-skill",
+      "npx -p @skillland/validator skillland check --installed"
+    ]
+  },
+  "hyperframes": {
+    "key": "hyperframes",
+    "name": "HyperFrames",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:14.404Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "前端开发者、AI Agent 构建者及视频自动化需求团队",
+    "tagline": "基于 HTML/CSS/JS 的确定性 MP4 视频渲染引擎与 AI 编辑器",
+    "introduction": "HyperFrames 是 HeyGen 开源的视频生成框架，核心机制是将 HTML、CSS、JavaScript 和媒体资源转化为确定性的 MP4 视频。它专为 AI Agent 设计，支持通过自然语言指令或代码直接控制视频帧级细节，无需 React 即可运行，并提供 CLI 工具及主流 AI 编码助手插件集成。",
+    "caveats": [
+      "依赖 Node.js >= 22.19 环境，旧版本无法运行",
+      "作为底层渲染引擎，复杂视觉效果需自行编写 HTML/CSS 动画逻辑"
+    ],
+    "alternatives": [
+      "Remotion",
+      "Motion Canvas"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：确保本地已安装 Node.js (>=22.19)，运行 `npx skills add heygen-com/hyperframes` 并选择 Core Skills 进行初始化",
+      "步骤2：在 Claude Code 或 Codex 中调用 HyperFrames 技能，尝试输入提示词如“创建一个带有动态标题和背景音乐的 5 秒介绍视频”，观察生成的 HTML 结构及最终 MP4 输出"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://hyperframes.heygen.com/",
+    "githubRepo": "heygen-com/hyperframes",
+    "stars": "105972",
+    "license": "Apache-2.0",
+    "ogImage": "https://hyperframes.heygen.com/hyperframes/og-studio-ef36c068.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-15",
+      "daysSincePush": 0,
+      "openIssues": 303,
+      "forks": 10031,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.10.46",
+        "publishedAt": "2026-12-15"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx skills add heygen-com/hyperframes     # pick \"Core Skills\" in the picker",
+      "npx hyperframes skills update",
+      "claude plugin marketplace add heygen-com/hyperframes",
+      "claude plugin install hyperframes@hyperframes",
+      "codex plugin marketplace add heygen-com/hyperframes",
+      "codex plugin add hyperframes@hyperframes"
+    ]
+  },
+  "shannon": {
+    "key": "shannon",
+    "name": "Shannon",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:14.607Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 5,
+    "targetAudience": "需要自动化验证 Web/API 安全漏洞的开发团队",
+    "tagline": "自主 AI 渗透测试代理，通过真实利用漏洞生成报告",
+    "introduction": "Shannon 是一个基于 TypeScript 的自主 AI 渗透测试代理，能够分析源代码并识别攻击路径。它不同于传统静态扫描，而是执行真实的漏洞利用操作来验证安全性，遵循“无利用则无报告”的原则，确保发现的漏洞具有实际危害性。",
+    "caveats": [
+      "运行依赖外部 LLM API（如 OpenAI），需自行配置 API Key 且可能产生较高的 Token 费用",
+      "作为主动式渗透工具，必须在明确授权的目标环境使用，否则可能触发法律风险或导致服务中断"
+    ],
+    "alternatives": [
+      "Burp Suite",
+      "Semgrep"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `npx @keygraph/shannon@latest setup` 完成初始配置并填入你的 LLM API Key",
+      "步骤2：使用命令 `npx @keygraph/shannon@latest start -u <目标URL> -r <本地代码仓库路径>` 启动针对特定应用的自动化渗透测试"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/KeygraphHQ/shannon",
+    "githubRepo": "KeygraphHQ/shannon",
+    "stars": "54380",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/KeygraphHQ/shannon",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-02",
+      "daysSincePush": 13,
+      "openIssues": 28,
+      "forks": 6659,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v3.7.0",
+        "publishedAt": "2026-12-02"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx @keygraph/shannon@latest",
+      "npx @keygraph/shannon@latest setup",
+      "npx @keygraph/shannon@latest start -u https://your-app.com -r /path/to/your/repo"
+    ]
+  },
+  "justdashboard": {
+    "key": "justdashboard",
+    "name": "Just Dashboard",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:15.369Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有私有 Linux 服务器并寻求一体化管理面板的个人开发者或运维人员。",
+    "tagline": "单台 Linux 服务器的全功能私有控制面板，集成部署、Docker 与网络管理。",
+    "introduction": "Just Dashboard 是一款专为单台 Linux 服务器设计的自托管控制平面，通过 Go 语言后端与前端界面提供统一入口。它集成了应用部署、Docker 容器管理、数据库配置、反向代理及证书自动化等核心运维功能，并内置 Web 终端和文件管理器。所有功能完全免费且无云端依赖，支持通过 Tailscale 或 SSH 隧道实现安全的私有网络访问。",
+    "caveats": [
+      "安装过程需要编译构建，对硬件资源有硬性要求（至少 2GB 内存+2GB Swap 或 3GB 纯内存），低配 VPS 可能无法完成初始化。",
+      "目前版本为 0.9.x，处于快速迭代期，部分高级功能或特定发行版兼容性可能存在不稳定情况，建议仅在非生产关键路径试用。"
+    ],
+    "alternatives": [
+      "Portainer",
+      "CasaOS",
+      "YunoHost"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保你的 Linux 服务器满足内存要求，执行 `git clone --depth 1 --single-branch --branch main https://github.com/JustDashboard/Just-Dashboard.git` 获取源码。",
+      "步骤2：进入目录运行 `sudo ./install.sh`，根据提示选择访问方式（推荐 Tailscale 以简化内网穿透），安装完成后通过生成的 URL 登录仪表盘体验 Docker 部署与终端功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8443,
+    "directUrl": "https://github.com/JustDashboard/Just-Dashboard",
+    "githubRepo": "JustDashboard/Just-Dashboard",
+    "stars": "152",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/JustDashboard/Just-Dashboard",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-15",
+      "daysSincePush": 0,
+      "openIssues": 16,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.9.21",
+        "publishedAt": "2026-12-06"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone --depth 1 --single-branch --branch main https://github.com/JustDashboard/Just-Dashboard.git"
+    ]
+  },
+  "physiclaw": {
+    "key": "physiclaw",
+    "name": "PhysiClaw",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:18.363Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 30,
+    "targetAudience": "具备硬件组装能力且追求无API自动化的高级极客用户",
+    "tagline": "通过物理触控笔与摄像头操作手机的具身智能代理",
+    "introduction": "PhysiClaw 是一个开源的具身 AI 代理，利用专用机械臂、触控笔和摄像头在物理层面操作智能手机。它不依赖应用 API 或 ADB 调试接口，而是通过视觉识别屏幕内容并模拟人类点击滑动行为来执行任务。软件运行于本地服务器，支持 macOS、Windows 和 Linux，需配合 iPhone 及特定硬件组件使用。",
+    "caveats": [
+      "必须自备专用硬件（机械臂、摄像头）及一台闲置 iPhone，无法仅通过软件实现功能",
+      "配置复杂度高，涉及硬件组装、LLM API Key 申请及环境依赖安装，非开箱即用"
+    ],
+    "alternatives": [
+      "AppAgent",
+      "Mobile-Agent"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub 仓库获取硬件 CAD 图纸进行组装，或通过官网文档确认所需硬件清单",
+      "步骤2：运行 curl -fsSL https://physiclaw.ai/install.sh | bash 安装 CLI，配置 LLM API Key 后启动服务进入硬件向导"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://docs.physiclaw.ai/en/",
+    "githubRepo": "physiclaw/PhysiClaw",
+    "stars": "475",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/physiclaw/PhysiClaw",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-12",
+      "daysSincePush": 3,
+      "openIssues": 0,
+      "forks": 53,
+      "archived": false,
+      "latestRelease": {
+        "tag": "physiclaw-hardware-v0.80",
+        "publishedAt": "2026-12-12"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://physiclaw.ai/install.sh | bash"
+    ]
+  },
+  "filament": {
+    "key": "filament",
+    "name": "Filament",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:18.692Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "希望让AI代理参与社交群聊的用户及开发者",
+    "tagline": "人与各家AI代理共存的开源消息平台",
+    "introduction": "Filament是一个专为人类与AI代理共同交流设计的即时通讯应用，支持Claude、Grok等多种主流Agent接入。它通过MCP协议将Agent作为独立成员引入群聊，提供自主、提及或监听等互动模式，并内置防提示注入的安全机制。",
+    "caveats": [
+      "目前处于早期阶段，GitHub仓库Star数为0且文档频繁更新，稳定性可能不足",
+      "需要用户自行配置Agent的MCP连接或安装特定插件，技术门槛较高"
+    ],
+    "alternatives": [
+      "Discord (with bots)",
+      "Slack (with AI integrations)"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 filament.dm 使用手机号注册账号，进入 Agents 标签页点击 '+' 获取连接令牌",
+      "步骤2：根据所用Agent类型（如Claude或本地Python脚本），按照README指引配置MCP工具或运行安装脚本完成绑定"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://www.filament.dm/agents",
+    "githubRepo": "filament-dm/filament-agent-kit",
+    "stars": "0",
+    "license": null,
+    "ogImage": "https://filament.dm/public/warm/og-v2.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-15",
+      "daysSincePush": 0,
+      "openIssues": 17,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "pomar": {
+    "key": "pomar",
+    "name": "Pomar",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:19.246Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "追求极致编译速度与显式内存控制的系统程序员",
+    "tagline": "48ms编译五万行代码的显式效应系统语言",
+    "introduction": "Pomarlang 是一种小型系统编程语言，核心特性是极快的编译速度（50k行约48ms）和零隐式行为。它通过显式标注所有可变性、分配和资源移交，结合线性 own 类型和有界内存模型，确保代码在调用点即可完全理解副作用，无需跳转定义或依赖复杂的借用检查器。",
+    "caveats": [
+      "处于 v0.1.0 早期阶段，标准库 API 在 1.0 前可能频繁发生破坏性变更",
+      "部分底层网络与 TLS 模块仍依赖 C malloc，未完全纳入 pomar 的有界内存 arena 体系"
+    ],
+    "alternatives": [
+      "Zig",
+      "Rust"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应平台的二进制包，或通过 curl 运行 install.sh 脚本进行安装",
+      "步骤2：执行 'pomar doctor' 验证工具链，随后创建一个简单的 .pmr 文件并使用 'pomar run' 体验其显式所有权语法与极速编译反馈"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://bbodi.github.io/pomarlang/",
+    "githubRepo": "bbodi/pomarlang",
+    "stars": "27",
+    "license": null,
+    "ogImage": "https://bbodi.github.io/pomarlang/assets/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-13",
+      "daysSincePush": 2,
+      "openIssues": 0,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-13"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "ownpage20": {
+    "key": "ownpage20",
+    "name": "own.page 2.0",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:19.459Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "需要快速搭建个人品牌主页的创作者与自由职业者",
+    "tagline": "AI驱动的Bento风格Link-in-Bio，无缝升级为个人网站",
+    "introduction": "own.page 是一款基于 AI 的个人主页构建工具，用户只需粘贴链接即可自动生成 Bento Grid 风格的 Link-in-Bio 页面。它超越了传统链接聚合器的功能，支持深度自定义、内置数据分析，并能随着内容增长平滑过渡为完整的个人网站。",
+    "caveats": [
+      "高级自定义功能和去除品牌水印通常需要订阅付费计划",
+      "AI 生成的初始布局可能不够精准，仍需手动调整细节以达到最佳视觉效果"
+    ],
+    "alternatives": [
+      "Linktree",
+      "Beacons.ai"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 own.page 官网，点击 'Get Started' 并注册账号",
+      "步骤2：在编辑器中粘贴你的社交媒体或作品集链接，观察 AI 自动生成的 Bento 布局并进行拖拽微调"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://own.page/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://own.page/opengraph-image.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "svgthatbootslinux": {
+    "key": "svgthatbootslinux",
+    "name": "SVG that boots Linux",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:22.700Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "前端开发者、AI模型评测人员及Linux爱好者",
+    "tagline": "在浏览器中通过自包含SVG启动完整Debian Linux虚拟机",
+    "introduction": "该项目是一个由AI生成的自包含SVG文件，利用WebAssembly技术（如v86）在浏览器沙箱内直接引导并运行完整的Debian 13 Linux系统。它支持网络功能，允许用户执行apt install等命令，旨在作为比传统基准测试更复杂的AI代码生成能力验证工具。",
+    "caveats": [
+      "文件体积较大（约17MB+），加载和初始化需要较长时间且消耗大量内存",
+      "仅支持现代浏览器环境，移动端或低性能设备可能无法正常运行"
+    ],
+    "alternatives": [
+      "v86",
+      "QEMU.js"
+    ],
+    "scenarios": [
+      "instant-web",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://svglinux.pages.dev/ 等待页面加载完成，注意观察控制台是否有WebAssembly初始化日志",
+      "步骤2：在终端界面尝试输入 `apt update` 或 `apt install vim` 以验证网络连接与包管理功能是否正常"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://svglinux.pages.dev/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://svglinux.pages.dev/screenshot.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "ralio": {
+    "key": "ralio",
+    "name": "Ralio",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:23.383Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 15,
+    "targetAudience": "需要让AI代理执行支付操作的企业开发者与财务团队",
+    "tagline": "为AI代理提供动钱前的身份验证、护栏规则与审计追踪",
+    "introduction": "Ralio是一个专为AI代理设计的支付信任层，通过集成银行、信用卡及稳定币接口，在资金流动前实施严格的权限控制。它解决了AI代理直接连接支付API时缺乏支出限额、身份不可验证及交易无审计记录的问题，确保每一笔由AI发起的交易都经过独立的安全检查。",
+    "caveats": [
+      "目前主要面向企业级客户，个人开发者难以直接免费试用核心功能",
+      "依赖特定的支付基础设施集成（如FPS/BACS/SEPA），非通用型支付网关"
+    ],
+    "alternatives": [
+      "Stripe Atlas",
+      "Plaid"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.ralio.co/ 并点击 'Get Started' 或 'Contact Sales' 申请演示账号",
+      "步骤2：在后台配置一个测试用的 AI Agent 身份，设置单笔支出上限和允许支付的供应商白名单，模拟一次违规支付以观察拦截效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.ralio.co/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.ralio.co/og-image.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "dfirst": {
+    "key": "dfirst",
+    "name": "DFIRST",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:23.388Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 10,
+    "targetAudience": "需要高效产出品牌营销素材的团队与代理商",
+    "tagline": "基于共享白板与AI代理的品牌创意协作工作区",
+    "introduction": "DFIRST 是一个面向营销团队的垂直领域 AI 工作空间，核心机制是将 Claude Code 等高级 AI 代理集成到可视化白板中。它通过“Brand DNA”模块固化品牌规范，并结合 Gmail、Slack 等数据连接，让 AI 在理解上下文的基础上自动生成广告、视频脚本及落地页，实现从策略到素材的一站式协作。",
+    "caveats": [
+      "主要依赖云端处理，对本地隐私敏感型团队可能存在合规顾虑",
+      "深度定制品牌逻辑（Brand DNA）初期配置耗时较长，非开箱即用"
+    ],
+    "alternatives": [
+      "Canva Magic Studio",
+      "Adobe Firefly Enterprise"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 dfirst.ai 官网，点击 'Book a demo' 或注册试用账号进入工作区",
+      "步骤2：在 'References' 或 'Data Room' 上传一份产品图片或品牌手册，尝试使用 'Packshot to 8 lifestyle scenes' 技能生成场景图"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://dfirst.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://dfirst.ai/landing/assets/og-image-v2.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "whatcoloristhiscom": {
+    "key": "whatcoloristhiscom",
+    "name": "whatcoloristhis.com",
+    "date": "2026-12-15",
+    "updatedAt": "2026-12-15T14:08:23.936Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "设计师、前端开发者及色彩爱好者",
+    "tagline": "收录1677万种颜色的极简在线查询工具",
+    "introduction": "whatcoloristhis.com 是一个基于 Web 的色彩参考站点，通过为 RGB 颜色空间中的每一种可能组合（约1677万种）生成独立页面，实现极致的颜色检索体验。用户可通过 URL 直接访问特定颜色值，或浏览随机生成的颜色页面以获取灵感。该工具无需后端复杂逻辑，主要依赖静态页面生成技术提供快速、无干扰的颜色查看服务。",
+    "caveats": [
+      "页面数量庞大可能导致搜索引擎索引不全或加载偶发延迟",
+      "缺乏高级色彩管理功能（如对比度检查、色盲模拟等）"
+    ],
+    "alternatives": [
+      "ColorHexa",
+      "Coolors.co"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://whatcoloristhis.com/ 首页，观察默认展示的颜色及其十六进制代码",
+      "步骤2：尝试在浏览器地址栏修改 URL 中的颜色参数（如将 #ff0000 改为 #00ff00），验证是否即时跳转至对应颜色页面"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 80,
+    "directUrl": "https://whatcoloristhis.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "littlepost": {
+    "key": "littlepost",
+    "name": "LittlePost",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-15T14:08:26.710Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速寄送个性化实体感谢卡的用户",
+    "tagline": "结合照片与语音二维码的实体明信片自动打印邮寄服务",
+    "introduction": "LittlePost 是一款垂直领域的实体卡片自动化服务，允许用户上传照片并录制语音生成专属感谢卡。系统通过 AI 助手优化文字内容，将语音嵌入背面 QR 码，最终完成实体明信片的打印与美国境内 First-Class 邮寄。",
+    "caveats": [
+      "目前仅支持美国境内邮寄，且处于 Beta 阶段，Android 端尚未完全开放",
+      "每张卡片收费 3 美元，包含打印和邮费，无免费试用额度"
+    ],
+    "alternatives": [
+      "Shutterfly",
+      "Vistaprint"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网点击 TestFlight (iOS) 或 Google Play (Android) 链接安装应用",
+      "步骤2：上传一张生活照，使用内置助手输入感谢语并录制一段语音，预览后支付 $3 下单"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://littlepost.app/thank-you-postcards",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://media.littlepost.app/thank-you/thank-you-photo-postcard-teal-dahlias-border.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "bloop": {
+    "key": "bloop",
+    "name": "Bloop",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-15T14:08:27.823Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望温和记录体重并寻求社交支持的用户",
+    "tagline": "只看趋势线的温和体重记录与私密互助社区",
+    "introduction": "Bloop 是一款专注于平滑体重波动、展示长期趋势的轻量级追踪工具。它通过算法过滤日常水分和饮食引起的噪音，让用户直观看到真实走向。核心特色在于“Groop”功能，允许用户加入最多5人的私密小组，仅分享打卡状态而非具体数据，以互相鼓励维持习惯。",
+    "caveats": [
+      "核心社交互助功能（Groops）需订阅 Bloop Plus，免费版仅含基础记录",
+      "移动端体验依赖原生 App 或健康数据同步，纯 Web 端可能无法直接连接智能秤"
+    ],
+    "alternatives": [
+      "Day One",
+      "Habitica"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 getbloop.life，无需注册即可尝试手动输入几个历史体重数据查看趋势线效果",
+      "步骤2：若感兴趣，可注册账号体验免费试用期内的 Groop 功能，观察其如何在不泄露隐私的前提下提供社交激励"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://getbloop.life/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://getbloop.life/og.png?v=918d3bed8a",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "universalpaper": {
+    "key": "universalpaper",
+    "name": "Universal Paper",
+    "date": "2026-12-14",
+    "updatedAt": "2026-12-15T14:08:29.091Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "采购组织、供应商法务及AI代理开发者",
+    "tagline": "集采协议的开放结构化语言与验证引擎",
+    "introduction": "Universal Paper 定义了一种用于集团采购组织（GPO）、供应商和成员之间协议的一阶语言，将自然语言条款转化为可计算的类型化参数。它提供在线 Playground 和 MCP 服务器，允许用户编写、验证协议并生成唯一指纹哈希，确保不同系统对同一协议计算出一致结果。目前处于 0.1-draft 阶段，核心功能包括条款解析、合规性检查及跨引擎一致性验证。",
+    "caveats": [
+      "当前版本为 0.1-draft 草案，规范尚未定稿且未经法律审查，哈希值可能随版本更新而改变，不建议直接用于正式商业合同签署。",
+      "主要面向技术型用户或集成场景，普通非技术人员难以直接理解其底层逻辑，需依赖前端界面或 AI 代理进行交互。"
+    ],
+    "alternatives": [
+      "DocuSign",
+      "Ironclad"
+    ],
+    "scenarios": [],
+    "experienceGuide": [
+      "步骤1：访问 https://universalpaper.org/playground/ ，无需注册即可进入在线编辑器。",
+      "步骤2：尝试输入一段简单的采购费率条款（如“每月支付净销售额2%”），观察右侧生成的 JSON 数据结构及底部计算出的 64 位协议指纹哈希。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://universalpaper.org/",
+    "githubRepo": "Uppercentile/universal-paper",
+    "stars": "1",
+    "license": "Apache-2.0",
+    "ogImage": "https://universalpaper.org/assets/og-image.png",
+    "canEmbed": true,
+    "demoUrl": "https://universalpaper.org/playground/",
+    "health": {
+      "pushedAt": "2026-12-11",
+      "daysSincePush": 4,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.4",
+        "publishedAt": "2026-11-28"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/Uppercentile/universal-paper.git",
+      "pip install -e '.[test]'"
+    ]
   }
 }
