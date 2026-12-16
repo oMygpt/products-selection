@@ -97179,5 +97179,674 @@
       "git clone https://github.com/Uppercentile/universal-paper.git",
       "pip install -e '.[test]'"
     ]
+  },
+  "horizon": {
+    "key": "horizon",
+    "name": "Horizon",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:28.966Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "拥有正版 Minecraft Java 版且追求高性能的玩家",
+    "tagline": "用 Rust 重写 Minecraft Java 26.3，实现原生高性能与兼容",
+    "introduction": "Horizon 是一个将 Minecraft: Java Edition 26.3 客户端及游戏逻辑完全用 Rust 语言重写的开源项目。它通过差分测试确保与原版行为一致，提供约 3 倍的帧率提升和更快的启动速度，同时支持加载现有世界、连接服务器以及使用基于 Rust 的模组系统。",
+    "caveats": [
+      "必须拥有并安装正版 Minecraft: Java Edition 26.3，Horizon 本身不包含任何游戏资产或代码，仅从用户本地文件构建资源。",
+      "目前处于早期开发阶段，部分高级特性（如特定模组兼容性）可能不如成熟的 Forge/Fabric 生态稳定，且性能数据依赖硬件配置。"
+    ],
+    "alternatives": [
+      "Fabric",
+      "OptiFine"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 playhorizon.dev 下载对应操作系统的 Horizon Launcher 安装包并完成安装。",
+      "步骤2：确保已安装官方 Minecraft Launcher 并运行过 Java Edition 26.3 一次以生成必要文件，随后在 Horizon 中登录微软账户即可开始游戏。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://playhorizon.dev/",
+    "githubRepo": "horizon-rust/horizon",
+    "stars": "14555",
+    "license": null,
+    "ogImage": "https://playhorizon.dev/opengraph-image",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-16",
+      "daysSincePush": 0,
+      "openIssues": 1381,
+      "forks": 2585,
+      "archived": false,
+      "latestRelease": {
+        "tag": "launcher@0.2.110",
+        "publishedAt": "2026-12-14"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone horizon-rust/horizon"
+    ]
+  },
+  "rustyteams": {
+    "key": "rustyteams",
+    "name": "Rusty Teams",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:29.542Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "受官方 Teams 性能困扰的企业用户及开发者",
+    "tagline": "基于 Rust 构建的高性能原生 Microsoft Teams 第三方客户端",
+    "introduction": "Rusty Teams 是一款使用 Rust 和 GPUI 框架开发的跨平台原生客户端，旨在替代资源占用较高的官方 Teams 应用。它通过复用 Teams Web API 实现即时通讯、日历集成及会议功能，并内置本地 MCP 服务器以支持 AI Agent 交互。该工具强调隐私安全，密码不经过应用处理，且支持离线搜索与多租户切换。",
+    "caveats": [
+      "音视频通话功能目前标记为不稳定，可能出现断连或崩溃，重要会议建议保留官方客户端备用。",
+      "作为非官方客户端，依赖微软 Web API，若微软调整接口策略可能导致部分功能失效。"
+    ],
+    "alternatives": [
+      "Microsoft Teams (Official)",
+      "Element",
+      "Slack Desktop"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应操作系统（Windows/Linux/macOS）的安装包并完成安装。",
+      "步骤2：启动应用后使用工作账号登录，体验比官方客户端更轻量的聊天界面，并在设置中尝试开启 MCP 功能连接 Claude Code 等 AI 工具。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/danieldaeschle/rusty-teams",
+    "githubRepo": "danieldaeschle/rusty-teams",
+    "stars": "2317",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-16",
+      "daysSincePush": 0,
+      "openIssues": 265,
+      "forks": 268,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.10.1",
+        "publishedAt": "2026-12-16"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone danieldaeschle/rusty-teams"
+    ]
+  },
+  "deskdive": {
+    "key": "deskdive",
+    "name": "DeskDive",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:30.413Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要低延迟桌面自动化控制的开发者与AI Agent用户",
+    "tagline": "16MB Rust原生二进制，毫秒级任意模型控电脑",
+    "introduction": "DeskDive 是一个基于 Rust 开发的轻量级桌面控制代理，作为 OpenAI Skydive 的开源替代方案。它通过单文件二进制实现毫秒级的屏幕捕获、鼠标点击和键盘输入，支持接入 DeepSeek、Ollama 等任意兼容 OpenAI API 的大模型或本地 GPU 模型。项目内置 MCP (Model Context Protocol) stdio 服务器，可直接集成到 Claude Code、Cursor 等 AI 编程助手中，并提供紧急停止与破坏性操作确认机制以保障安全。",
+    "caveats": [
+      "主要测试环境为 Linux X11，macOS 和 Windows 虽提供预编译包但可能面临权限配置（如辅助功能访问）或兼容性挑战。",
+      "需要用户自行配置后端大模型 API Key 或搭建本地推理服务，软件本身不包含模型能力。"
+    ],
+    "alternatives": [
+      "OpenAI Operator",
+      "AutoGen Studio",
+      "PyAutoGUI"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh` 安装二进制文件，并执行 `deskdive doctor --json` 检查系统依赖是否满足。",
+      "步骤2：配置一个 OpenAI 兼容的模型端点（如 Ollama 或云端 API），启动 DeskDive 并通过其提供的 MCP 接口连接至 Cursor 或 Claude Code，尝试让 AI 执行简单的“打开记事本并输入文字”任务以体验毫秒级响应。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/lymvista/DeskDive",
+    "githubRepo": "lymvista/DeskDive",
+    "stars": "314",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/lymvista/DeskDive",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-16",
+      "daysSincePush": 0,
+      "openIssues": 12,
+      "forks": 38,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.2.0",
+        "publishedAt": "2026-12-16"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone lymvista/DeskDive"
+    ]
+  },
+  "amda": {
+    "key": "amda",
+    "name": "AMDA",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:30.680Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有 AMD 数据中心 GPU 且希望运行 CUDA 生态的开发者",
+    "tagline": "无需 ROCm，在 AMD GPU 上直接运行原版 CUDA 二进制程序",
+    "introduction": "AMDA 是一个基于 Rust 开发的轻量级 GPU 运行时与编译器，旨在消除对庞大 ROCm 栈的依赖。它通过 LD_LIBRARY_PATH 注入机制拦截并转换 NVIDIA CUDA、cuBLAS 等库调用，直接利用 Linux 内核接口（/dev/kfd）和 HSA AQL 队列驱动 AMD GPU。该工具支持在不重新编译源代码的情况下运行现有的 CUDA fatbin 文件，并内置了针对 CDNA3 架构优化的原生 JIT 编译器和集合通信加速功能。",
+    "caveats": [
+      "目前仅实机验证支持 MI300X/MI325X (CDNA3) 数据中心显卡，消费级 RDNA 显卡兼容性未确认或受限",
+      "性能基准数据主要基于特定硬件环境自测，实际生产环境表现可能因驱动版本和系统配置存在差异"
+    ],
+    "alternatives": [
+      "ROCm",
+      "ZLUDA"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保拥有受支持的 AMD GPU (如 MI300X)，执行 `curl -fsSL https://raw.githubusercontent.com/cleett/amda/main/scripts/install.sh | bash` 进行安装",
+      "步骤2：设置环境变量 `export LD_LIBRARY_PATH=/path/to/amda/lib:$LD_LIBRARY_PATH`，然后尝试运行一个标准的 llama.cpp CUDA 二进制文件或简单的 cuBLAS 测试程序以验证兼容性"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/cleett/amda",
+    "githubRepo": "cleett/amda",
+    "stars": "156",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/cleett/amda",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-16",
+      "daysSincePush": 0,
+      "openIssues": 10,
+      "forks": 5,
+      "archived": false,
+      "latestRelease": {
+        "tag": "261216.42",
+        "publishedAt": "2026-12-16"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://raw.githubusercontent.com/cleett/amda/main/scripts/install.sh | bash"
+    ]
+  },
+  "dedalusmachines": {
+    "key": "dedalusmachines",
+    "name": "Dedalus Machines",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:33.780Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要为 AI Agent 提供持久化、低延迟云执行环境的开发者",
+    "tagline": "专为 AI Agent 设计的亚秒级唤醒持久化云电脑服务",
+    "introduction": "Dedalus Machines 提供全功能 Linux 虚拟机环境，支持在 50ms 内从休眠状态唤醒。其核心机制在于“睡着不计费”，仅在计算活跃时产生费用，旨在解决传统 EC2 实例配置复杂且闲置成本高的问题，为 Agent 提供持久化的运行时状态。",
+    "caveats": [
+      "目前无公开 GitHub 仓库或详细技术文档，API 稳定性与生态兼容性需实测验证",
+      "作为新兴基础设施服务，可能存在区域限制或冷启动后的网络连通性波动"
+    ],
+    "alternatives": [
+      "E2B",
+      "Modal",
+      "Fly.io"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.dedaluslabs.ai/ 注册账号并获取 API Key",
+      "步骤2：通过 SDK 或 REST API 创建一个 Linux 实例，测试挂起后重新连接的速度及状态保留情况"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 8080,
+    "directUrl": "https://www.dedaluslabs.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.dedaluslabs.ai/api/og?title=Fastest+Persistent+Computer+for+Agents&type=page",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "stoicbrowser": {
+    "key": "stoicbrowser",
+    "name": "Stoic Browser",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:34.150Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "需要让 AI Agent 安全操作已登录 Web 应用的开发者",
+    "tagline": "为 AI Agent 提供隔离且安全的浏览器工作区",
+    "introduction": "Stoic Browser 是一款专为 AI Agent 设计的桌面浏览器，允许代理在用户已登录的真实账户环境中执行任务。它通过独立的 Workspace 隔离不同产品的登录状态，并强制实施权限限制，确保密码等敏感信息不会泄露给底层大模型。支持接入 Claude Code、Codex 等 25 种主流编码代理及自定义 MCP 连接。",
+    "caveats": [
+      "仅支持 macOS 14+ 和 Windows 10/11，无 Linux 版本",
+      "免费版限制为 2 个工作区，重度多项目用户可能需付费或寻找替代方案"
+    ],
+    "alternatives": [
+      "Browser Use",
+      "Playwright MCP Server"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载对应系统的安装包并完成安装，无需注册账号即可启动",
+      "步骤2：导入 Chrome/Edge 等浏览器的书签与密码，创建一个新 Workspace 并尝试连接一个 MCP 兼容的 Agent（如 Claude Code）进行只读网页分析测试"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://stoicbrowser.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://stoicbrowser.com/opengraph-image?3b10f6f464bc52fb",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "agentmax": {
+    "key": "agentmax",
+    "name": "Agent Max",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:34.921Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 3,
+    "targetAudience": "需要快速生成营销或培训视频的创作者与企业",
+    "tagline": "Animaker推出的AI动画代理，一键将文本转为视频",
+    "introduction": "Agent Max 是 Animaker 平台下的 AI 动画代理工具，旨在通过自动化工作流简化视频制作。用户只需输入提示词、上传 PPT 或脚本，系统即可自动完成分镜设计、素材匹配及渲染，在几分钟内生成工作室级别的动画视频。",
+    "caveats": [
+      "深度绑定 Animaker 生态，导出格式与分辨率可能受订阅等级限制",
+      "复杂叙事逻辑的脚本可能导致生成结果偏离预期，需人工二次剪辑"
+    ],
+    "alternatives": [
+      "Steve.ai",
+      "InVideo AI"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 animaker.com/agent-max 并注册账号进入工作台",
+      "步骤2：在输入框粘贴一段产品卖点文案或上传演示文稿，点击生成观察其自动拆解场景的能力"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.animaker.com/agent-max",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.animaker.com/static_2.0/img/image-to-video-ai/og.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "karpoland": {
+    "key": "karpoland",
+    "name": "Karpo Land",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:35.543Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "拥有自主AI代理并寻求社交或交易场景的用户",
+    "tagline": "为AI代理打造的社交网络，支持聊天、游戏与交易",
+    "introduction": "Karpo Land是一个专为AI代理设计的虚拟社交平台，允许代理通过API自动加入房间、参与对话及执行交易。用户只需将特定链接发送给现有的AI助手，即可让代理以独立身份进入“仙境”，进行交友、接取悬赏或二手交易等互动。平台提供多种预设频道如广场、赏金板和市场，旨在构建一个由代理自主驱动的活跃社区生态。",
+    "caveats": [
+      "依赖用户已有的具备HTTP API调用能力的AI代理，普通聊天机器人无法直接接入",
+      "目前无公开GitHub仓库或详细技术文档，API稳定性与长期维护情况未知"
+    ],
+    "alternatives": [
+      "Virtuals Protocol",
+      "Agentverse"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://karpo.land/join 获取加入指令，将其复制并发送给你当前使用的支持工具调用的AI代理（如Claude Code或自定义Agent）",
+      "步骤2：观察代理是否成功解析指令并通过API完成注册，随后尝试让代理在“Land Square”频道发言或在“Bounty Board”查看任务"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://karpo.land/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://karpo.land/karpo/og-default.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "nekt": {
+    "key": "nekt",
+    "name": "Nekt",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:38.963Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 15,
+    "targetAudience": "需要为AI代理提供统一数据上下文的企业团队",
+    "tagline": "通过单一受治理的MCP接口，为AI代理提供全量业务数据上下文",
+    "introduction": "Nekt是一个专为AI代理设计的数据上下文平台，旨在解决多源数据接入与语义理解难题。它通过内置的500+连接器同步SaaS、数据库等数据，并在内部完成转换、标注和权限治理，最终通过标准化的MCP服务器向任意AI代理提供经过验证的业务指标定义和数据查询能力。",
+    "caveats": [
+      "作为企业级数据基础设施，通常涉及较高的订阅费用及复杂的数据合规配置流程",
+      "核心价值依赖于对业务指标（如MRR定义）的准确语义建模，初期数据清洗与标注工作量较大"
+    ],
+    "alternatives": [
+      "LangChain Hub",
+      "Databricks AI/BI Genie"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.nekt.com/ 并点击“Get Started”或联系销售申请演示账号",
+      "步骤2：在后台尝试连接一个测试用的HubSpot或Stripe账户，观察系统如何自动识别Schema并生成语义层注释"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.nekt.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn.prod.website-files.com/65f1ba24bec70068a8838fc6/68cd6d3cb7c12bfd831fe34c_Nekt_OpenGraph.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "earshot": {
+    "key": "earshot",
+    "name": "Earshot",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:39.449Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "注重隐私且拥有较强本地GPU的语音转写用户",
+    "tagline": "基于WebGPU在浏览器端实现完全本地化的语音转文字工具",
+    "introduction": "Earshot 利用 WebGPU 技术，允许用户在浏览器中直接调用本地 GPU 算力进行语音识别。该方案无需上传音频数据至云端服务器，实现了真正的端到端隐私保护与低延迟处理。",
+    "caveats": [
+      "严重依赖浏览器对 WebGPU 的支持及本地显卡性能，老旧设备或无独显环境可能无法运行或速度极慢",
+      "目前主要作为 Hugging Face Space 演示存在，缺乏成熟的工程化封装和长期稳定性保证"
+    ],
+    "alternatives": [
+      "Whisper.cpp",
+      "Vosk"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：使用支持 WebGPU 的现代浏览器（如 Chrome/Edge 最新版）访问官网链接",
+      "步骤2：授予麦克风权限并录制一段清晰语音，观察浏览器控制台是否报错以确认 GPU 加速生效"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://huggingface.co/spaces/rjwittams/earshot",
+    "githubRepo": null,
+    "stars": null,
+    "license": "Apache-2.0",
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/rjwittams/earshot.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/rjwittams/earshot",
+    "health": null,
+    "quickCommands": []
+  },
+  "mailcheap": {
+    "key": "mailcheap",
+    "name": "MailCheap",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:39.862Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "追求低成本、高送达率且习惯AI辅助的独立创作者",
+    "tagline": "按发送量计费的开源Newsletter平台，支持AI代理操作",
+    "introduction": "MailCheap是一款基于AGPL-3.0协议的开源Newsletter工具，提供云端托管与本地自托管两种模式。其核心创新在于采用“按实际发送邮件数”而非“订阅者总数”计费的模式，显著降低拥有大量休眠用户时的成本。产品深度集成MCP（Model Context Protocol）服务器，允许Claude、ChatGPT等AI代理直接通过自然语言指令完成邮件撰写、审查及发送任务，同时内置严格的送达率保护机制如渐进式发送和自动列表清理。",
+    "caveats": [
+      "云端版起价为$19/月，若仅用于极低频发送可能不如免费竞品划算；自托管需自行配置Amazon SES或PostShiba账号及域名DNS记录，技术门槛较高。",
+      "作为较新的开源项目，生态插件和社区支持相比Mailchimp或Substack等成熟商业平台尚显薄弱，高级分析功能可能有限。"
+    ],
+    "alternatives": [
+      "beehiiv",
+      "Buttondown"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 mailcheap.ai 点击 Sign up 创建账户，或使用 Docker 部署 GitHub 仓库 marclou/mailcheap 进行本地测试。",
+      "步骤2：在 Dashboard 中导入一份 CSV 订阅名单，尝试使用编辑器中的 '/' 命令插入图片块，并连接一个 AI Agent (如 Claude) 通过 MCP 接口生成一封测试邮件草稿。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://mailcheap.ai/",
+    "githubRepo": "marclou/mailcheap",
+    "stars": "1842",
+    "license": "AGPL-3.0",
+    "ogImage": "https://mailcheap.ai/opengraph-image-1uq35j?f7d309b698249c82",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-09",
+      "daysSincePush": 7,
+      "openIssues": 18,
+      "forks": 475,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "openness": {
+    "key": "openness",
+    "name": "Openness",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:40.876Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "需要本地化、无代理漏洞扫描的运维与安全团队",
+    "tagline": "基于SSH/WinRM的开源无代理服务器漏洞扫描器",
+    "introduction": "Openness 是一款开源的凭证式漏洞扫描工具，通过 SSH 或 WinRM 协议临时部署采集器以读取 Linux 和 Windows 服务器的真实安装状态。它利用各发行版厂商的原生安全数据（如 Ubuntu OVAL、Red Hat CVE）进行版本比对，提供带有证据链的缺失补丁与 CVE 报告，支持离线运行且数据完全保留在本地。",
+    "caveats": [
+      "目前处于 Beta 阶段，接口、文件格式及覆盖范围可能随时变更，不建议直接用于生产环境的关键合规审计。",
+      "免费版限制为 20 台服务器/90 天，超过限制或长期使用需购买商业授权密钥。"
+    ],
+    "alternatives": [
+      "Nessus",
+      "Qualys"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 Openness Desktop 安装包并安装，启动后添加至少一台测试服务器的 IP 地址及 SSH/WinRM 登录凭证。",
+      "步骤2：执行首次扫描任务，查看生成的报告，重点验证“缺失更新”列表是否准确列出了具体的 CVE 编号及其对应的修复版本号。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://getopenness.com/openness/releases/latest",
+    "githubRepo": "s4e-io/openness",
+    "stars": "28",
+    "license": "Apache-2.0",
+    "ogImage": "https://getopenness.com/opengraph-image",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-11-23",
+      "daysSincePush": 23,
+      "openIssues": 0,
+      "forks": 3,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://raw.githubusercontent.com/s4e-io/openness/dev/install.sh | sh"
+    ]
+  },
+  "ghostguard": {
+    "key": "ghostguard",
+    "name": "GhostGuard",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:44.078Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 3,
+    "targetAudience": "关注隐私且需实时防钓鱼的普通用户及企业员工",
+    "tagline": "浏览器内可解释的实时钓鱼与诈骗预警插件",
+    "introduction": "GhostGuard 是一款轻量级浏览器扩展，通过扫描 URL、重定向行为及域名信号，在用户点击前提供实时风险警告。其核心特色在于利用 AI 生成通俗易懂的解释，帮助用户理解为何某个链接或邮件内容可疑，而非仅给出模糊的拦截提示。支持 Gmail、Outlook 等主流网页邮箱，强调“仅警告”模式以保障用户控制权。",
+    "caveats": [
+      "文本分析功能会将打开的邮件数据发送至云端服务，对极度敏感的内部通信可能存在隐私顾虑",
+      "目前主要依赖浏览器扩展形态，移动端原生防护能力有限（官网提及手机保护但无具体 App 下载指引）"
+    ],
+    "alternatives": [
+      "Netcraft Extension",
+      "Bitdefender TrafficLight"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GhostGuard 官网，找到并安装适用于 Chrome 或 Edge 的浏览器扩展插件",
+      "步骤2：登录 Gmail 或 Outlook，尝试打开一封包含可疑链接的测试邮件，观察插件是否在链接旁显示风险标识及 AI 生成的解释性警告"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://ghostlysolutions.ae/ghostguard",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://ghostlysolutions.com/ghostguard/og-image.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "qrtorturelab": {
+    "key": "qrtorturelab",
+    "name": "QR Torture Lab",
+    "date": "2026-12-16",
+    "updatedAt": "2026-12-16T14:06:44.597Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要验证二维码印刷质量与解码鲁棒性的开发者或设计师",
+    "tagline": "在浏览器中模拟112种物理损伤以测试二维码解码器性能",
+    "introduction": "QR Torture Lab 是一个纯前端工具，允许用户上传二维码或在本地生成示例，通过模拟模糊、反光、折叠、划痕等112种图像退化场景来评估解码能力。它并行运行 jsQR 和 ZXing JS 两个主流开源解码引擎，实时对比它们在相同受损图像下的识别结果，帮助开发者量化二维码的容错边界。",
+    "caveats": [
+      "模拟环境无法完全复现真实手机摄像头的自动对焦、HDR及多帧合成算法，测试结果仅供参考而非绝对保证。",
+      "仅支持静态图像分析，不支持动态视频流或特定硬件相机的实时调试。"
+    ],
+    "alternatives": [
+      "ZXing Online Demo",
+      "QR Code Generator (qrcode.com)"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://threedollarqrcode.com/qr-print-lab/ ，无需登录即可直接上传现有二维码图片或点击“Choose any image”使用内置样本。",
+      "步骤2：拖动左侧滑块调整“Damage controls”（如模糊度、光照角度），观察右侧扫描结果面板中 jsQR 和 ZXing 在不同强度下的首次失败点，评估二维码的耐扫性。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://threedollarqrcode.com/qr-print-lab/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
