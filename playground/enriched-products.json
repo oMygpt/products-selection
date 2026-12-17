@@ -97848,5 +97848,616 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "cloudburst": {
+    "key": "cloudburst",
+    "name": "Cloudburst",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:25.786Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "对地理水文模拟感兴趣的普通用户或教育者",
+    "tagline": "在3D地形上交互式模拟降雨与汇流过程",
+    "introduction": "Cloudburst 是一个基于 WebGL 的交互式地图工具，允许用户在真实的 3D 地形数据上手动生成云层并触发降雨。它利用 Mapbox 和 OpenStreetMap 的地形数据，实时模拟雨水沿地势向下流动并汇聚成河流的过程，直观展示水文循环原理。",
+    "caveats": [
+      "依赖浏览器 WebGL 性能，低端设备或移动端可能出现卡顿或无法加载",
+      "仅为视觉模拟，不具备专业水文计算精度，不适合工程参考"
+    ],
+    "alternatives": [
+      "Tactile Earth",
+      "Google Earth Engine"
+    ],
+    "scenarios": [
+      "teaching",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://tactile.earth/cloudburst/ 等待地图加载完成",
+      "步骤2：按住鼠标左键在地形高处拖动以生成云团，松开后观察雨水如何顺坡而下形成径流"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://tactile.earth/cloudburst/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://tactile.earth/cloudburst/manoa-rain.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "localgpt": {
+    "key": "localgpt",
+    "name": "LocalGPT",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:26.036Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有本地大模型服务器且希望移动端访问的用户",
+    "tagline": "连接本地Ollama/LM Studio的移动端聊天客户端",
+    "introduction": "LocalGPT是一款开源移动应用，允许用户在iOS和Android设备上通过局域网或Tailscale连接运行在个人电脑上的本地大模型（如Ollama、LM Studio）。它提供类似ChatGPT的交互界面，支持语音对话、文件分析及多模型切换，核心依赖用户自备硬件算力。",
+    "caveats": [
+      "必须自行部署并运行兼容OpenAI API的本地模型服务器，无云端托管服务",
+      "跨网络访问需配置Tailscale或HTTPS反向代理，纯HTTP Wi-Fi连接存在安全风险"
+    ],
+    "alternatives": [
+      "Enchanted",
+      "PocketPal AI"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在电脑上启动Ollama或LM Studio，下载LocalGPT Gateway并运行 ./install.sh 生成配对二维码",
+      "步骤2：在手机端安装App（iOS用TestFlight，Android下APK），扫描电脑终端二维码完成连接并选择模型开始对话"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/yazinsai/localgpt",
+    "githubRepo": "yazinsai/localgpt",
+    "stars": "43",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/yazinsai/localgpt",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-16",
+      "daysSincePush": 1,
+      "openIssues": 0,
+      "forks": 3,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-15"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone yazinsai/localgpt"
+    ]
+  },
+  "thewisdomtable": {
+    "key": "thewisdomtable",
+    "name": "The Wisdom Table",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:26.100Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "寻求多元视角解决人生困惑的个人用户",
+    "tagline": "邀请历史智者围桌共答人生难题的AI对话平台",
+    "introduction": "The Wisdom Table 是一个基于大语言模型的垂直领域应用，允许用户选择多位具有特定哲学或生活智慧的历史人物（如苏格拉底、孔子等）组成虚拟圆桌。系统通过模拟这些人物的思维模式与经典语录风格，针对用户提出的具体人生问题提供多角度的建议与反思，旨在将抽象的智慧转化为可交互的对话体验。",
+    "caveats": [
+      "回答内容受限于模型对历史人物语料的理解，可能存在时代错位或过度现代化的解读偏差",
+      "作为Web端产品，复杂的多角色并发对话可能导致响应延迟或上下文记忆丢失"
+    ],
+    "alternatives": [
+      "Character.ai",
+      "Perplexity Labs"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://wisdomtable.ai/ ，无需注册即可进入主界面",
+      "步骤2：在输入框中提出一个具体的人生困惑（如“如何面对职业倦怠”），并尝试勾选3-5位不同文化背景的历史人物进行对比回答"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://wisdomtable.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://wisdomtable.ai/og-image-v2.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "cra": {
+    "key": "cra",
+    "name": "Cra",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:26.945Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "寻找 Arc 替代品的 macOS 用户及开发者",
+    "tagline": "Arc 停服后的原生 macOS 浏览器，支持一键导入侧边栏与快捷键。",
+    "introduction": "Cra 是一款基于 Swift 和 Chromium 内核构建的开源 macOS 浏览器，旨在无缝接替即将停止服务的 Arc。它保留了 Arc 核心的 Spaces、Pinned Tabs、自动归档 Today 标签页以及命令栏等交互逻辑，并支持直接导入 Arc 的用户配置。通过集成 Safari 引擎处理 DRM 流媒体内容，它在保持 Chrome 扩展兼容性的同时，解决了部分视频网站无法播放的问题。",
+    "caveats": [
+      "仅支持 macOS 14 (Sonoma) 及以上版本，旧系统无法安装。",
+      "作为新兴开源项目，部分高级功能（如 Arc Max AI 特性）尚未完全复刻或处于早期阶段。"
+    ],
+    "alternatives": [
+      "Zen Browser",
+      "Vivaldi"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载 Cra.dmg（Apple Silicon）或 Cra-Intel.dmg（Intel Mac），或通过 Homebrew 执行 `brew install --cask cra` 进行安装。",
+      "步骤2：首次启动时选择“Import from Arc”，验证侧边栏数据迁移效果；随后尝试使用 ⌘T 呼出命令栏搜索历史标签，体验其核心交互逻辑。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://crabrowser.app/",
+    "githubRepo": "VictorKildahl/cra",
+    "stars": "1124",
+    "license": "MIT",
+    "ogImage": "https://crabrowser.app/opengraph-image.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-17",
+      "daysSincePush": 0,
+      "openIssues": 85,
+      "forks": 157,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.1",
+        "publishedAt": "2026-12-16"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone VictorKildahl/cra"
+    ]
+  },
+  "undertone": {
+    "key": "undertone",
+    "name": "Undertone",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:30.458Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "关注离线通信、隐私保护及近场社交的技术极客",
+    "tagline": "基于超声波的近场离线加密消息传输工具",
+    "introduction": "Undertone 是一款利用设备扬声器和麦克风通过超声波频段在附近设备间传输文本信息的实验性 Web 应用。它无需互联网连接，通过声音信号实现点对点的近场通信，并内置了基于信任关系的本地数据过滤机制以管理接收到的公开帖子。",
+    "caveats": [
+      "依赖硬件音频性能，嘈杂环境或老旧设备可能导致传输失败或距离受限",
+      "目前仅为概念验证（PoC），缺乏成熟的端到端加密审计及大规模并发支持"
+    ],
+    "alternatives": [
+      "Bridgefy",
+      "Briar"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：准备两台带有麦克风和扬声器的移动设备，分别访问官网 https://sparkyniner.github.io/undertone/",
+      "步骤2：在一台设备上输入简短文本并发送，将另一台设备靠近，观察其是否能通过声音解码并显示该消息"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://sparkyniner.github.io/undertone/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://sparkyniner.github.io/undertone/preview.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "keabyheardlabs": {
+    "key": "keabyheardlabs",
+    "name": "Kea by Heard Labs",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:30.609Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要实时协作与会议自动化的团队负责人及开发者",
+    "tagline": "嵌入 Google Meet 的全双工实时对话 AI 队友",
+    "introduction": "Kea 是由 Heard Labs 开发的实时对话代理平台，旨在作为团队成员直接加入 Google Meet 和 Slack。它具备全双工交互能力，能在说话的同时持续监听，并根据对话节奏、语气和屏幕内容智能决定介入时机。通过共享画布功能，Kea 能跨应用同步上下文，自动整理会议纪要、更新任务状态并执行后续操作。",
+    "caveats": [
+      "目前处于 Preorder（预订）阶段，尚未正式全面开放使用，需等待官方通知。",
+      "深度依赖 Google Meet 和 Slack 生态，非此工作流的用户无法体验核心价值。"
+    ],
+    "alternatives": [
+      "Otter.ai",
+      "Fireflies.ai",
+      "Microsoft Copilot for Teams"
+    ],
+    "scenarios": [
+      "teaching",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 joinkea.com 官网，点击 'Launch brief' 或 'Preorders' 按钮提交邮箱以获取早期访问资格。",
+      "步骤2：若获得邀请，在 Google Meet 中安装 Kea 插件，尝试在一次简短的团队通话中让 Kea 记录决策并生成待办事项，观察其打断与插话的自然度。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://joinkea.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "zots": {
+    "key": "zots",
+    "name": "Zots",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:30.752Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Claude Code/Codex 的 macOS 开发者及团队",
+    "tagline": "让编程代理协作并持续优化的 Mac 菜单栏应用",
+    "introduction": "Zots 是一款运行在 macOS 菜单栏的应用，旨在通过本地读取会话数据来优化 Claude Code、Codex 等编程代理的表现。它提供技能自动提取、代码审查路由以及基于实际运行效果的反馈机制，帮助个人和团队提升代理协作效率。",
+    "caveats": [
+      "仅支持 macOS 14 或更高版本，Windows/Linux 用户无法使用",
+      "需要连接 GitHub 账号以启用部分功能，且深度依赖本地会话数据的隐私授权"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Windsurf"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 Zots.dmg 安装包，确保系统为 macOS 14+ 并完成安装",
+      "步骤2：启动应用后登录 GitHub，观察菜单栏图标状态，尝试让代理执行一个复杂任务以触发技能建议或审查流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.zots.dev/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.zots.dev/og.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "notie": {
+    "key": "notie",
+    "name": "Notie",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:31.735Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 2,
+    "targetAudience": "需要收集客户信息、问卷或活动报名的自由职业者及小团队",
+    "tagline": "像文档一样易读的客户表单工具，支持无限回复与文件上传",
+    "introduction": "Notie 是一款将传统表单转化为阅读体验流畅的文档式界面的在线工具。它允许用户创建包含说明、示例和条件逻辑的客户 intake 表单、项目简报或调查问卷，并原生支持文件上传、电子签名及 Webhook 集成，无需客户端登录即可通过链接分享。",
+    "caveats": [
+      "目前主要聚焦于表单收集场景，缺乏复杂的后端数据处理或自动化工作流引擎（如 Zapier 深度集成可能需自行配置）",
+      "作为较新的独立产品，其长期稳定性、数据隐私合规性及高级功能付费计划尚未完全公开透明"
+    ],
+    "alternatives": [
+      "Tally",
+      "Typeform",
+      "Google Forms"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 notie.pro 官网，点击 'Try the editor' 按钮直接进入编辑器，无需注册账号即可开始构建表单。",
+      "步骤2：尝试创建一个简单的“客户咨询表”，添加一个文件上传字段和一个条件问题（例如：选择‘是’后才显示详细需求输入框），预览效果后生成分享链接测试提交功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://notie.pro/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://notie.pro/og-image.png?v=828d80da1863",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "satellitefengshui": {
+    "key": "satellitefengshui",
+    "name": "Satellite Feng Shui",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:34.980Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "对传统风水感兴趣且希望结合卫星地图查看住宅外部环境的人群",
+    "tagline": "基于卫星影像与道路数据，提供峦头风水免费预览及付费深度报告",
+    "introduction": "该工具利用公开卫星影像和道路数据，通过传统形派（峦头）风水视角分析建筑周边的道路、水系及邻近建筑。用户输入地址即可获取免费的初步环境观察，付费版则进一步整合飞星盘、八字命理叠加及调整建议。",
+    "caveats": [
+      "依赖公开卫星影像的覆盖率和清晰度，偏远或新建区域可能缺乏详细数据支持",
+      "核心功能如飞星、八字叠加及具体调整建议需付费解锁，免费版仅提供基础外部形态解读"
+    ],
+    "alternatives": [
+      "Feng Shui Master",
+      "Kaiyun Feng Shui"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.satellitefengshui.com/，在首页搜索框中输入具体的家庭住址或坐标",
+      "步骤2：查看生成的“Free Preview”部分，观察系统如何识别周边的道路走向、水体位置及建筑物布局，并对比付费报告中的飞星图示例以评估价值"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.satellitefengshui.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.satellitefengshui.com/opengraph-image-35z9bs?d1df1ca875c3d613",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "besydr": {
+    "key": "besydr",
+    "name": "Besydr",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:35.407Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 10,
+    "targetAudience": "使用 Claude Code 或 Codex 的开发者及团队",
+    "tagline": "从纠正中学习规则并监督编程代理的本地工具",
+    "introduction": "Besydr 是一个运行在编码代理（如 Claude Code、Codex）旁边的监督层，通过捕获用户的纠正指令自动提取规则并在后续会话中应用。它具备上下文记忆功能，能压缩过大的工具输出以节省 Token，并在代理声称任务完成时根据既定规则进行自动化检查。",
+    "caveats": [
+      "增加单次请求处理时间约 20%，仅在纠正成本高于此时间开销时才具经济效益",
+      "对于已有完善内部笔记机制的项目或小型任务，可能无法提升效果甚至导致效率下降"
+    ],
+    "alternatives": [
+      "Cursor Rules",
+      "Aider Config"
+    ],
+    "scenarios": [
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 Besydr 客户端，注册账号并获取试用 License（支持 Claude Code/Codex 等主流代理）",
+      "步骤2：配置代理连接后，尝试对代理的一次错误修改进行自然语言纠正（如“保留现有测试”），观察 Besydr 是否生成规则并在下一个相关任务中自动注入该约束"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://besydr.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://besydr.com/og/home.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "wikitv": {
+    "key": "wikitv",
+    "name": "WikiTV",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:36.879Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望将百科知识转化为趣味短视频内容的创作者或普通用户",
+    "tagline": "实时将任意维基百科词条生成短剧的AI视频工具",
+    "introduction": "WikiTV 是一个基于 Web 的 AI 视频生成平台，允许用户输入任何维基百科文章链接，即时将其改编为带有旁白和画面的短剧。系统利用大语言模型解析文章内容并编写脚本，结合实时视频渲染技术（Reactor），在用户观看过程中同步生成视频片段，支持22种不同的节目风格选择。",
+    "caveats": [
+      "视频生成依赖实时渲染，网络波动可能导致画面卡顿或加载延迟",
+      "内容完全基于维基百科现有条目，若原文缺乏视觉描述或逻辑松散，生成的视频质量可能较低"
+    ],
+    "alternatives": [
+      "Runway Gen-2",
+      "Pika Labs"
+    ],
+    "scenarios": [
+      "instant-web",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://television.wiki/ ，点击首页推荐的随机文章或搜索一个感兴趣的维基百科词条标题。",
+      "步骤2：在文章页面标题旁点击“▶ Watch”按钮，从下拉菜单中选择一种节目风格（如纪录片、新闻播报等），等待约15秒即可开始观看实时生成的视频。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://television.wiki/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://television.wiki/og.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "achiral": {
+    "key": "achiral",
+    "name": "Achiral",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:36.962Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 15,
+    "targetAudience": "需要为团队和 AI 代理构建共享上下文记忆层的开发者",
+    "tagline": "基于 ACT-R 理论的多用户 AI 代理共享记忆层",
+    "introduction": "Achiral 提供受 ACT-R 认知架构启发的涌现式记忆系统，通过频率和近期性加权自动维护上下文新鲜度。它支持通过 SDK 或 API 连接 Slack、Jira 等 100+ 工具，实现被动捕获对话与决策，并提供细粒度的权限控制以区分人类与代理的记忆可见性。",
+    "caveats": [
+      "目前处于早期封闭测试阶段（Early intake），需申请加入创始团队引导的 Onboarding 队列，无法直接注册使用。",
+      "SOC 2 Type II 和 ISO 27001 合规认证尚处于观察期，对强合规要求的企业需谨慎评估。"
+    ],
+    "alternatives": [
+      "Mem0",
+      "Zep",
+      "LangChain Memory"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://achiral.ai/ 提交 Early Intake 申请表，等待获得 API Key 和租户实例地址。",
+      "步骤2：在本地项目中运行 `npm install --save-exact @achiral/chiro@0.3.1`，配置环境变量 ACHIRAL_API_KEY 和 baseURL，尝试调用 `memory.encode` 写入一条测试记忆并随后用 `memory.retrieve` 检索验证。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://achiral.ai/",
+    "githubRepo": "Achiral-AI/chiro",
+    "stars": "0",
+    "license": null,
+    "ogImage": "https://achiral.ai/opengraph-image?50290aaf673933c7",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-15",
+      "daysSincePush": 2,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.3.1",
+        "publishedAt": "2026-12-13"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install --save-exact @achiral/chiro@0.3.1"
+    ]
+  },
+  "paradev": {
+    "key": "paradev",
+    "name": "Paradev",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T08:07:40.496Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "需要并行运行多个AI编码代理的开发者",
+    "tagline": "并行运行多个编程代理的开源工作区",
+    "introduction": "Paradev（原Superset）是一个开源桌面应用，旨在让开发者在独立的Git worktree和分支中并行运行Claude Code、Codex等任意CLI编码代理。它提供内置的差异审查、PR检查及移动端/Web端远程监控功能，支持通过CLI、SDK或MCP由代理驱动整个工作流。",
+    "caveats": [
+      "目前仅支持macOS和Linux（实验性），Windows用户无法使用桌面版",
+      "Worktrees隔离文件但不沙箱化进程，高并发下可能消耗大量本地计算资源"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Windsurf"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载对应系统的安装包（macOS推荐Apple Silicon .dmg），安装后启动应用并添加一个本地Git仓库",
+      "步骤2：创建一个新的Workspace，选择已安装的CLI代理（如Claude Code），输入任务描述，观察其在独立分支中并行执行并查看Changes面板中的Diff"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://paradev.com/",
+    "githubRepo": "paradevai/paradev",
+    "stars": "17496",
+    "license": "MIT",
+    "ogImage": "https://paradev.com/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-17",
+      "daysSincePush": 0,
+      "openIssues": 1410,
+      "forks": 1581,
+      "archived": false,
+      "latestRelease": {
+        "tag": "desktop-v2.0.19",
+        "publishedAt": "2026-12-16"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://paradev.com/cli/install.sh | sh",
+      "brew install paradevai/tap/paradev",
+      "bun run dev"
+    ]
   }
 }
