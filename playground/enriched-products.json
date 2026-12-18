@@ -98459,5 +98459,834 @@
       "brew install paradevai/tap/paradev",
       "bun run dev"
     ]
+  },
+  "openaiplugins": {
+    "key": "openaiplugins",
+    "name": "openai/plugins",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:05.963Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 OpenAI Codex CLI 的开发者",
+    "tagline": "OpenAI Codex 官方插件示例与最佳实践合集",
+    "introduction": "该仓库收录了 OpenAI Codex 代理系统的官方插件示例，涵盖 Figma、Notion、iOS/macOS/Web 开发等场景。每个插件包含标准 manifest 文件及可选的技能、MCP 配置和命令定义，旨在展示如何构建模块化 AI 工作流。",
+    "caveats": [
+      "仅作为参考示例，部分高级功能（如 MCP 集成）需配合特定版本的 Codex CLI 或 API Key 权限才能完整运行",
+      "非独立软件，必须嵌入 OpenAI Codex 生态中使用，无法单独部署"
+    ],
+    "alternatives": [
+      "LangChain Templates",
+      "AutoGen Gallery"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：执行 `gh repo clone openai/plugins` 下载仓库，浏览 `plugins/figma` 或 `plugins/build-web-apps` 目录结构",
+      "步骤2：阅读 `.codex-plugin/plugin.json` 理解插件元数据格式，尝试将某个简单插件复制到本地 Codex 配置目录测试加载效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/openai/plugins",
+    "githubRepo": "openai/plugins",
+    "stars": "11645",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/openai/plugins",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-18",
+      "daysSincePush": 0,
+      "openIssues": 106,
+      "forks": 1361,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone openai/plugins"
+    ]
+  },
+  "kittenred": {
+    "key": "kittenred",
+    "name": "Kitten Red",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:06.175Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要极致解压速度且能容忍慢压缩的C开发者",
+    "tagline": "兼顾zlib压缩率与LZ4解压速度的C99库",
+    "introduction": "Kitten Red 是一个基于 C99 标准的无损数据压缩库，采用字节对齐和 SIMD 友好的 LZSS 算法。它在保持接近 zlib -9 的高压缩率的同时，实现了接近 LZ4 的极快解压速度（约 5 GB/s）。该库专为“一次压缩、多次解压”的场景设计，提供 22 个压缩级别以平衡比率与性能。",
+    "caveats": [
+      "仅支持小端序架构，且当前解压端仅针对 x86 (AVX2/AVX/SSSE3/SSE2) 优化，不支持 ARM 或其他架构",
+      "压缩速度极慢（最高级别仅 0.06 MB/s），不适合实时或高频写入场景"
+    ],
+    "alternatives": [
+      "LZ4",
+      "Zstandard",
+      "Brotli"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并编译测试工具：`git clone https://github.com/FedNazar/KittenRed && cd KittenRed && make`",
+      "步骤2：使用内置基准测试对比不同级别下的压缩率与解压速度，验证其在特定数据集上的表现"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/FedNazar/KittenRed",
+    "githubRepo": "FedNazar/KittenRed",
+    "stars": "29",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/FedNazar/KittenRed",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-15",
+      "daysSincePush": 2,
+      "openIssues": 1,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-14"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone FedNazar/KittenRed"
+    ]
+  },
+  "passenger": {
+    "key": "passenger",
+    "name": "Passenger",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:06.623Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 10,
+    "targetAudience": "需要高级调试与性能分析功能的 .NET/C# 开发者",
+    "tagline": "免费开源的 C#/.NET IDE，内置回退调试、热重载与性能剖析",
+    "introduction": "Passenger 是一款基于 .NET 11 构建的跨平台集成开发环境，专为 C# 和 .NET 开发者设计。它核心提供了时间旅行调试（Step Back）、代码热重载以及 CPU/内存性能剖析功能，并集成了数据库管理工具 DB Deck。此外，它支持通过 MCP 协议让 AI 编码代理直接驱动 IDE 进行构建、测试和调试，且完全免费开源，无遥测数据收集。",
+    "caveats": [
+      "目前处于早期版本（如 README 提及 0.5.7），部分高级功能或特定框架支持可能不如 Visual Studio 成熟稳定。",
+      "作为独立 IDE，迁移现有大型项目的工作流可能需要适应新的快捷键和界面布局，且对非 .NET 生态的支持有限。"
+    ],
+    "alternatives": [
+      "Visual Studio",
+      "JetBrains Rider",
+      "VS Code"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://passenger-ide.net/#download 下载对应操作系统（Windows/macOS/Linux）的安装包并完成安装。",
+      "步骤2：打开一个现有的 .NET 项目，设置断点运行调试，尝试使用 'Step Back' 功能回溯执行状态，或修改代码后观察热重载效果。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/Zaneris/passenger",
+    "githubRepo": "Zaneris/passenger",
+    "stars": "2238",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/Zaneris/passenger",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-18",
+      "daysSincePush": 0,
+      "openIssues": 181,
+      "forks": 155,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.5.7",
+        "publishedAt": "2026-12-16"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone Zaneris/passenger"
+    ]
+  },
+  "geminiskills": {
+    "key": "geminiskills",
+    "name": "gemini-skills",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:08.700Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Gemini API 开发应用的 AI 工程师与全栈开发者",
+    "tagline": "Google 官方推出的 Gemini API 智能体技能库，填补模型知识滞后缺口",
+    "introduction": "该项目提供一系列针对 Gemini API、SDK 及模型交互的标准化技能包（Skills），旨在解决大语言模型因训练数据截止导致的知识滞后问题。通过注入最新最佳实践（如 Thought Signatures、新 SDK 变更等），显著提升编码助手生成正确 API 代码的能力，支持从文本生成到实时音视频流的全场景开发。",
+    "caveats": [
+      "依赖特定的 Agent Skills 运行时环境（如 npx skills 或 ctx7），非通用 Python/JS 库，需配合支持该协议的 IDE 或 CLI 工具使用",
+      "部分高级功能（如 Live API、Omni Flash）涉及特定模型版本和权限，需确保 Google Cloud 项目已启用相应配额"
+    ],
+    "alternatives": [
+      "Anthropic Claude Code Skills",
+      "OpenAI Assistants API Docs"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `npx skills add google-gemini/gemini-skills --list` 查看可用技能列表，确认环境支持",
+      "步骤2：执行 `npx skills add google-gemini/gemini-skills --skill gemini-api-dev` 安装核心开发技能，并在支持 Skills 的编辑器中尝试让 AI 生成一段包含结构化输出的 Gemini 调用代码"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/google-gemini/gemini-skills",
+    "githubRepo": "google-gemini/gemini-skills",
+    "stars": "6221",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/google-gemini/gemini-skills",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-18",
+      "daysSincePush": 0,
+      "openIssues": 24,
+      "forks": 660,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx skills add google-gemini/gemini-skills --list",
+      "npx skills add google-gemini/gemini-skills --skill gemini-api-dev",
+      "npx ctx7 skills install /google-gemini/gemini-skills",
+      "npx ctx7 skills install /google-gemini/gemini-skills gemini-api-dev"
+    ]
+  },
+  "vocci": {
+    "key": "vocci",
+    "name": "Vocci",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:10.538Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 15,
+    "targetAudience": "需要频繁会议记录并自动化后续任务的高管或开发者",
+    "tagline": "将对话实时转化为AI可执行任务的智能录音戒指",
+    "introduction": "Vocci Ring是一款硬件与软件结合的垂直领域工具，通过佩戴式设备捕捉会议和灵感对话。它利用本地或云端AI引擎将语音转为转录文本和摘要，并支持一键触发Claude、Codex等Agent的工作流，实现从“听到”到“做到”的闭环。",
+    "caveats": [
+      "依赖配套App及云服务同步，离线场景下功能受限且存在隐私数据上传风险",
+      "作为专用硬件，初期投入成本高（通常数百美元），且续航受连续录音时长限制"
+    ],
+    "alternatives": [
+      "Plaud Note",
+      "Limitless Pendant"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网购买硬件并下载配套移动端App，完成蓝牙配对与账号注册",
+      "步骤2：在模拟会议中双击戒指开始录音，结束后检查自动生成的摘要，并尝试配置一个基于该摘要自动生成邮件草稿的Workflow"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://vocci.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn.shopify.com/oxygen-v2/62912/180622/369287/5454667/assets/hero-desk-BTkIFpm5.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "layerpx": {
+    "key": "layerpx",
+    "name": "LayerPx",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:11.619Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "需要快速将杂乱想法转化为结构化计划的项目管理者或自由职业者",
+    "tagline": "粘贴杂乱想法，自动生成可协作的结构化计划树",
+    "introduction": "LayerPx 是一款基于 AI 的生产力工具，核心功能是将用户输入的无序文本或想法自动解析并生成层级分明的计划树。它支持树状、列表和看板三种视图切换，并能与 ChatGPT 等对话界面集成，使生成的计划直接保存至协作面板，而非淹没在聊天记录中。",
+    "caveats": [
+      "目前无公开 API 或本地部署版本，完全依赖云端服务，对网络环境有要求",
+      "AI 生成的计划结构质量高度依赖输入文本的清晰度，复杂逻辑可能需要多次手动调整"
+    ],
+    "alternatives": [
+      "Notion AI",
+      "Taskade"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 layerpx.com 官网，使用邮箱或第三方账号注册并登录",
+      "步骤2：在主界面粘贴一段杂乱的待办事项或项目想法，观察系统如何将其拆解为带有层级关系的计划树，并尝试切换“树状/列表/看板”视图体验不同视角"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://layerpx.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://layerpx.com/assets/og/layerpx-1200x630.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "openii": {
+    "key": "openii",
+    "name": "OpenII",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:12.443Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "复古计算爱好者、硬件开发者及模拟器作者",
+    "tagline": "基于洁净室重写的 Apple IIe 兼容固件，提供可自由分发的 ROM 镜像。",
+    "introduction": "OpenII 是一个独立编写的增强型 Apple IIe 主板固件替代方案，旨在解决原始 ROM 的版权限制问题。它通过严格的洁净室流程（研究、规范、实现分离）从公开文档和行为测量中重建了 99% 的功能兼容性，包括 BASIC 解释器、图形例程和机器语言监视器。该项目以 MIT 协议开源，生成的 16 KiB ROM 镜像可直接用于替换物理芯片或集成到模拟器中，无需获取受版权保护的原始二进制文件。",
+    "caveats": [
+      "构建过程依赖外部汇编工具 Merlin32，且需要 Python 环境，非纯代码即运行项目。",
+      "目前仅重写了主板固件，键盘、字符生成器和卡槽 ROM 仍使用原版，完整独立化尚未完成。"
+    ],
+    "alternatives": [
+      "MAME (Apple IIe BIOS)",
+      "RetroBSD",
+      "PiDuo"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆 GitHub 仓库 cshepherd/openii，确保系统已安装 Python 3 并将 Merlin32 汇编器加入 PATH 环境变量。",
+      "步骤2：运行 `python3 tools/build.py` 生成 ROM 镜像，随后在 MAME 等支持自定义 BIOS 的模拟器中加载 `dist/openii-iie-enhanced.rom` 测试启动 DOS 3.3 或 ProDOS。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://openii.gs/",
+    "githubRepo": "cshepherd/openii",
+    "stars": "8",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/cshepherd/openii",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-18",
+      "daysSincePush": 0,
+      "openIssues": 2,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "infinoforopensearch": {
+    "key": "infinoforopensearch",
+    "name": "Infino for OpenSearch",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:14.569Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要高性能混合检索的AI应用开发者与数据工程师",
+    "tagline": "基于Parquet的无服务器全文、向量及SQL混合检索引擎",
+    "introduction": "Infino是一款用Rust编写的开源检索引擎，直接在对象存储或本地磁盘的Parquet文件上构建索引。它无需独立服务器进程，通过内置的BM25算法和向量搜索能力，支持在单一数据副本上进行全文、向量及SQL混合查询，兼容OpenSearch API并可通过MCP协议集成至AI Agent工作流。",
+    "caveats": [
+      "作为嵌入式/库形式存在，缺乏传统搜索引擎的可视化监控面板和复杂的集群管理工具，运维依赖底层存储系统。",
+      "虽然宣称性能优于Lucene，但在超大规模分布式并发场景下的稳定性仍需用户自行压测验证，且目前社区生态较新，文档细节可能滞后于代码更新。"
+    ],
+    "alternatives": [
+      "Elasticsearch",
+      "Milvus",
+      "DuckDB"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网在线 Playground (infino.ai/parquet/#try) 或打开 GitHub README 中的 Colab Notebook 链接，体验对4.5万条arXiv摘要进行关键词与向量混合搜索的效果。",
+      "步骤2：在本地 Python 环境中运行 `pip install infino sentence-transformers`，使用提供的示例代码加载一个 Parquet 文件，尝试执行 `bm25_search` 和 `vector_search` SQL 语句以验证零配置索引流程。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://infino.ai/",
+    "githubRepo": "infino-ai/infino",
+    "stars": "233",
+    "license": "Apache-2.0",
+    "ogImage": "https://infino.ai/og.png?v=20260919b",
+    "canEmbed": false,
+    "demoUrl": "https://colab.research.google.com/github/infino-ai/infino/blob/main/infino-python/examples/ten_lines/01_search_in_ten_lines.ipynb",
+    "health": {
+      "pushedAt": "2026-12-18",
+      "daysSincePush": 0,
+      "openIssues": 187,
+      "forks": 41,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.1",
+        "publishedAt": "2026-12-17"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "pip install infino sentence-transformers                # or: npm install @infino-ai/infino, cargo add infino",
+      "claude mcp add infino -- npx -y @infino-ai/mcp-server  # or as an MCP server for Claude Code, Cursor, VS Code",
+      "Claude Code. `find`, ranked `search` and SQL over an Infino index of your repositories, so"
+    ]
+  },
+  "dshplugins": {
+    "key": "dshplugins",
+    "name": "dsh-plugins",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:16.370Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "使用 DeepSeek Harness 并行运行多个编码代理的开发者",
+    "tagline": "为 DeepSeek Harness 提供看板、会话交接与 YAML 工作流的插件套件",
+    "introduction": "dsh-plugins 是一组专为 DeepSeek Harness (DSH) 设计的 TypeScript 插件，旨在优化多代理并行开发体验。它通过引入 Kanban 看板侧边栏、聚焦式会话工作区以及 Git 代码审查界面，帮助用户高效管理运行中的代理状态并快速响应审批请求。此外，该套件支持基于 YAML 的确定性工作流重跑和后台脚本调度，同时保持对模型上下文的最小干扰。",
+    "caveats": [
+      "强依赖特定版本的 DeepSeek Harness（目前处于 Alpha 阶段），上游变更可能导致插件失效或需要频繁更新适配。",
+      "要求 Node.js 版本至少为 24.22.3 或 26.13.1，旧环境无法直接运行。"
+    ],
+    "alternatives": [
+      "Claude Code",
+      "Cursor"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已安装兼容版本的 DeepSeek Harness 及 Node.js >= 24.22.3，通过 npm install @lukstei/dsh-client-kanban 等命令安装核心插件包。",
+      "步骤2：启动 DSH Web 客户端，观察左侧是否出现仅显示活跃/待处理会话的 Kanban 侧边栏，并尝试在一个会话中触发代理停止以测试标签页图标通知功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://lukstei.com/dsh-plugins/",
+    "githubRepo": "lukstei/dsh-plugins",
+    "stars": "9",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/lukstei/dsh-plugins",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-17",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "ateve": {
+    "key": "ateve",
+    "name": "Ateve",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:16.430Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要低成本高精度搜索API的AI应用开发者",
+    "tagline": "面向AI智能体的高性价比实时搜索与验证实时数据API",
+    "introduction": "Ateve 是一个专为 AI 智能体设计的搜索 API，旨在提供比 Exa 等竞品更具成本效益的实体级实时数据检索服务。它通过动态结合 Chunk、Fact 和 Entity 索引技术，实现查询感知的上下文压缩，在大幅降低 Token 消耗的同时保持高准确率。该产品强调亚秒级检索性能与企业级安全合规（如零数据保留），适用于需要实时验证事实的生产环境工作负载。",
+    "caveats": [
+      "目前无公开 GitHub 仓库或详细文档，主要依赖官网信息，集成前需确认 API 稳定性与具体限制",
+      "宣称的“比 Exa 便宜”及基准测试数据均为厂商自测，实际效果可能因查询类型而异"
+    ],
+    "alternatives": [
+      "Exa",
+      "Tavily"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://ateve.ai/ 并点击 'Get Started' 或类似按钮注册账户以获取 API Key",
+      "步骤2：查阅官网提供的 API 文档（如有）或使用 Postman/curl 发送一个简单的事实性查询请求，对比返回结果的准确性与响应速度"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://ateve.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "bugscoutsqatech": {
+    "key": "bugscoutsqatech",
+    "name": "Bug Scouts (QA.tech)",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:17.659Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要自动化PR回归测试的工程团队",
+    "tagline": "基于AI智能体的PR动态回归与探索性测试平台",
+    "introduction": "QA.tech通过连接GitHub或GitLab，在每次Pull Request创建时自动触发AI智能体对预览环境进行回归和探索性测试。它能区分新引入的缺陷与既有问题，并在代码审查前提供包含截图、日志和网络活动的详细验证结果，从而加速合并决策并减少人工QA负担。",
+    "caveats": [
+      "依赖外部CI/CD流程生成稳定的PR预览环境（Preview Deployment），若本地开发无此配置则无法使用核心功能",
+      "作为SaaS服务，需授权访问代码仓库及部署环境，对数据隐私敏感的企业需评估合规风险"
+    ],
+    "alternatives": [
+      "Meticulous AI",
+      "Reflect",
+      "Playwright (自建)"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网点击 'Get Started' 或使用 GitHub/GitLab OAuth 登录并安装应用",
+      "步骤2：在一个已有 PR 预览环境的仓库中提交一个修改 UI 逻辑的 PR，观察 QA.tech 机器人是否在评论区返回测试结果与截图"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://qa.tech/product/pr-testing",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://qa.tech/og/product-pr-testing.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "clueso": {
+    "key": "clueso",
+    "name": "Clueso",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:20.449Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要快速制作产品演示、营销视频或培训内容的团队",
+    "tagline": "基于AI代理的自动化视频创作与剪辑平台",
+    "introduction": "Clueso 是一个面向团队的智能视频创作平台，通过 AI Agent 自动完成从脚本生成、配音到剪辑的全流程。它支持将录屏、文档或创意描述直接转化为高质量的产品演示和营销视频，大幅降低非专业用户的制作门槛。",
+    "caveats": [
+      "依赖浏览器扩展进行录屏，对部分复杂 Web 应用的兼容性可能有限",
+      "AI 生成的配音和剪辑风格虽高效，但精细度可能不及专业人工后期"
+    ],
+    "alternatives": [
+      "Synthesia",
+      "Descript"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.clueso.io/ 并注册账号，下载并安装其浏览器扩展以启用录屏功能",
+      "步骤2：尝试使用“Record the screen yourself”功能录制一段简单的产品操作，观察 Clueso 如何自动生成脚本、配音并剪辑成完整视频"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.clueso.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.clueso.io/og/default-v3.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "math30": {
+    "key": "math30",
+    "name": "Math 3.0",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:20.625Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望系统自学数学并验证证明严谨性的学生与研究者",
+    "tagline": "从基础算术到前沿研究的Lean形式化验证数学自学手册",
+    "introduction": "Math 3.0 提供一套覆盖从小学计数到当前研究领域的完整数学系列书籍，所有定理均附带完整证明。其核心特色在于利用 Lean 证明助手对每个正式陈述进行计算机自动检查，确保内容的逻辑严密性。项目支持多语言（英语/越南语）及多种格式（PDF/EPUB），旨在为自学者提供统一符号体系下的连贯学习路径。",
+    "caveats": [
+      "目前仅部分基础教育阶段（S1-S15）内容完全可用，高等数学及前沿研究卷（如线性代数、分析等）大多处于“计划中”或“未发布”状态。",
+      "作为静态文档集合，缺乏交互式练习反馈机制，需自行下载 PDF/EPUB 或在网页端阅读，无法像传统在线课程那样实时批改作业。"
+    ],
+    "alternatives": [
+      "OpenStax",
+      "Khan Academy"
+    ],
+    "scenarios": [
+      "teaching",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://math3.tamnd.com/，在 'School' 板块选择已完成的章节（如 S1 Numbers to 100），点击 'Read PDF' 或 'EPUB' 下载查看。",
+      "步骤2：浏览 GitHub 仓库 tamnd/math3-handbook 中的 roadmap.yaml 文件，了解未来即将发布的大学及研究生级别数学卷的规划进度。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 80,
+    "directUrl": "https://math3.tamnd.com/",
+    "githubRepo": "tamnd/math3-handbook",
+    "stars": "9",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/tamnd/math3-handbook",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-18",
+      "daysSincePush": 0,
+      "openIssues": 72,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.28",
+        "publishedAt": "2026-12-18"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "uv tool install git+https://github.com/tamnd/math3-agent@v0.1.0"
+    ]
+  },
+  "impulseai": {
+    "key": "impulseai",
+    "name": "Impulse AI",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:21.306Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "无ML经验但拥有结构化数据的企业团队或开发者",
+    "tagline": "自主机器学习工程师智能体，自动完成数据清洗、模型训练与部署",
+    "introduction": "Impulse AI 是一个自主机器学习工程智能体，旨在将原始数据转化为专用AI模型。它自动化执行数据预处理、多模型并行训练评估及一键部署流程，无需用户具备机器学习专业知识。该引擎在 OpenAI MLE-bench 基准测试中表现优异，尤其在处理复杂 Kaggle 竞赛任务时展现出超越传统方法的效率。",
+    "caveats": [
+      "核心引擎为专有闭源软件，GitHub 仓库仅包含基准测试结果证据而非可运行代码",
+      "虽然建模和测试免费，但模型部署至其基础设施可能产生后续使用费用"
+    ],
+    "alternatives": [
+      "H2O.ai Driverless AI",
+      "DataRobot"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 impulselabs.ai 注册账号并上传一份小型结构化数据集（如 CSV）",
+      "步骤2：启动自动建模流程，观察系统如何自动清洗数据、选择算法并生成性能报告"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.impulselabs.ai/",
+    "githubRepo": "impulse-ai/mlebench-medals",
+    "stars": "2",
+    "license": null,
+    "ogImage": "https://www.impulselabs.ai/og/home-ae5ff0eed6.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-10-27",
+      "daysSincePush": 52,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "slowing"
+    },
+    "quickCommands": []
+  },
+  "ainaring": {
+    "key": "ainaring",
+    "name": "Aina Ring",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:22.603Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 15,
+    "targetAudience": "深度使用 Apple 生态且追求无感交互的效率极客",
+    "tagline": "带屏拨杆的 AI 戒指，一拨批准下一步",
+    "introduction": "Aina Ring 是一款集成微型 OLED 屏幕与物理拨杆的智能穿戴设备，旨在通过手势快速确认或执行 AI 建议的下一步操作。它依赖 iPhone 和 Mac 端应用进行数据同步与指令下发，利用本地学习用户习惯提供上下文相关的快捷动作（如接听电话、控制媒体、批准日程），实现脱离手机屏幕的极简交互闭环。",
+    "caveats": [
+      "硬件门槛高：必须同时拥有 iPhone (iOS 18+) 和 Mac (macOS 15+)，且需购买实体戒指及充电底座，无法单独作为软件体验。",
+      "功能受限：目前仅支持苹果生态，不支持 Android 或 Windows；IPX5 防水等级意味着不能游泳或淋浴时佩戴。"
+    ],
+    "alternatives": [
+      "Oura Ring",
+      "Apple Watch"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.aina.com/ 查看预购信息，确认自身设备符合 iOS 18+ 和 macOS 15+ 要求。",
+      "步骤2：若已持有硬件，安装 Aina iPhone App 并配对戒指，在 Mac 上安装配套客户端以启用 Mac Controls 功能，尝试通过拇指拨动批准一个日历提醒或接听来电。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.aina.com/faq.html",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.aina.com/img/aina-ring-orange-hand-share-card.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "homoplantus": {
+    "key": "homoplantus",
+    "name": "HomoPlantus",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:25.319Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 3,
+    "targetAudience": "希望交换植物并获取养护建议的园艺爱好者",
+    "tagline": "基于地理位置的植物交换与智能养护日记平台",
+    "introduction": "HomoPlantus 是一个结合本地化植物交换（Swap/Give/Sell）与数字化养护管理的垂直社区平台。其核心功能包括基于地图的就近交易、随株过户的历史记录，以及名为“Coach Vert”的智能助手，提供拍照诊断、A-E级适应性评分及个性化浇水施肥提醒。",
+    "caveats": [
+      "目前主要活跃用户集中在法国地区，其他地区的交换资源可能极度匮乏或不可用",
+      "作为 Web 应用，缺乏原生 App 的后台推送稳定性，依赖浏览器通知权限"
+    ],
+    "alternatives": [
+      "Planta",
+      "PictureThis"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 homoplantus.com，使用邮箱注册账号并允许位置权限以查看附近的植物列表",
+      "步骤2：尝试上传一张家中植物的照片，体验 AI 诊断功能及查看该物种的 PlantaScore 适应性评级"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://homoplantus.com/en-US",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://homoplantus.com/images/og/default-en.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "plumbline": {
+    "key": "plumbline",
+    "name": "Plumbline",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:07:26.916Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要审计 MCP 服务器安全性的企业安全团队或开发者",
+    "tagline": "通过沙箱实测与公开日志验证 MCP 服务器行为的安全平台",
+    "introduction": "Plumbline 是一个专注于 Model Context Protocol (MCP) 服务器安全验证的平台。它通过在隔离沙箱中实际运行服务器，监控文件、进程及网络连接行为，并结合静态代码扫描与人工专家复核，生成可验证的安全审计报告。所有结论均记录在公开的不可篡改日志中，旨在为发布者提供信任背书，并帮助企业快速完成安全合规审查。",
+    "caveats": [
+      "目前主要面向企业级安全合规场景，个人开发者若仅用于本地调试可能功能过剩且流程较重。",
+      "依赖其专有沙箱环境进行动态分析，对于极度复杂或依赖特定硬件/网络环境的 MCP 服务器可能存在兼容性盲区。"
+    ],
+    "alternatives": [
+      "Snyk",
+      "Socket.dev"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 plumblinesecurity.com，点击 'Check any server for free' 入口，输入待测试的 MCP 服务器名称或 GitHub 仓库链接。",
+      "步骤2：等待系统执行静态扫描与沙箱动态运行（通常需几分钟），查看生成的工具列表、声明标签以及具体的行为发现（如异常网络请求或文件写入）。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://plumblinesecurity.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
