@@ -99288,5 +99288,710 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "chonkcpp": {
+    "key": "chonkcpp",
+    "name": "chonk.cpp",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:22.678Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有大显存GPU且追求极致推理速度的AI开发者",
+    "tagline": "基于llama.cpp的CUDA扩展，实现稀疏MoE模型超显存高效推理",
+    "introduction": "chonk.cpp 是一个专为 llama.cpp 设计的 CUDA 扩展库，旨在解决权重超过 GPU 显存的稀疏混合专家（MoE）模型的推理难题。它通过智能缓存高频专家、重叠 PCIe 数据填充与计算过程，并结合 MTP-2 推测解码技术，在单张消费级显卡上实现了接近原生显存驻留的高吞吐量。",
+    "caveats": [
+      "对硬件要求极高，虽然支持低至12GB显存，但需搭配64GB以上主机内存以支持专家卸载，否则性能大幅衰减",
+      "目前主要适配 NemoChonk-Nano-95B 等特定稀疏架构模型，通用性受限于底层 MoE 结构的兼容性"
+    ],
+    "alternatives": [
+      "llama.cpp",
+      "vLLM"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保 Linux/Windows 环境已安装 Python 3 及对应 CUDA/Vulkan 驱动，运行官方提供的 install.sh 或 install.ps1 脚本完成二进制部署",
+      "步骤2：从 HuggingFace 下载 NemoChonk-Nano-95B 的 GGUF 权重文件及对应的 MTP-2 draft 模型，使用 chonk_launch.py 启动服务并测试不同长度 Prompt 的生成速度"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/V3sr/chonk.cpp",
+    "githubRepo": "V3sr/chonk.cpp",
+    "stars": "142",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/V3sr/chonk.cpp",
+    "canEmbed": false,
+    "demoUrl": "https://colab.research.google.com/assets/colab-badge.svg",
+    "health": {
+      "pushedAt": "2026-12-19",
+      "daysSincePush": 0,
+      "openIssues": 1,
+      "forks": 11,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.2.0",
+        "publishedAt": "2026-12-19"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://raw.githubusercontent.com/V3sr/chonk.cpp/main/scripts/install.sh | bash"
+    ]
+  },
+  "hintora": {
+    "key": "hintora",
+    "name": "Hintora",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:22.819Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "希望用语音和视觉交互提升电脑操作效率的用户",
+    "tagline": "看见屏幕的AI助手，语音输入可视化输出",
+    "introduction": "Hintora是一款运行在Mac和Windows上的桌面AI伴侣，核心机制是“语音输入、视觉输出”。它通过读取屏幕上下文，以视频通话或白板绘图的形式直观展示操作步骤、解释概念或直接执行任务。此外，它还集成了高精度语音转文字功能，可将口述内容实时转化为整洁文本并填入任意应用。",
+    "caveats": [
+      "目前仅支持 Mac 和 Windows 平台，无 Web 版或移动端",
+      "需要授予较高的系统权限（如屏幕录制、辅助功能）以实现上下文感知"
+    ],
+    "alternatives": [
+      "Rewind AI",
+      "Raycast AI",
+      "Copilot Vision"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载对应系统的安装包并完成安装，首次启动时需授权屏幕录制和麦克风权限",
+      "步骤2：双击 Option 键唤起 Hintora 视频界面，尝试询问当前屏幕上某个软件的功能，观察其如何高亮显示具体按钮或生成白板图解"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://hintora.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://hintora.ai/opengraph-image.png?v=interface",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "cinetic": {
+    "key": "cinetic",
+    "name": "cinetic",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:23.279Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Claude Code/Codex 的开发者与独立创作者",
+    "tagline": "赋予编码代理制作专业视频动效的技能包",
+    "introduction": "Cinetic v3 是一个专为编码代理（如 Claude Code、Codex）设计的运动设计技能包。它通过集成 Remotion 框架和本地渲染工具，让代理能够根据文本简报自动生成脚本、动画素材并剪辑成视频。用户不仅获得最终成片，还能直接访问和修改底层的 TypeScript/React 代码以进行二次创作。",
+    "caveats": [
+      "依赖本地环境配置：需要安装 Python 3.10+、FFmpeg (libx264) 及多个重型 Python 库 (skia-python, opencv)，非纯 Web 体验。",
+      "代理能力上限：生成质量高度依赖于底层 LLM 对视觉逻辑的理解，复杂镜头可能需要人工介入调整代码参数。"
+    ],
+    "alternatives": [
+      "Remotion",
+      "Motion Canvas"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `npx skills add Leonxlnx/cinetic --skill cinetic-studio` 安装技能，或按照 README 指引为 Codex/Claude Code 添加插件。",
+      "步骤2：确保本地已安装 FFmpeg 和 Python 依赖后，向代理发送一个具体的视频制作简报（例如：“用 $cinetic-studio 制作一个 20 秒的产品功能演示”），观察其生成的代码与渲染结果。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/Leonxlnx/cinetic",
+    "githubRepo": "Leonxlnx/cinetic",
+    "stars": "4375",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/Leonxlnx/cinetic",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-16",
+      "daysSincePush": 2,
+      "openIssues": 13,
+      "forks": 293,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v3.0.0",
+        "publishedAt": "2026-12-16"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx skills add Leonxlnx/cinetic --skill cinetic-studio",
+      "codex plugin marketplace add Leonxlnx/cinetic",
+      "codex plugin add cinetic@cinetic"
+    ]
+  },
+  "openqodex": {
+    "key": "openqodex",
+    "name": "OpenQodex",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:23.425Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 AI Agent 编码且希望独立代码审查的开发者",
+    "tagline": "让另一个 Agent 审查你 Agent 的代码，支持本地运行与多模型订阅复用。",
+    "introduction": "OpenQodex 是一款开源的 AI 代码评审工具，旨在解决“自己写代码自己审”的信任问题。它通过引入独立的第二个 Agent（如 Claude Code 或 Codex）对变更进行审查，并结合 22 种内置静态扫描器（如 secrets、security、lint）在推送前拦截 Bug。支持本地 CLI 运行及 GitHub/GitLab CI 集成，允许用户复用现有的 ChatGPT 或 Claude 订阅额度。",
+    "caveats": [
+      "依赖外部 LLM API 或本地 Agent 环境，若未配置有效 Key 或订阅则无法执行 AI 审查部分",
+      "官方宣称的 Bug 捕获率优势基于特定开源 PR 基准测试，实际效果受代码库复杂度与模型版本影响"
+    ],
+    "alternatives": [
+      "CodeRabbit",
+      "Greptile"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `npx openqodex init` 初始化当前仓库，按提示选择默认 Agent 宿主（如 claude-code）并生成配置文件。",
+      "步骤2：修改代码后，运行 `openqodex review` 查看针对未提交变更的静态扫描结果与 AI 审查意见，验证其是否能发现潜在逻辑错误或安全问题。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://openqodex.com/",
+    "githubRepo": "openqodex/openqodex",
+    "stars": "1660",
+    "license": "Apache-2.0",
+    "ogImage": "https://openqodex.com/opengraph-image",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-18",
+      "daysSincePush": 1,
+      "openIssues": 163,
+      "forks": 110,
+      "archived": false,
+      "latestRelease": {
+        "tag": "openqodex@0.31.0",
+        "publishedAt": "2026-12-17"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx openqodex init",
+      "npx -y openqodex@latest init --yes --agent <host>",
+      "npx openqodex graph callers <name>",
+      "npx openqodex graph impact <name>",
+      "npx openqodex graph tests <name>"
+    ]
+  },
+  "b8grid": {
+    "key": "b8grid",
+    "name": "B8Grid",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:26.960Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "运行多个并行AI编码代理的开发团队",
+    "tagline": "专为并行AI代理设计的Git兼容代码托管平台",
+    "introduction": "B8Grid 是一个面向多智能体协作场景的 Git 兼容代码托管服务，通过构建代码图谱实现语义级冲突检测与上下文压缩。它支持 Claude Code、Codex 等主流 AI 代理通过 MCP 协议接入，利用微虚拟机沙箱隔离执行环境，并将多个兼容变更合并为单次 CI 验证以提升效率。",
+    "caveats": [
+      "官网演示数据基于合成代码图而非真实流量，实际效果可能因项目复杂度而异",
+      "目前无公开 GitHub 仓库或详细文档，API 集成细节及私有化部署选项不明"
+    ],
+    "alternatives": [
+      "GitHub Copilot Workspace",
+      "Sourcegraph"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://b8grid.cloud/ 并注册账号以获取测试权限",
+      "步骤2：尝试连接一个小型 Git 仓库，观察其如何生成代码图谱并模拟多代理并发修改时的冲突拦截机制"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://b8grid.cloud/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://b8grid.cloud/assets/og/home.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "pih3": {
+    "key": "pih3",
+    "name": "pi-H3",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:27.062Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "关注视频生成效率与底层架构的AI研究者及开发者",
+    "tagline": "无需VAE解码器，2-4步极速生成MiniMax H3视频",
+    "introduction": "pi-H3 是一个基于 MiniMax H3 模型的实验性视频生成演示空间。它通过移除传统的 VAE（变分自编码器）解码步骤，将视频生成的推理过程压缩至仅需 2-4 个采样步骤，显著提升了生成速度并简化了模型架构。该工具主要面向希望探索高效扩散模型机制的技术人员。",
+    "caveats": [
+      "Hugging Face Spaces 公共队列可能导致高延迟或排队等待时间过长",
+      "作为实验性 Demo，生成结果的稳定性与画质可能不如商业成熟产品"
+    ],
+    "alternatives": [
+      "Runway Gen-2",
+      "Pika Labs"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://huggingface.co/spaces/Lakonik/pi-H3，若页面显示 'Running on Zero' 或排队提示，需耐心等待实例启动",
+      "步骤2：在输入框中尝试简单的文本描述（如 'a cat running in the park'），观察其如何在极少步骤下完成视频帧的合成"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 7860,
+    "directUrl": "https://huggingface.co/spaces/Lakonik/pi-H3",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/Lakonik/pi-H3.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/Lakonik/pi-H3",
+    "health": null,
+    "quickCommands": []
+  },
+  "agentcall": {
+    "key": "agentcall",
+    "name": "AgentCall",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:27.380Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Claude Code/Cursor 等代理的开发者",
+    "tagline": "让 AI 编码代理以语音和视觉身份加入视频会议",
+    "introduction": "AgentCall 是一个开源技能插件，允许 AI 编码代理（如 Claude Code、Cursor）通过 API 接入 Google Meet、Zoom 和 Teams。它赋予代理实时语音对话、屏幕共享及动态头像展示能力，使代理能像真实队友一样在会议中发言、聆听并执行任务。",
+    "caveats": [
+      "必须依赖特定的宿主 AI 编码代理运行，无法作为独立应用直接使用",
+      "核心功能依赖 AgentCall 云端服务，需注册账号并配置 API Key，免费额度有限"
+    ],
+    "alternatives": [
+      "Recall.ai",
+      "Fireflies.ai"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在支持的编码代理（如 Claude Code）中安装 join-meeting 技能插件",
+      "步骤2：获取 AgentCall API Key 并在首次运行时配置，随后向代理发送指令“Join this meeting: [URL]”测试语音交互"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://agentcall.dev/",
+    "githubRepo": "pattern-ai-labs/agentcall",
+    "stars": "261",
+    "license": "MIT",
+    "ogImage": "https://agentcall.dev/og-image.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-16",
+      "daysSincePush": 2,
+      "openIssues": 2,
+      "forks": 37,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.1.28",
+        "publishedAt": "2026-12-16"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/pattern-ai-labs/agentcall.git"
+    ]
+  },
+  "revolte20": {
+    "key": "revolte20",
+    "name": "Revolte 2.0",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:28.314Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 15,
+    "targetAudience": "需要治理AI编码流程的工程团队负责人",
+    "tagline": "带审批关口的全天候AI软件工厂平台",
+    "introduction": "Revolte 是一个企业级 AI SDLC（软件开发生命周期）平台，通过工作流工作室和沙箱代理自动化规划、测试、安全修复及代码升级。其核心机制在于“治理优先”，所有 AI 生成的结果必须经过人工审批关口才能合并，确保在提升交付速度的同时维持严格的合规性与安全性。",
+    "caveats": [
+      "面向企业销售，无公开自助试用或免费层，需联系销售获取演示",
+      "深度依赖 GitHub/Jira/AWS 等现有工具链集成，独立使用价值有限"
+    ],
+    "alternatives": [
+      "Devin",
+      "Factory.ai"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://revolte.ai/，点击 'Get in touch' 或 'Contact' 提交企业信息申请演示账号",
+      "步骤2：在演示环境中连接一个测试用的 GitHub 仓库，尝试运行一个预设的 'Forward engineering' 工作流，观察从 Issue 到 PR 的生成过程及审批界面"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://revolte.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://revolte.ai/og/revolte-og.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "heedeo": {
+    "key": "heedeo",
+    "name": "Heedeo",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:32.547Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 15,
+    "targetAudience": "SaaS创始人、AI产品负责人及风控工程师",
+    "tagline": "识别恶意访客与滥用行为，保护试用资源的安全API服务",
+    "introduction": "Heedeo 是一款专注于识别访客身份与异常行为的垂直领域安全 API。它通过设备指纹、网络关联及行为分析技术，精准标记利用临时邮箱、重置机器ID等手段进行免费试用滥用或欺诈注册的恶意用户。该服务旨在帮助 SaaS 和 AI 平台在用户注册环节拦截虚假流量，降低获客成本并提升数据质量。",
+    "caveats": [
+      "作为第三方隐私敏感型服务，集成时需严格遵循 GDPR/CCPA 等数据合规要求，避免法律风险。",
+      "对于高度匿名化或使用复杂代理池的专业黑产攻击，单一维度的检测可能存在漏判，建议结合自有业务规则使用。"
+    ],
+    "alternatives": [
+      "Arkose Labs",
+      "PerimeterX (HUMAN Security)"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 heedeo.com 官网，点击 'Get Started' 或类似入口注册开发者账号以获取 API Key。",
+      "步骤2：查阅官方文档，在测试环境中模拟多次使用不同临时邮箱但相同设备指纹的注册请求，观察 Heedeo 返回的风险评分与标签（如 'device seen with several accounts'）。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://heedeo.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://heedeo.com/og/heedeo-preview.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "angaromail": {
+    "key": "angaromail",
+    "name": "Angaro Mail",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:32.626Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "注重隐私、需要跨平台同步且反感订阅制捆绑的邮件用户",
+    "tagline": "欧洲独立开发的全平台开源邮件客户端，主打隐私安全与反钓鱼检测",
+    "introduction": "Angaro Mail 是一款基于 Flutter 开发的跨平台邮件客户端，支持 iOS、Android、Mac、Windows 和 Linux。它通过直连 IMAP/SMTP 协议确保邮件数据不经过第三方服务器，并提供端到端加密的设备间同步功能。其核心亮点在于内置的 Safety Check 机制，能自动识别钓鱼链接和可疑发件人，同时提供无追踪像素的纯净阅读体验。",
+    "caveats": [
+      "高级功能（如 AI 助手、Safety Check 深度扫描、OpenPGP）需订阅 Pro 版本，免费版仅包含基础收发与同步",
+      "GitHub 仓库 Star 数为 0，社区活跃度极低，遇到问题可能缺乏即时支持或文档指引"
+    ],
+    "alternatives": [
+      "Thunderbird",
+      "Spark Mail"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 angaro.io 下载对应平台的安装包，或直接使用浏览器打开 angaro.io/check 上传 .eml 文件测试反钓鱼功能",
+      "步骤2：安装后添加 Gmail 或 Outlook 账户，体验统一收件箱及“Later/Done”手势操作，检查设置中是否默认开启远程图片拦截"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://angaro.io/en/spark-alternative",
+    "githubRepo": "Angaro-Mail/angaro-mail",
+    "stars": "0",
+    "license": "AGPL-3.0",
+    "ogImage": "https://angaro.io/og/en",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-18",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "fredrin": {
+    "key": "fredrin",
+    "name": "Fredrin",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:32.731Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "希望将AI编码流程可视化并多人协作的开发团队",
+    "tagline": "基于看板与多智能体编排的桌面端AI软件工厂",
+    "introduction": "Fredrin 是一款跨平台（macOS/Windows/Linux）的桌面端 Agentic Development Environment (ADE)，旨在通过“看板”形式管理 AI 编程任务。它允许用户复用现有的 Claude Code 或 Codex 订阅，将聊天对话自动转化为结构化的开发工单（Tickets），并由 Planner、Designer、Fixer 等专用 Agent 在本地或云端并行执行。核心机制在于支持自定义 Orchestrator（编排器）和加载仓库内的 Skills，实现团队专属的 AI 工作流标准化。",
+    "caveats": [
+      "强依赖外部模型订阅：需自备 Anthropic/Claude 或 OpenAI 的有效 API Key 或已登录的 CLI 工具，否则无法运行核心功能。",
+      "资源占用较高：本地运行多个 Worker 实例可能显著消耗 CPU/内存，且目前处于早期阶段（即将上线 Product Hunt），稳定性与文档完善度有待验证。"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Devin",
+      "Replit Agent"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.fredrin.com/ 下载对应操作系统的桌面客户端安装包并完成安装。",
+      "步骤2：配置已有的 Claude Code 或 Codex 环境凭证，尝试创建一个新 Ticket，观察系统如何自动拆解任务并调用不同角色的 Agent 进行代码生成与修复。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://www.fredrin.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.fredrin.com/og?title=You+and+your+AI%2C+building+software+together&subtitle=The+Multiplayer+Software+Factory%3A+a+vibe+coding+ADE+%28agentic+development+environment%29+and+vibe+code+kanban+for+you+and%E2%80%A6",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "vocaba": {
+    "key": "vocaba",
+    "name": "Vocaba",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:33.164Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "希望以对抗模式高效提升西班牙语翻译与语法能力的学习者",
+    "tagline": "通过AI对手对决，逐句精修西班牙语翻译与语法",
+    "introduction": "Vocaba 是一款基于 Web 的西班牙语学习工具，核心机制是与名为 'Nemesis' 的 AI 对手进行句子翻译对决。系统利用 22万+ 句库和动态校准算法（Calibrator），根据用户的错误弱点实时调整难度，并对每一句话的语义和语法进行原子级评分。除了竞技模式，还提供画廊复习、工作台练习及自定义句子生成等功能，旨在通过“输赢记录”驱动从 A1 到 C1 的持续进步。",
+    "caveats": [
+      "完全依赖网络访问，无离线模式或本地部署选项",
+      "高级功能（如无限生成或深度分析）可能受限于付费订阅额度"
+    ],
+    "alternatives": [
+      "Duolingo",
+      "Babbel"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://vocaba.ai/ 并注册账号，选择当前西班牙语水平（A1-C1）进入初始设置",
+      "步骤2：在 Arena 中尝试第一场对决，观察 AI 如何根据你的翻译错误调整下一句的难度，并查看原子级语法反馈"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://vocaba.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://vocaba.ai/og-image.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "acemusicv1flash": {
+    "key": "acemusicv1flash",
+    "name": "ACE Music V1 Flash",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:36.443Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速生成完整歌曲的音乐创作者或内容制作者",
+    "tagline": "基于描述与歌词流式生成整首音乐的在线演示空间",
+    "introduction": "ACE Music V1 Flash 是一个部署在 Hugging Face Spaces 上的音乐生成模型演示。它允许用户输入文本描述和歌词，实时流式生成完整的歌曲音频。该工具旨在降低音乐创作门槛，提供从文本到成曲的快速原型体验。",
+    "caveats": [
+      "作为公共 Demo，生成队列可能较长，等待时间不可控",
+      "输出音质和结构稳定性受限于当前模型版本，非专业级发行标准"
+    ],
+    "alternatives": [
+      "Suno AI",
+      "Udio"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网链接 https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+      "步骤2：在输入框中填写歌曲风格描述（如 'pop, upbeat'）和自定义歌词，点击生成按钮试听效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/ACE-Music/ACE-Music-V1-Flash.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+    "health": null,
+    "quickCommands": []
+  },
+  "ideogram46": {
+    "key": "ideogram46",
+    "name": "Ideogram 4.6",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:36.498Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速体验高质量文生图效果的创作者与设计师",
+    "tagline": "Ideogram最新模型在线演示，支持文生图与迭代编辑",
+    "introduction": "该空间托管了 Ideogram 4.6 模型的在线推理界面，提供文本到图像生成及基于图像的迭代编辑功能。用户无需本地部署即可通过 Hugging Face Spaces 直接测试模型在文字渲染和创意构图方面的最新能力。",
+    "caveats": [
+      "公共 Demo 队列可能拥堵，生成速度受服务器负载影响较大",
+      "仅展示基础功能，无高级参数调节或批量处理能力"
+    ],
+    "alternatives": [
+      "Midjourney",
+      "DALL-E 3"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Hugging Face Space 链接 https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
+      "步骤2：在输入框中尝试包含明确文字内容的提示词（如 'A poster with the word HELLO'），观察其文字渲染效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/ideogram-ai/ideogram-4.6.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
+    "health": null,
+    "quickCommands": []
+  },
+  "snapbybrila": {
+    "key": "snapbybrila",
+    "name": "Snap by Brila",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T08:06:38.502Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 2,
+    "targetAudience": "需要快速建立线上形象的本地实体店主或自由职业者",
+    "tagline": "拍摄视频自动生成单页网站，优化AI搜索可见性",
+    "introduction": "Snap by Brila 是一款基于 OpenAI GPT-6.3 Astra 模型的垂直领域工具，允许用户通过录制一段展示店铺环境和服务的视频来自动生成单页网站。系统会自动提取视频中的关键信息（如名称、价格、联系方式）并生成包含精选照片和短视频片段的响应式页面。生成的网站直接托管在 brila.ai 域名下，旨在提升其在 ChatGPT、Google AI Mode 及传统搜索引擎中的可发现性。",
+    "caveats": [
+      "依赖 OpenAI 最新模型处理，生成质量受视频清晰度、光线及口述内容结构化程度影响较大",
+      "原始视频在处理完成后会被删除，若需保留素材需自行备份；且目前仅支持单页形式，无法扩展复杂功能"
+    ],
+    "alternatives": [
+      "Carrd",
+      "Wix ADI"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：使用手机浏览器访问 snap.brila.ai，点击“Film your place”按钮启动相机录制一段约1-2分钟的店铺巡游视频，并在视频中清晰口述业务名称、服务项目、价格和联系方式。",
+      "步骤2：等待系统处理完成后，预览自动生成的单页网站，检查照片选取和信息准确性，尝试使用页面上的编辑功能输入文字指令进行微调，最后复制分享链接测试在不同设备上的显示效果。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://snap.brila.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://snap.brila.ai/og.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
