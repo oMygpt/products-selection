@@ -99993,5 +99993,739 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "espdect": {
+    "key": "espdect",
+    "name": "ESP-DECT",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:27.428Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 60,
+    "targetAudience": "具备嵌入式开发能力的无线电爱好者或极客玩家",
+    "tagline": "利用ESP32-S3软件定义无线电实现DECT无绳电话基站",
+    "introduction": "该项目通过软件定义无线电技术，将ESP32-S3的Wi-Fi射频模块重新调谐至DECT频段，使其能够作为无绳电话基站工作。它允许标准GAP DECT话机注册并进行双向语音通话、短信显示及SIP/Home Assistant集成，无需专用DECT硬件芯片。",
+    "caveats": [
+      "该设备未获电信入网许可，在授权频段发射可能违反当地无线电法规，仅限实验用途",
+      "目前仅验证了单一硬件组合（M5Stamp S3 + Gigaset A415），其他板卡或话机兼容性未知且调试难度极高"
+    ],
+    "alternatives": [
+      "FreeSWITCH",
+      "Asterisk"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并安装依赖，确保拥有ESP-IDF v6.1+环境及兼容的ESP32-S3开发板与GAP DECT话机",
+      "步骤2：编译固件烧录至ESP32，运行PC端桥接脚本，尝试让话机以默认PIN码注册并拨打测试号码验证音频通路"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/gianklug/esp-dect",
+    "githubRepo": "gianklug/esp-dect",
+    "stars": "90",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/gianklug/esp-dect",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-20",
+      "daysSincePush": 0,
+      "openIssues": 2,
+      "forks": 3,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/gianklug/esp-dect && cd esp-dect",
+      "pip install numpy pyserial"
+    ]
+  },
+  "patchbay": {
+    "key": "patchbay",
+    "name": "Patchbay",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:27.509Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "使用 Claude Code/Codex 的开发者",
+    "tagline": "本地实时可视化监控 AI 代理会话与工具调用状态",
+    "introduction": "Patchbay 是一个零依赖的单 Node.js 进程，通过读取本地磁盘上的 Claude Code 和 Codex 会话记录文件，在浏览器中提供实时的代理活动可视化面板。它能以图形化方式展示主代理及其子代理（Helpers）的任务分发、工具调用状态及等待原因，并支持对历史 Prompt 进行动画回放分析。该工具严格遵循隐私优先原则，所有数据仅在本地处理，不向外部发送任何信息，且不会干预或修改代理的运行状态。",
+    "caveats": [
+      "仅支持读取已存在的会话记录，无法直接控制或启动新的 AI 代理实例",
+      "需要本地环境安装 Node.js 20+ 版本，且必须已有 Claude Code 或 Codex 的历史运行数据才能显示内容"
+    ],
+    "alternatives": [
+      "Claude Code Native UI",
+      "LangSmith"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：确保本地已安装 Node.js 20+，并在终端运行 `npx github:ktataa/patchbay` 启动服务",
+      "步骤2：访问 http://localhost:4317，查看侧边栏列出的最近 24 小时内的会话列表，点击任意活跃会话观察其代理树状图及实时工具调用状态"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 4317,
+    "directUrl": "https://github.com/ktataa/patchbay",
+    "githubRepo": "ktataa/patchbay",
+    "stars": "32",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/ktataa/patchbay",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-20",
+      "daysSincePush": 0,
+      "openIssues": 1,
+      "forks": 3,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/ktataa/patchbay.git",
+      "npx github:ktataa/patchbay"
+    ]
+  },
+  "anarlog": {
+    "key": "anarlog",
+    "name": "anarlog",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:27.630Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "注重隐私且使用 macOS/Linux/Windows 的会议记录者",
+    "tagline": "本地优先、无机器人入会的开源 AI 会议笔记工具",
+    "introduction": "anarlog 是一款开源的本地优先会议笔记应用，通过监听设备音频而非加入会议机器人来实时转录和总结内容。它支持在 Apple Silicon Mac 上进行实时本地转录，并在其他平台提供批量 Whisper 模型处理，所有数据存储在本地 SQLite 数据库中以确保隐私安全。",
+    "caveats": [
+      "实时本地转录功能主要依赖 Apple Silicon 芯片，Intel Mac 或旧款 Windows/Linux 设备仅支持批量处理或需配置外部转录服务。",
+      "Linux 和 Windows 版本目前处于 Beta 阶段，可能存在稳定性问题或功能缺失。"
+    ],
+    "alternatives": [
+      "Granola",
+      "Otter.ai"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：macOS 用户运行 `brew install --cask anarlog` 安装；Linux/Windows 用户访问官网下载对应平台的 Beta 安装包。",
+      "步骤2：启动应用并授予麦克风权限，开启一个在线会议（如 Zoom/Teams），观察软件是否能在不添加机器人的情况下自动捕获音频并生成实时转录文本。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/fastrepl/anarlog",
+    "githubRepo": "fastrepl/anarlog",
+    "stars": "11398",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/fastrepl/anarlog",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-20",
+      "daysSincePush": 0,
+      "openIssues": 19,
+      "forks": 917,
+      "archived": false,
+      "latestRelease": {
+        "tag": "desktop_v2.0.20",
+        "publishedAt": "2026-12-18"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install --cask anarlog",
+      "cargo install --locked --path apps/cli"
+    ]
+  },
+  "gnm": {
+    "key": "gnm",
+    "name": "GNM",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:28.023Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "计算机视觉与图形学研究人员及开发者",
+    "tagline": "Google开源的高精度3D参数化人体头部模型及单目拟合工具链",
+    "introduction": "GNM提供了一套最先进的统计3D人体头部模型，支持对身份、表情和头部姿态的细粒度解耦控制。其配套的预测模块能将单张RGB图像或视频转换为高精度的3D网格，并原生支持NumPy、JAX、PyTorch和TensorFlow等多框架后端。",
+    "caveats": [
+      "目前仅开放头部模型（GNM Head），全身模型尚未发布",
+      "无在线Demo，需具备Python环境及深度学习框架基础才能运行推理"
+    ],
+    "alternatives": [
+      "FLAME",
+      "SMPL-X"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并安装依赖：`git clone https://github.com/google/GNM.git && pip install -e .`",
+      "步骤2：使用GNM Prediction模块加载一张人脸图片，运行单目拟合脚本生成对应的3D GNM Head网格数据"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/google/GNM",
+    "githubRepo": "google/GNM",
+    "stars": "3660",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/google/GNM",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-20",
+      "daysSincePush": 0,
+      "openIssues": 52,
+      "forks": 341,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone google/GNM"
+    ]
+  },
+  "ginnel": {
+    "key": "ginnel",
+    "name": "Ginnel",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:31.795Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "一次性买断",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "从 Windows 迁移至 Mac 且保留原有操作习惯的用户",
+    "tagline": "为 macOS 提供类 Windows 任务栏、开始菜单及快捷键支持",
+    "introduction": "Ginnel 是一款 macOS 增强工具，通过引入底部任务栏、开始菜单和 Alt+Tab 窗口切换器，还原 Windows 的多窗口管理体验。它支持窗口吸附、PC 风格快捷键映射（如 Ctrl+C 复制）以及菜单栏应用集成，允许用户逐项开关功能以适配个人习惯。",
+    "caveats": [
+      "仅支持 macOS 26 (Tahoe) 及以上版本，旧系统无法安装",
+      "非开源软件，采用 $29 一次性买断制（限时优惠中），无免费长期版本"
+    ],
+    "alternatives": [
+      "Bartender",
+      "Rectangle",
+      "AltTab"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://ginnel.onibaku.co.uk/ 下载并安装 .dmg 文件，确保系统已升级至 macOS 26",
+      "步骤2：启动后在设置中开启“Taskbar”和“Start Menu”，尝试使用 Win 键打开开始菜单搜索应用，或使用 Win+方向键测试窗口吸附功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://ginnel.onibaku.co.uk/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://ginnel.onibaku.co.uk/ginnel/og.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "botato": {
+    "key": "botato",
+    "name": "Botato",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:32.141Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "已拥有自定义AI Agent且频繁使用Meet/Teams的开发者或团队",
+    "tagline": "将现有AI代理无缝接入Google Meet与Teams会议",
+    "introduction": "Botato是一个中间件服务，允许用户将已有的AI代理（如Hermes、OpenClaw等）接入Google Meet和Microsoft Teams会议。它支持通过语音唤醒或@提及的方式在会议中调用代理，代理可利用其原有工具链检索信息，并以聊天文本、语音回复或屏幕共享图表的形式呈现结果。",
+    "caveats": [
+      "目前仅支持Google Meet和Teams，Zoom功能尚未上线",
+      "需要用户预先配置好具备API接口或特定集成能力的AI代理，非开箱即用的独立Agent"
+    ],
+    "alternatives": [
+      "Otter.ai",
+      "Fireflies.ai"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 bota.to 官网，注册账号并绑定你的 Google Calendar 或 Microsoft 365 账户以获取会议权限。",
+      "步骤2：创建一个测试会议，邀请 Botato 机器人加入，尝试在会议聊天中输入 '@YourAgentName' 或说出唤醒词，观察其是否能在聊天栏返回基于你已有Agent知识库的回答。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://bota.to/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://bota.to/assets/img/botato-700.webp",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "dwarfstar": {
+    "key": "dwarfstar",
+    "name": "DwarfStar",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:32.310Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有大内存Mac或NVIDIA/AMD高端显卡的本地LLM极客",
+    "tagline": "专为消费级硬件优化的窄口径大模型本地推理引擎",
+    "introduction": "DwarfStar是一个用C语言编写的轻量级原生推理引擎，旨在让DeepSeek、GLM和Qwen等特定大模型在个人电脑上高效运行。它不追求通用GGUF兼容性，而是通过深度优化特定模型的量化格式（如4-bit）和KV缓存压缩，结合SSD流式传输技术，实现在64GB以上内存设备上的流畅推理。项目支持Metal、CUDA和ROCm后端，并内置了HTTP服务器与编码代理功能，适合构建私有化AI服务。",
+    "caveats": [
+      "仅支持项目自带的特定GGUF文件，无法直接加载其他来源的标准GGUF模型",
+      "对硬件要求极高，主流消费级笔记本（<32GB RAM）难以运行核心推荐模型"
+    ],
+    "alternatives": [
+      "llama.cpp",
+      "Ollama"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库 `git clone https://github.com/antirez/ds4.git` 并根据README编译对应平台（Mac/NVIDIA/AMD）的二进制文件",
+      "步骤2：下载项目官方提供的特定模型GGUF文件（如DeepSeek V4 Flash），使用内置工具启动HTTP服务并通过curl测试基础对话响应速度"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/antirez/ds4",
+    "githubRepo": "antirez/ds4",
+    "stars": "24963",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/antirez/ds4",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-19",
+      "daysSincePush": 1,
+      "openIssues": 960,
+      "forks": 2453,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/antirez/ds4.git"
+    ]
+  },
+  "agentrail": {
+    "key": "agentrail",
+    "name": "Agentrail",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:32.972Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要监控和优化外部 AI Agent 交互体验的产品工程团队",
+    "tagline": "为被 AI 代理使用的产品提供追踪、评测与网关管控的开源基础设施",
+    "introduction": "Agentrail 是一个开源核心（Apache-2.0）平台，旨在帮助产品团队理解并优化外部 AI Agent 的使用体验。它通过 CLI 工具执行 139 项就绪性检查，利用 SDK 跨 Web、API、CLI 等表面追踪 Agent 旅程，并提供沙盒环境进行多框架模拟测试，以识别导致 Agent 失败的瓶颈。",
+    "caveats": [
+      "高级功能如概率性跨表面链接和托管式 Agent Gateway 依赖云端服务，非完全自托管闭环",
+      "CLI 检查主要基于静态规则（如 OpenAPI/MCP 规范），对动态前端渲染导致的 Agent 失败检测能力有限"
+    ],
+    "alternatives": [
+      "LangSmith",
+      "Braintrust"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `npx agentrail-cli check https://your-site.com` 获取当前站点的 Agent 就绪度评分及具体失败项报告",
+      "步骤2：根据报告修复明显的 API 或文档问题后，尝试集成其提供的 SDK 片段以开始记录真实的 Agent 访问日志"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://www.agentrail.co/",
+    "githubRepo": "agentrail-co/agentrail",
+    "stars": "193",
+    "license": "Apache-2.0",
+    "ogImage": "https://www.agentrail.co/assets/meta-images/home.webp",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-19",
+      "daysSincePush": 1,
+      "openIssues": 28,
+      "forks": 23,
+      "archived": false,
+      "latestRelease": {
+        "tag": "cli-v0.3.1",
+        "publishedAt": "2026-12-16"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx agentrail-cli check https://example.com",
+      "npx agentrail-cli check http://127.0.0.1:4321"
+    ]
+  },
+  "chotutts": {
+    "key": "chotutts",
+    "name": "Chotu TTS",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:36.378Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要离线、轻量级英文语音合成的开发者或用户",
+    "tagline": "仅约1MB的浏览器本地神经TTS引擎，无需联网即可实时合成语音",
+    "introduction": "Chotu TTS 是一个极轻量级的神经文本转语音模型，核心优势在于其体积仅约 1MB。它完全在浏览器端运行，利用 WebAssembly 或类似技术实现本地推理，无需服务器支持且保护隐私。用户只需输入英文文本，即可即时生成音频，适用于对资源占用敏感或需离线使用的场景。",
+    "caveats": [
+      "目前主要支持英文，其他语言支持情况未知或效果有限",
+      "作为 Hugging Face Space 托管，若后端实例休眠，首次加载可能需要等待冷启动"
+    ],
+    "alternatives": [
+      "Coqui TTS",
+      "Piper TTS"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Hugging Face Spaces 上的 Chotu-TTS 页面，等待界面加载完成",
+      "步骤2：在文本框中输入一段简单的英文句子（如 'Hello world'），点击生成按钮试听本地合成的语音效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://huggingface.co/spaces/KingNish/Chotu-TTS",
+    "githubRepo": null,
+    "stars": null,
+    "license": "Apache-2.0",
+    "ogImage": "https://cdn-uploads.huggingface.co/production/uploads/6612aedf09f16e7347dfa7e1/XhdnHRBrBljy6zimSuKiC.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/KingNish/Chotu-TTS",
+    "health": null,
+    "quickCommands": []
+  },
+  "helixgtm": {
+    "key": "helixgtm",
+    "name": "Helix GTM",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:38.186Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "B2B初创公司创始人、CMO及增长负责人",
+    "tagline": "89个免登录B2B GTM决策工具，覆盖市场定位到客户留存",
+    "introduction": "Helix GTM 将资深 B2B 增长策略转化为 89 个可交互的在线决策工具，涵盖 TAM/SAM/SOM 测算、ICP 定义、产品市场契合度评估及客户流失预警等场景。用户无需注册即可在浏览器中直接运行这些工具，或通过 MCP 连接器与 Claude、ChatGPT 等 AI 助手集成使用，旨在帮助精简团队快速解决关键的增长战略问题。",
+    "caveats": [
+      "部分高级功能或深度定制报告可能引导至付费咨询（Fractional CMO）服务",
+      "工具逻辑基于特定方法论框架，需用户具备基础 B2B 业务知识以正确解读输出结果"
+    ],
+    "alternatives": [
+      "HubSpot Marketing Grader",
+      "ProductLed.io Tools"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 gtmhelix.com，首页提供按“当前决策”分类的工具入口，如“Size my market”或“Which customers to go after”，点击即可进入无登录界面。",
+      "步骤2：选择一个具体业务痛点（例如估算目标市场规模），输入假设数据（如客户数量、平均客单价），查看系统生成的 TAM/SAM/SOM 计算结果及假设标签，体验其结构化分析能力。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://gtmhelix.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://gtmhelix.com/og/p/home.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "mlnews": {
+    "key": "mlnews",
+    "name": "ML News",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:38.347Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速理解ML论文与评测的开发者及研究人员",
+    "tagline": "将机器学习论文转化为可视化幻灯片与实时评测库",
+    "introduction": "ML News 是一个聚合平台，专门处理机器学习领域的论文、系统深度解析及大模型发布。它利用 AI 技术将复杂的学术内容自动转换为可视化的幻灯片解释器、基准测试表格和可搜索的云文档库。用户可以直接在平台上查看每日更新的论文摘要、研究员观点以及实时的 LLM 性能对比数据。",
+    "caveats": [
+      "内容生成依赖 AI 自动化，可能存在对复杂数学推导或细微实验条件的误读或简化",
+      "作为聚合站，其核心价值在于信息整理而非原始数据托管，部分深度技术细节仍需回溯原文"
+    ],
+    "alternatives": [
+      "Hugging Face Papers",
+      "Papers with Code"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://mlnews.fyi/ 首页，浏览最新推荐的机器学习论文卡片",
+      "步骤2：点击任意一篇热门论文的“Visual Explainer”链接，体验由 AI 生成的结构化幻灯片与图表解读"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://mlnews.fyi/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://mlnews.fyi/og/default.png?v=2",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "needlevox": {
+    "key": "needlevox",
+    "name": "NeedleVox",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:38.945Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "一次性买断",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "使用 Apple Silicon Mac 的开发者与文字工作者",
+    "tagline": "3.2MB 全离线 Mac 语音输入，专为 Vibe Coding 设计",
+    "introduction": "NeedleVox 是一款基于原生 Swift 开发的 macOS 轻量级语音输入工具，利用 Apple Neural Engine 实现完全离线的实时语音转文字。它通过毫秒级的本地算法自动清理语气词和口误，并支持通过外部 AI Agent（如 Claude Code）优化本地纯文本词汇库，无需捆绑大型 LLM 模型即可实现个性化术语修正。",
+    "caveats": [
+      "仅支持 macOS 26+ 及 Apple Silicon (M1/M2/M3/M4) 芯片，Intel Mac 无法运行",
+      "核心应用为闭源软件，GitHub 仓库仅提供安装包、文档和问题追踪，不含源码"
+    ],
+    "alternatives": [
+      "Superwhisper",
+      "Whispering",
+      "macOS 系统自带听写"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 ~3.6 MB 的 Notarized DMG 安装包，或通过 Homebrew 命令 `brew install --cask hooosberg/tap/needlevox` 进行安装",
+      "步骤2：启动应用后，按住默认快捷键（左 Option 键）或双击触发录音，观察 Liquid Glass 胶囊中的实时清洗效果，松开后验证文本是否准确粘贴至当前光标处"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://needlevox.hooosberg.com/",
+    "githubRepo": "hooosberg/NeedleVox-App",
+    "stars": "1",
+    "license": null,
+    "ogImage": "https://needlevox.hooosberg.com/product-icons/needlevox.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-15",
+      "daysSincePush": 4,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.5.3",
+        "publishedAt": "2026-12-13"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install --cask hooosberg/tap/needlevox"
+    ]
+  },
+  "shipfolio": {
+    "key": "shipfolio",
+    "name": "Shipfolio",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:41.147Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "独立开发者、初创团队及寻找真实标的的投资人",
+    "tagline": "基于支付数据核验的公开构建与收入展示平台",
+    "introduction": "Shipfolio 是一个面向独立开发者的公开构建目录，核心机制是通过连接 Stripe 等支付平台自动抓取并验证产品的实时收入（MRR）和云成本。它将产品发布、技术栈、定价变动及社区互动整合为持续排名的公共页面，旨在为创始人提供可信的“工作证明”，同时帮助投资者高效筛选具备真实营收能力的标的。",
+    "caveats": [
+      "强依赖支付网关集成，未使用支持的平台（如 Stripe/LemonSqueezy）无法实现收入自动核验",
+      "部分高级功能如 MCP 服务器接入或 API 调用可能需要付费订阅或特定权限"
+    ],
+    "alternatives": [
+      "Indie Hackers",
+      "Product Hunt"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 shipfolio.io 并注册账号，尝试连接你的 Stripe 账户以导入现有产品数据",
+      "步骤2：浏览 'Making money' 板块，查看已验证收入的产品列表，体验其 MRR 与云成本的对比视图"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://shipfolio.io/about",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://media.shipfolio.io/og/card.png?title=Proof+of+work+for+founders+who+ship&eyebrow=About&subtitle=Public+pages+for+what+founders+build%2C+ship+and+earn.",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "polystatusdev": {
+    "key": "polystatusdev",
+    "name": "polystatus.dev",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:43.720Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速搭建品牌状态页的独立开发者或小团队",
+    "tagline": "输入域名秒生成带品牌定制与MCP集成的免费状态页",
+    "introduction": "Polystatus 是一款基于公开数据自动生成网站状态监控页面的工具，用户只需输入域名即可在十秒内获得包含正常运行时间检查、事故报告及订阅功能的页面。它支持通过 MCP (Model Context Protocol) 协议让 AI Agent 直接管理状态页，包括发布和更新事故信息，同时提供自定义域名和品牌配色功能。",
+    "caveats": [
+      "免费版页面底部强制显示 Polylane 品牌水印，去除需付费或特定条件",
+      "核心功能依赖公开数据抓取，若目标站点屏蔽爬虫或无公开状态源，可能无法准确反映真实服务状况"
+    ],
+    "alternatives": [
+      "UptimeRobot",
+      "Statuspage.io"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 polystatus.dev，在首页输入框中填入一个已知拥有公开状态信息的域名（如 depot.dev）并点击生成",
+      "步骤2：查看自动生成的状态页效果，尝试使用提供的 MCP Token 配置到本地 AI 编码助手（如 Cursor/Claude Code），测试通过自然语言指令创建一条模拟事故记录"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://polystatus.dev/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://polystatus.dev/_og/d/c_Site,headline_Free+status+pages+for+any+domain,summary_~TWFkZSBmcm9tIHB1YmxpYyBkYXRhIGluIHNlY29uZHMuIENsYWltIGl0LCBhZGQgeW91ciBsb2dvLCBydW4gaXQgZnJvbSB5b3VyIGFnZW50Lg,s_5l4CO2kz4TLsC_XN.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "lokey": {
+    "key": "lokey",
+    "name": "Lokey",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T14:07:46.988Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "注重隐私且习惯iOS原生手感的中文用户",
+    "tagline": "物理级零联网的iOS离线中文输入法，还原原生手感",
+    "introduction": "Lokey是一款专为iOS设计的纯离线中文输入法，通过二进制层面移除所有网络框架实现物理级零联网。它自研端侧引擎支持26键全拼、双拼及滑行输入，提供1:1还原苹果原生键盘的视觉与交互体验，并支持本地词库导入与自定义纠错。",
+    "caveats": [
+      "仅支持iOS平台，Android及其他系统无法使用",
+      "部分高级功能（如九宫格、双拼切换、外挂词库）需在主App中开启“允许完全访问”权限以同步设置，虽不联网但可能引发隐私敏感用户的顾虑"
+    ],
+    "alternatives": [
+      "Squirrel (鼠须管)",
+      "微信输入法"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：前往 App Store 搜索并下载 Lokey，安装后在 iOS 设置中启用该键盘",
+      "步骤2：打开任意文本框切换至 Lokey，体验默认 26 键全拼与一笔滑行功能；如需使用九宫格或导入外部词库，请进入 Lokey 主 App 完成配置"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://sspai.com/post/119798",
+    "githubRepo": "Kianuni/Lokey-Audit",
+    "stars": "88",
+    "license": null,
+    "ogImage": "https://rssfile.sspai.com/2026/12/08/675a4e4259d127a2126f7bae72f93113.png?imageMogr2/auto-orient/ignore-error/1",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-20",
+      "daysSincePush": 0,
+      "openIssues": 20,
+      "forks": 5,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/Kianuni/lokey-frost-pack.git"
+    ]
   }
 }
