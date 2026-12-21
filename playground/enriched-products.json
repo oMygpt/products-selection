@@ -100727,5 +100727,659 @@
     "quickCommands": [
       "git clone https://github.com/Kianuni/lokey-frost-pack.git"
     ]
+  },
+  "voicestudio": {
+    "key": "voicestudio",
+    "name": "VoiceStudio",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:23.225Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "注重隐私且需要多语言语音处理的内容创作者与开发者",
+    "tagline": "全功能本地AI语音工作室，支持646种语言克隆与配音",
+    "introduction": "VoiceStudio 是一款运行在用户本地设备上的 AI 语音处理套件，集成了声音克隆、配音、听写及转录等核心功能。它利用本地算力实现数据隐私保护，并支持包括中文在内的646种语言的高精度语音生成与识别。",
+    "caveats": [
+      "对硬件性能有较高要求，尤其是显存和CPU核心数，低端设备可能无法流畅运行或速度极慢",
+      "采用 AGPL-3.0 协议，若用于商业闭源软件集成需注意合规风险；高级功能或云端服务可能需要订阅 Pro 版"
+    ],
+    "alternatives": [
+      "ElevenLabs",
+      "WhisperX",
+      "Coqui TTS"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应操作系统的安装包，或通过终端执行 `curl -fsSL https://voicestudio.sh/install | sh` 进行快速安装",
+      "步骤2：启动应用后，尝试导入一段简短的音频样本进行“声音克隆”测试，或使用麦克风进行实时“听写”以评估本地模型的响应速度与准确率"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/debpalash/VoiceStudio",
+    "githubRepo": "debpalash/VoiceStudio",
+    "stars": "132054",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/debpalash/VoiceStudio",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-21",
+      "daysSincePush": 0,
+      "openIssues": 71,
+      "forks": 14854,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.6.1",
+        "publishedAt": "2026-12-12"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install --cask debpalash/tap/voicestudio",
+      "curl -fsSL https://voicestudio.sh/install | sh"
+    ]
+  },
+  "knolo": {
+    "key": "knolo",
+    "name": "Knolo",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:24.046Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要构建可验证多智能体协作系统的开发者",
+    "tagline": "让 AI 代理间知识共享具备密码学级可校验性的开源框架",
+    "introduction": "Knolo 是一个用于在 AI 代理之间共享知识的开源框架，核心机制是将知识打包为便携式的“知识镜像”（Knowledge Image）并通过摘要进行固定。它支持本地挂载、确定性检索以及生成包含状态根的查询收据，从而提供完整性检查而非事实真理证明。该框架不直接调用模型或运行代理，而是作为基础设施层确保知识资产的可审计性、可迁移性和防篡改特性。",
+    "caveats": [
+      "概念抽象度高，需理解“完整性检查不等于事实正确”的哲学，且文档中版本依赖关系复杂（如 V4/V5/V6 兼容性），上手门槛较高。",
+      "目前主要面向 JavaScript/TypeScript 生态，虽然提及 Rust 和 Python 包，但核心功能迭代集中在 JS 侧，非 JS 开发者集成体验可能受限。"
+    ],
+    "alternatives": [
+      "LangChain Memory",
+      "LlamaIndex Knowledge Graphs"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并安装核心依赖，运行 `npm install @knolo/core` 或在本地通过 `gh repo clone HiveForensics-AI/knolo-core` 获取源码以查看最新实现细节。",
+      "步骤2：尝试使用 CLI 工具创建一个简单的知识包（Pack），然后模拟另一个代理实例挂载该包并执行查询，观察生成的 Receipt ID 和 State Root 以验证其可追溯性。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/HiveForensics-AI/knolo-core",
+    "githubRepo": "HiveForensics-AI/knolo-core",
+    "stars": "1000",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/HiveForensics-AI/knolo-core",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-20",
+      "daysSincePush": 0,
+      "openIssues": 1193,
+      "forks": 341,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v5.5.1",
+        "publishedAt": "2026-10-10"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone HiveForensics-AI/knolo-core"
+    ]
+  },
+  "zizkadb": {
+    "key": "zizkadb",
+    "name": "ZizkaDB",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:27.037Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要满足欧盟AI法案合规的开发者与企业",
+    "tagline": "为AI代理提供防篡改因果审计链的开源数据库",
+    "introduction": "ZizkaDB是一个基于PostgreSQL构建的开源数据库，专为记录AI代理决策及其因果关系设计。它通过SHA-256校验和与哈希链技术确保数据不可篡改，旨在帮助银行、保险及公共部门满足欧盟AI法案、DORA和GDPR的合规要求。",
+    "caveats": [
+      "采用AGPL-3.0协议，若用于商业闭源服务可能引发法律合规风险",
+      "依赖PostgreSQL环境，需自行维护数据库基础设施而非纯托管服务"
+    ],
+    "alternatives": [
+      "LangSmith",
+      "Weights & Biases"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行官方提供的 quickstart-remote.sh 脚本或执行 docker-compose up 启动本地实例",
+      "步骤2：使用 Python SDK 插入一条模拟的 AI 决策记录，并尝试修改底层数据以验证其防篡改报警机制"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 5432,
+    "directUrl": "https://github.com/ZIZKA-AI-SL/ZizkaDB",
+    "githubRepo": "ZIZKA-AI-SL/ZizkaDB",
+    "stars": "189",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/ZIZKA-AI-SL/ZizkaDB",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-20",
+      "daysSincePush": 0,
+      "openIssues": 56,
+      "forks": 47,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-16"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://raw.githubusercontent.com/ZIZKA-AI-SL/ZizkaDB/main/scripts/quickstart-remote.sh | bash"
+    ]
+  },
+  "supergif": {
+    "key": "supergif",
+    "name": "Supergif",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:27.614Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要高质量小体积 GIF 的开发者或内容创作者",
+    "tagline": "基于 Rust 的高压缩比 GIF 编码工具，同画质体积减小约三成",
+    "introduction": "Supergif 是一款使用 Rust 从零构建的 GIF 编码器，通过评估像素压缩成本来优化调色板选择。它在保持标准 GIF89a 格式兼容性的前提下，相比 gifski、FFmpeg 等主流工具，在同等视觉质量下能减少 26%–32% 的文件体积。",
+    "caveats": [
+      "编码过程中会将整个视频加载到内存中，处理长视频或高分辨率素材时可能导致内存溢出或卡顿",
+      "依赖 Python 3.11+ 和 FFmpeg (含 ffprobe)，手动安装时需确保环境配置正确且可执行文件位于同一目录"
+    ],
+    "alternatives": [
+      "gifski",
+      "ffmpeg"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在 macOS/Linux 上运行 `brew install jordanful/tap/supergif` 完成安装（自动处理 Python/FFmpeg 依赖）",
+      "步骤2：准备一段短视频片段，执行 `supergif --fps 20 --width 640 input.mp4 output.gif` 生成 GIF，并尝试调整 `--rate` 参数观察体积与画质的平衡"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/jordanful/supergif",
+    "githubRepo": "jordanful/supergif",
+    "stars": "142",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/jordanful/supergif",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-20",
+      "daysSincePush": 0,
+      "openIssues": 2,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-20"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install jordanful/tap/supergif"
+    ]
+  },
+  "upwind": {
+    "key": "upwind",
+    "name": "Upwind",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:28.886Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "希望将 Next.js 应用自托管至 Cloudflare 或 Node 服务器的开发者",
+    "tagline": "基于官方 Adapter API 的 Next.js 自托管部署工具，支持 Cloudflare Workers 与 Node。",
+    "introduction": "Upwind 是一个开源工具，利用 Next.js 官方 Adapter API 将构建产物转换为可独立部署的格式，无需修改现有代码即可从 Vercel 迁移至 Cloudflare Workers 或任意 Node.js 服务器。它提供统一的 CLI 命令（如 upwind dev/build/deploy）来管理开发、构建和部署流程，并自动处理路由、缓存及中间件逻辑，生成包含完整部署信息的 .arkor 目录。",
+    "caveats": [
+      "目前主要适配 Next.js 16+ 版本，旧版 Next.js 项目可能需要升级框架才能使用。",
+      "作为较新的开源项目（Star < 200），社区生态和长期维护稳定性尚待验证，复杂边缘场景可能缺乏现成解决方案。"
+    ],
+    "alternatives": [
+      "OpenNext",
+      "Vercel"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `pnpm create upwind` 初始化一个预配置好 Upwind 的 Next.js 项目，或使用 `npm install -g upwind` 全局安装后在现有项目中集成。",
+      "步骤2：执行 `upwind build` 生成 `.arkor` 部署包，随后尝试运行 `upwind deploy` 将其发布到已配置的 Cloudflare 账户，或在本地通过 Node 直接启动该目录以验证服务可用性。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/arkorlab/upwind",
+    "githubRepo": "arkorlab/upwind",
+    "stars": "168",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/arkorlab/upwind",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-21",
+      "daysSincePush": 0,
+      "openIssues": 86,
+      "forks": 20,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone arkorlab/upwind"
+    ]
+  },
+  "harness": {
+    "key": "harness",
+    "name": "Harness²",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:29.327Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "AI Agent 框架开发者与研究员",
+    "tagline": "谷歌开源的递归式智能体外壳优化框架",
+    "introduction": "Harness² 是一个用于递归优化智能体“外壳”（即模型周围的提示、工具、记忆和编排系统）的开源框架。它通过任务级递归（Propose-Probe-Compose）和外壳级递归，在不改变模型权重的前提下，自动迭代改进智能体的执行策略，从而提升其在未知开放世界任务中的表现。",
+    "caveats": [
+      "需要配置外部 LLM API Key（如 Gemini/GLM）才能运行基准测试，非纯离线工具",
+      "依赖 Python 3.12 及 uv 包管理器，环境搭建对新手有一定门槛"
+    ],
+    "alternatives": [
+      "LangGraph",
+      "AutoGen"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并创建虚拟环境，运行 `uv venv --python 3.12 .venv` 激活后执行 `uv pip install -e '.[render]'` 安装核心依赖",
+      "步骤2：配置好目标模型 API Key，使用 `harness2-setup jb` 初始化 JobBench 数据集，随后运行 `harness2 --bench jb --k 1 --mode parallel` 体验单次递归优化流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/google-research/harness2",
+    "githubRepo": "google-research/harness2",
+    "stars": "31294",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/google-research/harness2",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-11-02",
+      "daysSincePush": 49,
+      "openIssues": 233,
+      "forks": 3103,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "slowing"
+    },
+    "quickCommands": [
+      "uv venv --python 3.12 .venv",
+      "uv pip install -e '.[render]'"
+    ]
+  },
+  "jcode": {
+    "key": "jcode",
+    "name": "jcode",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:31.679Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要并行运行多个AI编程会话的开发者",
+    "tagline": "基于Rust的高性能多会话共享后台编程代理",
+    "introduction": "jcode 是一款用 Rust 编写的高性能编程代理，核心特性是允许多个会话共享同一个后台进程以极大降低内存占用。它支持通过终端直接交互、视频输入分析以及并行执行任务，旨在为开发者提供比传统单进程代理更高效的资源利用体验。",
+    "caveats": [
+      "作为较新的工具，生态和文档可能不如成熟竞品完善，Windows 下需注意 PowerShell 环境配置。",
+      "高级功能（如视频音频分析）依赖特定模型 API Key（如 OpenAI），基础使用虽免费但需自备后端服务密钥。"
+    ],
+    "alternatives": [
+      "Aider",
+      "Cursor",
+      "Claude Code"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在 macOS/Linux 终端运行 `curl -fsSL https://jcode.sh/install | bash` 完成安装，或 Windows 下使用 PowerShell 运行对应脚本。",
+      "步骤2：启动 `jcode` 后，尝试开启两个独立会话同时处理不同代码文件，观察系统资源监控中内存占用的变化，验证其共享后台进程的低开销特性。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/1jehuang/jcode",
+    "githubRepo": "1jehuang/jcode",
+    "stars": "23222",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/1jehuang/jcode",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-21",
+      "daysSincePush": 0,
+      "openIssues": 1180,
+      "forks": 2738,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.11.7",
+        "publishedAt": "2026-12-19"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://jcode.sh/install | bash"
+    ]
+  },
+  "folderklick": {
+    "key": "folderklick",
+    "name": "FolderKlick",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:32.466Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "macOS用户，尤其是频繁使用保存对话框的人",
+    "tagline": "点击Finder窗口即可让保存对话框跳转至对应文件夹",
+    "introduction": "FolderKlick是一款专为macOS设计的轻量级工具，旨在优化文件保存流程。当用户在任意应用中打开“保存”或“导出”对话框时，只需点击目标Finder窗口，对话框便会自动导航至该Finder当前显示的文件夹路径，无需手动逐级查找。",
+    "caveats": [
+      "仅支持macOS系统，Windows/Linux用户无法使用",
+      "依赖系统辅助功能权限，首次运行需手动授予访问控制权限"
+    ],
+    "alternatives": [
+      "Default Folder X",
+      "Path Finder"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.benwie.ch/klick 下载并安装 .dmg 文件",
+      "步骤2：在任意应用（如TextEdit）中触发“另存为”，然后点击另一个已打开的Finder窗口，观察保存对话框是否自动跳转"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://www.benwie.ch/klick",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "canvasbrowser": {
+    "key": "canvasbrowser",
+    "name": "Canvas Browser",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:34.967Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "使用 macOS 15+ Apple Silicon 的深度网页研究者",
+    "tagline": "将无限画布与浏览器结合，实现空间化网页浏览体验",
+    "introduction": "Canvas Browser 是一款专为 macOS 设计的实验性浏览器，它将传统标签页模式重构为无限二维画布。用户可以将多个网页以卡片形式自由拖拽、缩放并排列在空间中，通过视觉关联而非线性切换来管理信息流，适合需要同时对比或串联多个网页内容的场景。",
+    "caveats": [
+      "严格限制运行环境：仅支持 macOS 15 (Sequoia) 及以上版本且必须为 Apple Silicon 芯片设备，Intel Mac 无法安装。",
+      "作为早期实验性产品，可能缺乏主流浏览器的扩展生态支持及复杂的隐私管理功能。"
+    ],
+    "alternatives": [
+      "Arc Browser",
+      "Sidekick",
+      "Notion Web Clipper"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://canvasbrowser.io/ 下载 .dmg 安装包，确保你的 Mac 已升级至 macOS 15 并使用 M系列芯片。",
+      "步骤2：安装后打开应用，尝试搜索一个主题（如“AI 绘画工具”），将结果页中的三个不同网站分别拖入画布的不同位置，体验通过缩放和移动来对比信息的交互逻辑。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://canvasbrowser.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://canvasbrowser.io/media/social-card.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "aureum": {
+    "key": "aureum",
+    "name": "Aureum",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:35.289Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "关注地缘政治、供应链或另类数据的分析师与投资者",
+    "tagline": "用自然语言查询卫星影像，获取港口与工厂的实时变化分析",
+    "introduction": "Aureum 是一款基于生成式 AI 的地理空间情报平台，允许用户通过自然语言提问（如“某港口船只数量变化”）来检索和分析真实的卫星影像数据。系统自动匹配近期影像，量化资产活动变化，并提供带有时间戳的视觉证据，旨在降低传统 GIS 分析和昂贵商业卫星数据的使用门槛。",
+    "caveats": [
+      "目前处于 Beta 阶段，功能覆盖范围和响应速度可能不如成熟商业产品稳定",
+      "依赖公开或低成本卫星源，影像分辨率和重访频率可能低于专业军用或高分辨率商业卫星"
+    ],
+    "alternatives": [
+      "Orbital Insight",
+      "Kayrros"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://aureum-eo.ai/ 并点击 'Open Query' 按钮进行注册登录",
+      "步骤2：在搜索框输入具体地点和问题（例如：“最近一周上海港的集装箱船数量有增加吗？”），查看 AI 生成的分析报告及附带的卫星对比图"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://aureum-eo.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://aureum-eo.ai/og/home.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "morgenmcp": {
+    "key": "morgenmcp",
+    "name": "Morgen MCP",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:37.120Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Claude/ChatGPT 且依赖 Morgen 管理日程的用户",
+    "tagline": "通过 MCP 协议让 AI 助手直接读写你的日历与任务",
+    "introduction": "Morgen MCP 是一个连接层，允许用户通过自然语言指令在 Claude、ChatGPT 或 Cursor 中直接操作 Morgen 应用内的 Google、Outlook 和 iCloud 日历及 Todoist、Notion 等任务列表。它利用 Model Context Protocol (MCP) 标准，将复杂的日程调整、时间块规划和跨平台任务查询转化为简单的对话交互，无需切换应用窗口。",
+    "caveats": [
+      "必须安装并登录 Morgen 桌面客户端才能运行 MCP Server，无法纯 Web 端独立使用",
+      "高级功能（如自定义 Widget 生成）可能需要订阅 Morgen 付费版或特定的 AI 模型权限"
+    ],
+    "alternatives": [
+      "Reclaim.ai",
+      "Motion"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载并安装 Morgen 桌面客户端，注册账号并同步至少一个日历源（如 Google Calendar）。",
+      "步骤2：在客户端设置中启用 MCP Server，获取连接配置，将其添加到 Claude Desktop 或 Cursor 的 MCP 配置文件中，尝试发送“帮我查看明天的空闲时间”进行验证。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://www.morgen.so/mcp",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.morgen.so/images/launch45/mcp/mcp-cover-light.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "helmo": {
+    "key": "helmo",
+    "name": "Helmo",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:38.252Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "一次性买断",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 3,
+    "targetAudience": "使用 MacBook 且运行 AI 编程代理的开发者",
+    "tagline": "驻留于 MacBook 刘海的 AI 编程代理状态监控与交互工具",
+    "introduction": "Helmo 是一款原生 macOS 应用，利用 MacBook 刘海区域作为 UI 载体，实时显示 Claude Code 等编程代理的运行状态。它通过视觉符号（如船长形象）区分待审批、已完成或失败的任务，并支持在刘海界面直接进行批准、拒绝或回答操作，无需切换窗口即可管理多任务流。",
+    "caveats": [
+      "仅支持 Apple Silicon 芯片且 macOS 13 及以上版本的 MacBook，Intel Mac 或旧系统无法运行。",
+      "主要依赖特定编程代理（如 Claude Code）的状态信号，对非标准或自定义 Agent 的支持可能有限。"
+    ],
+    "alternatives": [
+      "Raycast",
+      "Alfred"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载最新 DMG 安装包，拖拽至 Applications 文件夹并启动应用。",
+      "步骤2：购买并激活 Polar 许可证后，启动一个 Claude Code 会话触发“需要输入”状态，观察刘海处的提示动画并尝试直接在界面上点击“允许”或“拒绝”。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://helmo.harbordex.com/",
+    "githubRepo": "r6tlabs/harbordex-notifications",
+    "stars": "0",
+    "license": null,
+    "ogImage": "https://helmo.harbordex.com/shared/og.png?v=2",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-19",
+      "daysSincePush": 1,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.4.6",
+        "publishedAt": "2026-12-19"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "organoidofone": {
+    "key": "organoidofone",
+    "name": "Organoid of One",
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T08:08:41.257Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 15,
+    "targetAudience": "关注精准医疗与长寿实验的高净值极客或生物黑客",
+    "tagline": "基于个人活体类器官的私有MCP AI实验平台",
+    "introduction": "Parallel Bio 推出的 Organoid of One 允许用户通过非侵入式细胞培养生成专属的活体类器官。该平台结合私有 MCP (Model Context Protocol) 服务器，让用户能够利用 AI 代理在真实的生物模型上运行药物反应、补充剂效果及长寿协议的个性化实验，从而获取比传统临床试验更精准的个体化健康数据。",
+    "caveats": [
+      "仅限邀请制（By invitation only），目前仅开放给首批100名成员，且申请需创始人亲自审核，门槛极高。",
+      "涉及实体生物样本的培养与维护，并非纯软件服务，存在物理交付周期和潜在的生物安全风险，且费用高昂。"
+    ],
+    "alternatives": [
+      "Insilico Medicine",
+      "Recursion Pharmaceuticals"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.parallel.bio/organoid-of-one，点击 'Join the Waitlist' 或类似入口提交申请，填写个人背景以争取进入 Cohort I 的资格。",
+      "步骤2：若获得邀请，配合实验室完成细胞采样流程；随后在 Web 控制台配置你的私有 MCP 端点，尝试让 AI Agent 发起一个简单的‘虚拟’药物筛选任务，观察系统如何映射到实体实验队列。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.parallel.bio/organoid-of-one",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.parallel.bio/organoid-of-one/opengraph-image-e2va5p?98ff8b273cb69aa5",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
