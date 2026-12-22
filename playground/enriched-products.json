@@ -101381,5 +101381,867 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "raycastagents": {
+    "key": "raycastagents",
+    "name": "Raycast Agents",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:35.572Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Mac 且订阅了 Claude 或 ChatGPT 的开发者",
+    "tagline": "集成 Claude Code 与 Codex 的 Mac 原生 AI 编程助手",
+    "introduction": "Raycast Agents 是一款专为 macOS 设计的 AI 编程工作流应用，允许用户在一个界面中并行调用 Claude Code 和 OpenAI Codex。它通过 MCP 连接器整合本地工具上下文，支持自动化任务编排、Git Worktree 并行开发以及浏览器操作，旨在提升代码生成与审查效率。",
+    "caveats": [
+      "仅支持 macOS 平台，Windows/Linux 用户无法使用",
+      "核心功能依赖用户已付费的 Claude Pro/Max 或 ChatGPT Plus/Pro 订阅账号"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Windsurf",
+      "GitHub Copilot Workspace"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 raycast.com/agents 下载并安装 Raycast 主程序及 Agents 扩展",
+      "步骤2：在设置中连接你的 Anthropic 或 OpenAI API Key/订阅账号，尝试创建一个新任务让 Agent 修改现有代码文件"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.raycast.com/agents",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.raycast.com/agents/opengraph-image-cuxnnc.jpg?opengraph-image.3q3g7o2p1gpk8.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "openhack": {
+    "key": "openhack",
+    "name": "OpenHack",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:36.367Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要本地化代码审计与渗透测试的安全工程师或开发者",
+    "tagline": "基于AI的本地化代码安全扫描与自动化渗透测试工具",
+    "introduction": "OpenHack是一款运行在本地环境的AI驱动安全工具，支持对源代码进行深度静态分析以及对授权Web应用进行动态渗透测试。它通过连接用户指定的AI提供商（如Claude、Codex等）来执行复杂的漏洞挖掘与验证任务，所有扫描历史、发现结果及配置数据均保留在本地工作区，无需注册账号即可使用。",
+    "caveats": [
+      "仅支持 macOS 和 Linux 系统，Windows 版本尚未发布；Linux 不支持 Alpine/musl 架构",
+      "必须自行配置并拥有有效的 AI 提供商 API Key（如 Anthropic/OpenAI），且动态渗透测试功能依赖 Docker 环境"
+    ],
+    "alternatives": [
+      "Semgrep",
+      "Burp Suite"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `curl -fsSL https://install.openhack.com | sh` 安装二进制文件，并确保 `~/.local/bin` 在 PATH 中",
+      "步骤2：配置 AI 提供商认证（如运行 `claude auth login` 或设置环境变量），然后启动 `openhack` 进入浏览器仪表盘选择项目进行首次扫描"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/openhackai/OpenHack",
+    "githubRepo": "openhackai/OpenHack",
+    "stars": "4424",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/openhackai/OpenHack",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-21",
+      "daysSincePush": 0,
+      "openIssues": 72,
+      "forks": 705,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v2.1.1",
+        "publishedAt": "2026-12-18"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://install.openhack.com | sh",
+      "curl -fsSL https://install.openhack.com | sh -s -- --version 2.1.1 --install-dir \"$HOME/.local/bin\"",
+      "codex login",
+      "claude auth login"
+    ]
+  },
+  "cape": {
+    "key": "cape",
+    "name": "Cape",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:36.472Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Claude Code/Cursor 的 macOS 开发者",
+    "tagline": "专为 AI 编码代理设计的本地高速画布工具",
+    "introduction": "Cape 是一款基于 Rust 构建的原生 macOS 应用，旨在为 Claude Code、Cursor 和 Codex 等 AI 编程代理提供可视化的设计交互界面。它允许用户在本地画布上生成图像和可编辑 SVG，并通过标记区域或选择图层来精确指导 AI 进行 UI 调整，显著降低 Token 消耗并提升迭代速度。",
+    "caveats": [
+      "仅支持 macOS 26 或更高版本，对旧系统不兼容",
+      "目前处于 Beta 阶段 (v0.3.11)，功能稳定性可能不如成熟商业软件"
+    ],
+    "alternatives": [
+      "Paper",
+      "Figma"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 Cape 安装包，确保你的 Mac 运行 macOS 26+ 系统并完成安装",
+      "步骤2：启动应用并连接你的 AI 代理（如 Claude Code），尝试在画布上创建一个 Frame 并让 AI 生成一个音乐播放器界面，体验通过选中图层微调字体颜色的流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://cape.so/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cape.so/og.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "boltdisplay": {
+    "key": "boltdisplay",
+    "name": "BoltDisplay",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:37.343Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "一次性买断",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "拥有闲置旧款5K iMac的Mac用户",
+    "tagline": "通过Thunderbolt线将旧iMac转为原生5K外接显示器",
+    "introduction": "BoltDisplay利用Thunderbolt协议和macOS底层API，将闲置的2014-2020款5K iMac转化为高性能外接显示器。它摒弃了传统的视频采集卡方案，采用硬件VideoToolbox解码直接绑定Metal渲染，实现原生5K 60Hz及4:4:4色彩输出，同时支持音频、麦克风及摄像头的双向中继。",
+    "caveats": [
+      "严格依赖特定硬件：仅支持2014-2020年间的5K Retina iMac作为接收端，且发送端需为macOS 14+系统。",
+      "非通用解决方案：无法用于普通HDMI/DP接口的显示器或Windows主机，仅限Apple生态内的Thunderbolt互联。"
+    ],
+    "alternatives": [
+      "Luna Display",
+      "Sidecar"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网确认你的iMac型号是否在支持列表（2014-2020 5K），下载并安装Sender（主Mac）和Receiver（旧iMac）应用。",
+      "步骤2：使用Thunderbolt线连接两台Mac，在Receiver端输入PIN码配对，体验原生5K分辨率下的文字清晰度及音量键控制功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://boltdisplay.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://boltdisplay.com/assets/og-card-en.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "ora": {
+    "key": "ora",
+    "name": "Ora",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:40.032Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速测试多模态视觉对话能力的开发者或研究者",
+    "tagline": "亚马逊推出的支持图像与视频输入的多模态AI对话代理",
+    "introduction": "Ora是Amazon-FAR团队开发的多模态大模型，允许用户通过文本、图片或视频进行交互。该模型能够观察视觉输入并进行推理，生成包含上下文理解的对话回复。目前以Hugging Face Space形式提供在线演示服务。",
+    "caveats": [
+      "仅作为Demo展示，无官方API接口或本地部署包，无法用于生产环境集成",
+      "依赖云端GPU资源，高峰期可能出现排队等待或响应延迟"
+    ],
+    "alternatives": [
+      "GPT-4V",
+      "Gemini Pro Vision"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Hugging Face Space 页面 https://huggingface.co/spaces/Amazon-FAR/Ora",
+      "步骤2：在输入框中上传一张图片或一段短视频，并输入相关问题（如“描述图中场景”），观察模型的视觉理解与回复能力"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://huggingface.co/spaces/Amazon-FAR/Ora",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/Amazon-FAR/Ora.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/Amazon-FAR/Ora",
+    "health": null,
+    "quickCommands": []
+  },
+  "elyx": {
+    "key": "elyx",
+    "name": "Elyx",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:40.292Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "希望设计稿与代码同仓、由 AI Agent 辅助修改的开发者或设计师",
+    "tagline": "让设计稿以代码形式驻留 Git，供 AI Agent 直接读写编辑",
+    "introduction": "Elyx 是一款跨平台桌面设计工具，核心理念是将设计定义为代码并存储于 Git 仓库中。它提供无限画布和类似 Figma 的编辑器体验，允许用户通过拖拽调整布局，同时支持 AI Agent 直接在画布上执行生成、变体创建及清理任务，实现设计与开发上下文的无缝同步。",
+    "caveats": [
+      "目前仅支持 macOS、Windows 和 Linux 桌面端，无 Web 在线版，协作依赖 Git 而非实时云端同步",
+      "“Bring your own agent”意味着需自行配置或接入兼容的 AI 模型/API Key，非开箱即用的封闭生态"
+    ],
+    "alternatives": [
+      "Figma",
+      "Penpot"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 elyx.design 官网，根据操作系统下载并安装桌面客户端",
+      "步骤2：初始化一个本地 Git 仓库作为项目根目录，在 Elyx 中打开该目录，尝试使用内置 Agent 功能生成一个简单的 UI 组件并观察其如何以代码形式存入仓库"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://elyx.design/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://elyx.design/_next/static/immutable/media/site.41kecwtjqv1sj.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "diffusersjs": {
+    "key": "diffusersjs",
+    "name": "Diffusers.js",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:42.282Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望无需安装即可在浏览器体验WebGPU生成能力的开发者与用户",
+    "tagline": "基于WebGPU的浏览器端多模态生成演示空间",
+    "introduction": "Diffusers.js 是一个运行在 Hugging Face Spaces 上的演示项目，利用 WebGPU 技术在浏览器环境中直接执行图像、视频和音乐的生成任务。它展示了将原本依赖本地高性能 GPU 或云端服务器的扩散模型推理过程迁移至客户端的可能性，无需后端服务器参与计算。",
+    "caveats": [
+      "强依赖支持 WebGPU 的现代浏览器（如 Chrome/Edge 最新版），Safari 或旧版 Firefox 可能无法运行或性能极差。",
+      "作为 Demo 性质项目，生成速度和质量受限于用户本地硬件算力，且未提供完整的 API 文档或生产级部署方案。"
+    ],
+    "alternatives": [
+      "Stable Diffusion WebUI (Local)",
+      "RunwayML",
+      "ComfyUI"
+    ],
+    "scenarios": [
+      "instant-web",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：使用支持 WebGPU 的浏览器（推荐最新 Chrome）访问 https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+      "步骤2：等待页面加载并初始化 WebGPU 上下文，尝试输入简单的 Prompt 进行图像生成，观察浏览器控制台是否有 WebGL/WebGPU 相关报错以确认兼容性。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-uploads.huggingface.co/production/uploads/61b253b7ac5ecaae3d1efe0c/aa48PrWyUB26r5ZhEOK3Q.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+    "health": null,
+    "quickCommands": []
+  },
+  "foremerge": {
+    "key": "foremerge",
+    "name": "Foremerge",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:42.289Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "同时运行多个 AI 编码代理的开发团队或个人",
+    "tagline": "基于 Git 的 AI 编码代理意图协调协议，预防逻辑冲突",
+    "introduction": "Foremerge 是一个构建在 Git 之上的开源协调协议，旨在让多个 AI 编码代理（如 Claude Code、Codex）在修改代码前声明其意图。它通过比较代理声明的目标符号和操作类型，在代码写入前检测语义层面的冲突，而非仅依赖文本差异。该工具以单一本地二进制文件形式存在，无需守护进程或额外模型，提供建议性警告而不锁定文件，确保工作流不被阻塞。",
+    "caveats": [
+      "仅适用于同一台机器上的多代理协作，跨机器协调需要付费的 Foremerge Cloud 服务",
+      "检测机制基于代理主动声明的意图，若代理未正确声明或声明模糊，可能漏报冲突"
+    ],
+    "alternatives": [
+      "Git Worktrees",
+      "Conductor"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub 仓库 naw103/foremerge，下载对应平台的预编译二进制文件或通过 cargo install foremerge 进行安装",
+      "步骤2：在项目根目录初始化 Foremerge，并配置你的 AI 代理（如 Claude Code）在开始任务前调用 foremerge declare 命令注册意图，观察终端输出的冲突检测结果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://foremerge.com/",
+    "githubRepo": "naw103/foremerge",
+    "stars": "414",
+    "license": "Apache-2.0",
+    "ogImage": "https://foremerge.com/og-1200x630.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-21",
+      "daysSincePush": 1,
+      "openIssues": 2,
+      "forks": 24,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-14"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "Codex registration is user level, but one registration serves every repository:"
+    ]
+  },
+  "tembobots": {
+    "key": "tembobots",
+    "name": "Tembo Bots",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:44.769Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 10,
+    "targetAudience": "需要自动化代码维护、QA及值班响应的工程团队负责人",
+    "tagline": "云端编码代理控制平面，自动执行依赖升级与故障修复",
+    "introduction": "Tembo 是一个面向企业的云端编码代理控制平面，允许用户配置并监控多个 AI 工程师角色（如产品工程师、QA、值班员）。它通过集成现有开发工具链，在云端自主规划任务、启动会话并交付代码变更，实现从 Bug 修复到依赖迁移的全流程自动化。",
+    "caveats": [
+      "作为企业级 SaaS 服务，通常不提供免费公开试用，需联系销售或申请 Demo",
+      "深度依赖用户现有的 CI/CD 和代码仓库权限配置，初始接入复杂度较高"
+    ],
+    "alternatives": [
+      "Devin",
+      "GitHub Copilot Workspace"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.tembo.io/ 点击 'Get Started' 或 'Book a Demo' 进行注册或预约演示",
+      "步骤2：在控制台尝试创建一个 'Product Engineer' 角色，指派一个简单的依赖升级或文档更新任务，观察其生成的 PR 状态"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.tembo.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.tembo.io/images/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "sparcero": {
+    "key": "sparcero",
+    "name": "Sparcero",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:45.185Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要欧洲/英国股票及基本面数据的开发者与量化研究员",
+    "tagline": "基于欧盟MiFID II法规的免费欧洲股市数据API服务",
+    "introduction": "Sparcero 提供符合欧盟 MiFID II 规定的免费延迟交易数据，覆盖38个欧洲及英国交易所。同时通过付费订阅提供美股、汇率、ETF持仓、公司基本面及67万份年报等高级数据接口，采用纯 JSON 格式交付，无需 SDK 即可调用。",
+    "caveats": [
+      "免费层仅包含延迟数据（Delayed），不适合高频或实时交易策略",
+      "核心增值功能（如基本面、年报）需付费订阅，且价格虽低于传统巨头但非完全免费"
+    ],
+    "alternatives": [
+      "Alpha Vantage",
+      "Polygon.io",
+      "EOD Historical Data"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 sparcero.com 注册账号并获取 Bearer Token",
+      "步骤2：使用 curl 或 Postman 调用免费端点获取某只欧洲股票的延迟报价，验证 JSON 返回结构"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://sparcero.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "actionmeshv2": {
+    "key": "actionmeshv2",
+    "name": "ActionMeshV2",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:47.099Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 2,
+    "targetAudience": "需要快速将视频动作转化为3D网格的动画师或开发者",
+    "tagline": "基于视频输入生成跟随动作的动画3D网格模型",
+    "introduction": "ActionMeshV2 是 Meta AI 推出的开源模型，能够从单段视频中提取人体运动信息并生成对应的动画 3D 网格。它通过端到端的深度学习架构，直接输出带有骨骼绑定和蒙皮权重的可编辑网格，无需传统复杂的动作捕捉硬件或多视角标定。",
+    "caveats": [
+      "Hugging Face Space 公共队列可能拥堵，处理高分辨率或长视频耗时较长且易超时",
+      "生成的网格拓扑结构固定，难以直接替换为特定角色资产，需后续手动重拓扑"
+    ],
+    "alternatives": [
+      "DeepMotion",
+      "Rokoko Video",
+      "Move.ai"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Hugging Face Spaces 页面，上传一段清晰展示全身动作的视频文件（建议 MP4 格式，时长控制在 5-10 秒以内以加快处理）",
+      "步骤2：点击 Generate 按钮等待推理完成，下载输出的 .obj 或 .fbx 文件并在 Blender 等软件中查看动画效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 7860,
+    "directUrl": "https://huggingface.co/spaces/facebook/ActionMeshV2",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/facebook/ActionMeshV2.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/facebook/ActionMeshV2",
+    "health": null,
+    "quickCommands": []
+  },
+  "openwaka": {
+    "key": "openwaka",
+    "name": "OpenWaka",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:47.521Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要私有化部署AI同事的中小团队或电商运营组",
+    "tagline": "可自托管的团队级AI同事，支持多端接入与动作审批",
+    "introduction": "OpenWaka 是一个面向团队的开源 AI 代理系统，允许用户通过 Slack、WhatsApp、Telegram 或 Web 界面与 AI 协作。它核心强调“安全与信任”，在执行发送邮件、发布内容等不可逆操作前强制要求人工批准，并支持连接数千种业务应用以执行复杂工作流。",
+    "caveats": [
+      "虽为开源，但采用自定义 OpenWaka License，商用或多团队部署可能受限，且需自行承担 LLM API 调用成本",
+      "依赖 Docker 环境及外部连接器（如 OpenConnector），配置集成账号和权限较为繁琐"
+    ],
+    "alternatives": [
+      "Viktor",
+      "AutoGen Studio"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并运行 `docker compose up -d` 启动服务，等待日志显示 'start OpenWaka'",
+      "步骤2：访问本地 Web 控制台注册管理员账户，尝试在 Slack 中 @Waka 询问简单数据查询，观察其是否请求审批敏感操作"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://openwaka.com/",
+    "githubRepo": "openwaka/openwaka",
+    "stars": "285",
+    "license": null,
+    "ogImage": "https://openwaka.com/og/en/home.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-22",
+      "daysSincePush": 0,
+      "openIssues": 34,
+      "forks": 32,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v2026.12.22-4",
+        "publishedAt": "2026-12-22"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/openwaka/openwaka.git",
+      "docker compose up -d",
+      "docker compose logs -f web    # wait for \"start OpenWaka\""
+    ]
+  },
+  "boski": {
+    "key": "boski",
+    "name": "Boski",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:49.944Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "追求极致性价比且希望自动化处理购物流程的用户",
+    "tagline": "自动比价、下单及追踪退货的AI个人买手",
+    "introduction": "Boski 是一个基于大模型的 AI 代理，能够学习用户的风格偏好与尺码数据。它通过连接电商平台 API 或模拟浏览器操作，实现从全网比价、自动下单到物流追踪及退货处理的全流程自动化。产品核心在于将重复性的购物决策转化为自然语言指令，并承诺提供最高 200 美元的购买保障。",
+    "caveats": [
+      "涉及支付授权与隐私数据（如历史订单、尺码），存在潜在的安全信任门槛",
+      "目前主要面向北美市场，对非英语区或非主流电商平台的兼容性可能有限"
+    ],
+    "alternatives": [
+      "Honey",
+      "Capital One Shopping"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 boski.com 官网，点击 'Shop with Boski' 按钮进行邮箱注册或第三方账号登录",
+      "步骤2：在对话界面输入具体需求（如“找一双低于120美元的黑色跑鞋”），观察其比价结果及是否支持直接跳转下单"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.boski.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.boski.com/brand/social-previews/home-v6.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "mightypro": {
+    "key": "mightypro",
+    "name": "Mighty Pro",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:50.475Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "室内无人机、机器人视觉及3D感知开发者",
+    "tagline": "集成RGB、ToF激光雷达与VIO的硬币大小视觉模组",
+    "introduction": "Mighty Pro是一款高度集成的微型视觉计算板，在33×36mm的尺寸内融合了全局快门RGB相机、直接飞行时间（dToF）LiDAR和6轴IMU。它通过板载实时运行60Hz视觉惯性里程计（VIO），同步输出彩色图像、原始深度数据和6DoF位姿信息，并支持主机端离线将稀疏深度图重建为高分辨率度量级深度图。该设备专为解决纹理缺失场景下的测距难题而设计，提供USB、UART/MAVLink及Wi-Fi多种数据流接口。",
+    "caveats": [
+      "预计发货时间为2027年第一季度，目前仅接受预订，无法立即获取实物进行开发测试。",
+      "需要自备无人机或机器人平台硬件以及相应的嵌入式开发环境才能接入使用，非独立软件产品。"
+    ],
+    "alternatives": [
+      "Intel RealSense D435i",
+      "Luxonis OAK-D Lite"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://mightycamera.com/pro 查看技术规格书并注册预订意向以获取早期开发者文档。",
+      "步骤2：若已持有开发套件，通过USB-C连接电脑，使用官方SDK验证RGB、dToF深度流与VIO位姿数据的同步输出情况。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://mightycamera.com/pro",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://mightycamera.com/og/pro.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "taketaketake": {
+    "key": "taketaketake",
+    "name": "Take Take Take",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:51.868Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "希望提升棋力并获取赛后深度复盘的国际象棋爱好者",
+    "tagline": "集对弈、勋章激励与AI自然语言复盘于一体的国际象棋平台",
+    "introduction": "Take Take Take 提供从子弹到古典等多种时长的国际象棋对局及 Chess960 变体。其核心特色在于每局结束后提供基于自然语言的逐手复盘，解释关键决策背后的逻辑。此外，平台通过专家设计的勋章系统奖励精彩走法与坚韧表现，而非仅关注胜负结果。",
+    "caveats": [
+      "作为新兴垂直领域产品，用户基数和匹配速度可能不如传统巨头（如 Lichess/Chess.com）稳定",
+      "高级复盘功能或创作者工具的具体免费额度限制未在公开信息中明确说明"
+    ],
+    "alternatives": [
+      "Lichess",
+      "Chess.com"
+    ],
+    "scenarios": [
+      "teaching",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 taketaketake.com 点击 'Play' 按钮，选择快速对局模式开始第一盘棋",
+      "步骤2：完成一局后，仔细阅读页面下方的 'Move-by-move review' 部分，尝试理解 AI 对你某一步失误的自然语言解释"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://taketaketake.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://taketaketake.com/og-image.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "mesmerttsgenerator": {
+    "key": "mesmerttsgenerator",
+    "name": "Mesmer TTS Generator",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:51.891Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "注重隐私且需快速生成语音的开发者或内容创作者",
+    "tagline": "基于WebAssembly在浏览器本地运行的极速TTS引擎",
+    "introduction": "Mesmer TTS Generator利用pdn v3 WebAssembly引擎，将Kokoro-82M和Phonon-31m等模型完全运行于客户端。它提供10种不同音色，支持零服务器交互、无需注册即可实时合成并下载音频文件，兼顾了隐私安全与毫秒级响应速度。",
+    "caveats": [
+      "首次加载特定音色需下载5-7MB模型文件至浏览器缓存，弱网环境下初始化较慢",
+      "仅支持英文语音合成，且依赖现代浏览器对WebAssembly的高性能支持"
+    ],
+    "alternatives": [
+      "Coqui TTS",
+      "Piper"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://mesmer.tools/free-tools/tts-generator，无需登录直接输入测试文本",
+      "步骤2：点击不同音色（如Heart或Wren）体验本地推理速度，并尝试导出生成的音频文件"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://mesmer.tools/free-tools/tts-generator",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "koji": {
+    "key": "koji",
+    "name": "Koji",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:55.070Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "产品经理、用户研究员及需要快速验证假设的团队",
+    "tagline": "AI驱动的规模化客户访谈与研究洞察平台",
+    "introduction": "Koji 是一个 AI 原生的客户研究平台，通过具备自然对话能力的 AI 主持人进行语音、聊天或电话访谈。它支持30多种语言实时交互，能在数小时内将原始反馈转化为决策就绪的洞察，替代传统耗时数周的人工调研流程。",
+    "caveats": [
+      "依赖云端服务，对网络稳定性要求较高，且涉及敏感用户数据时需评估合规性",
+      "AI 主持人的深度追问能力虽强，但在极度复杂或非结构化语境下可能产生幻觉或偏离主题"
+    ],
+    "alternatives": [
+      "UserTesting",
+      "Dovetail",
+      "Maze"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 koji.so 官网，点击 'Try Koji' 或类似入口注册账号并创建一个新的研究项目（Study）",
+      "步骤2：在设置中定义访谈目标与问题大纲，选择一种预设的 AI 声音，邀请同事或朋友作为测试参与者进行一轮简短的语音/文字访谈体验"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.koji.so/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.koji.so/OpenGraph-Koji-Interview.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "yearoftravel": {
+    "key": "yearoftravel",
+    "name": "Year of Travel",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:56.091Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 2,
+    "targetAudience": "希望可视化回顾年度旅行轨迹的个人用户",
+    "tagline": "自然语言输入行程，在3D地球仪上回放全年旅行轨迹",
+    "introduction": "Year of Travel 是一款基于浏览器的旅行可视化工具，支持通过自然语言描述或粘贴行程单自动解析地点与路线。它将飞行、火车、驾车等交通方式转化为动态线条，在3D地球仪上按时间顺序回放，并生成包含统计数据的年度总结海报或视频。核心功能免费且无需注册，数据完全保留在本地浏览器中，高级视频导出需一次性付费解锁。",
+    "caveats": [
+      "免费版导出的海报带有 yearoftravel.com 水印，且无法保存行程到云端账户（换设备需重新输入）",
+      "高质量视频渲染及无限次导出格式需支付单次费用，非订阅制但属于隐藏收费点"
+    ],
+    "alternatives": [
+      "Mapbox Studio",
+      "TripIt",
+      "Google My Maps"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 yearoftravel.com，直接在首页文本框输入类似“Flew Lisbon to Tokyo on 27 March”的自然语言行程，或使用表单手动添加",
+      "步骤2：点击播放按钮观察地球仪上的动态轨迹绘制过程，尝试导出为方形海报查看免费版的带水印效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://yearoftravel.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://yearoftravel.com/og.gif",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "sunospin": {
+    "key": "sunospin",
+    "name": "Suno Spin",
+    "date": "2026-12-22",
+    "updatedAt": "2026-12-22T08:07:56.151Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "需要快速生成或修改背景音乐的内容创作者",
+    "tagline": "基于AI的实时音乐生成与交互式重塑平台",
+    "introduction": "Suno Spin 是 Suno AI 推出的交互式音乐创作功能，允许用户通过拖拽界面元素实时调整歌曲的结构、风格和配器。它利用生成式模型在保持旋律连贯性的同时，即时响应用户的创意指令，大幅降低了专业音乐制作的门槛。",
+    "caveats": [
+      "免费账户生成的音频带有水印且商用受限，高频使用需订阅付费计划",
+      "实时重塑对网络延迟敏感，复杂编曲下可能出现生成卡顿或风格漂移"
+    ],
+    "alternatives": [
+      "Udio",
+      "Soundful"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 suno.com 并注册账号，进入 Create 页面输入提示词生成一首基础歌曲",
+      "步骤2：点击歌曲下方的 'Remix' 或 'Spin' 按钮，尝试拖动不同的风格标签或结构块，观察音乐如何实时变化"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://suno.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-o.suno.com/meta-preview.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
