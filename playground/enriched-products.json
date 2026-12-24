@@ -102932,5 +102932,847 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "speechless": {
+    "key": "speechless",
+    "name": "Speechless",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:20.125Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "需要静音输入且使用 Apple Silicon Mac 的用户",
+    "tagline": "基于摄像头读唇技术的 macOS 静音听写工具",
+    "introduction": "Speechless 是一款利用 Mac 前置摄像头进行视觉语音识别（VSR）的本地化应用，允许用户在麦克风完全关闭的情况下通过口型输入文字。它集成了 FLARE 模型与标点自动补全功能，支持按住 Option 键或双击进入免提模式，所有处理均在设备端完成以保障隐私。",
+    "caveats": [
+      "仅支持 Apple Silicon 芯片且 macOS 14+ 系统，Intel Mac 无法运行",
+      "目前仅支持英语识别，且对光线条件和面部角度有一定要求"
+    ],
+    "alternatives": [
+      "Whisper (Local)",
+      "Dragon NaturallySpeaking"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 .dmg 安装包，拖入 Applications 并授予“辅助功能”和“摄像头”权限",
+      "步骤2：在任意文本框中点击光标，按住右侧 Option 键并对着摄像头清晰说话，松开后文字将自动粘贴"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/andytyler/speechless",
+    "githubRepo": "andytyler/speechless",
+    "stars": "110",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/andytyler/speechless",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-22",
+      "daysSincePush": 1,
+      "openIssues": 5,
+      "forks": 4,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone andytyler/speechless"
+    ]
+  },
+  "cedesk": {
+    "key": "cedesk",
+    "name": "CeDesk",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:20.237Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要数据私有化部署的中小团队客服负责人",
+    "tagline": "MIT协议自托管全功能开源客服工单系统",
+    "introduction": "CeDesk 是一款基于 Python 和 Next.js 构建的开源客服工单系统，提供完整的票务管理、SLA监控、自动化路由及客户门户功能。它支持一键从 Zendesk、Intercom 等主流平台迁移数据，并允许用户通过 Docker 在自有服务器上完全掌控数据隐私与业务逻辑。",
+    "caveats": [
+      "无在线 Demo，必须自行配置 Docker 环境和数据库才能体验核心功能",
+      "高级 AI 客服代理功能依赖商业产品 Cevanos，纯开源版本仅包含基础工单能力"
+    ],
+    "alternatives": [
+      "FreeScout",
+      "Zammad"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并进入 deploy 目录，运行 `docker compose up -d --build` 启动基础服务容器",
+      "步骤2：执行 `uv sync` 安装依赖，随后运行 `uv run cedesk migrate` 初始化数据库，并使用 `create-workspace` 命令创建管理员账号以登录后台"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://github.com/Cevanos/CeDesk",
+    "githubRepo": "Cevanos/CeDesk",
+    "stars": "91",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/Cevanos/CeDesk",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-23",
+      "daysSincePush": 0,
+      "openIssues": 15,
+      "forks": 50,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/Cevanos/CeDesk.git && cd CeDesk/deploy",
+      "docker compose up -d --build",
+      "uv sync && docker compose up -d db && cp .env.example .env",
+      "uv run cedesk migrate",
+      "uv run cedesk create-workspace --name \"Acme\" --slug acme --admin-email you@example.com --admin-name \"Your Name\"   # asks for a password",
+      "uv run cedesk seed-demo               # optional: a demo workspace (acme-store) with agents and tickets"
+    ]
+  },
+  "bob": {
+    "key": "bob",
+    "name": "Bob",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:20.532Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "需要快速生成3D资产或集成MCP的AI开发者",
+    "tagline": "专为AI代理设计的轻量级单文件3D建模与渲染引擎",
+    "introduction": "Bob是一个无依赖的单文件（约1.16MB）3D引擎，通过极简脚本语言让AI代理直接生成模型、灯光和渲染结果。它提供紧凑的结构化反馈（如闭合性、体积、碰撞警告），使Agent能自动修正错误并输出GLB/STL等标准格式，支持CPU路径追踪实现照片级渲染。",
+    "caveats": [
+      "核心功能高度依赖AI Agent编写脚本，人类手动学习曲线较陡且缺乏传统GUI交互界面",
+      "虽然渲染速度快于Blender，但作为纯CPU路径追踪器，复杂场景的高分辨率实时预览仍受限于硬件算力"
+    ],
+    "alternatives": [
+      "Blender (via MCP)",
+      "Sculta",
+      "Three.js"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行官方安装脚本 `curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh` 完成部署",
+      "步骤2：执行 `bob spec` 查看核心语法文档，随后尝试让AI助手生成一个简单的咖啡杯模型并导出为GLB文件以验证工作流"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/Bndrwe/bob",
+    "githubRepo": "Bndrwe/bob",
+    "stars": "3611",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/Bndrwe/bob",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 0,
+      "openIssues": 51,
+      "forks": 324,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.2.1",
+        "publishedAt": "2026-12-23"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh"
+    ]
+  },
+  "inferrax": {
+    "key": "inferrax",
+    "name": "Inferrax",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:21.087Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有大内存 Apple Silicon Mac 的 AI 开发者",
+    "tagline": "基于 Rust 和 Metal 4.1 的 Apple Silicon 原生 LLM 推理引擎",
+    "introduction": "Inferrax 是一个专为 Apple Silicon 设计的纯 Rust 实现的大语言模型推理引擎，支持直接读取 MLX SafeTensors 格式。它通过有界选择性 MoE 驻留技术和 Metal 4.1 内核优化，能在约 23GiB 统一内存中运行 95B 参数的混合专家模型，并提供兼容 OpenAI/Anthropic API 的服务端点。",
+    "caveats": [
+      "仅支持 macOS 平台且依赖较新的 Metal 版本（M5/M4 芯片性能最佳，旧款可能回退或无法运行）",
+      "需要用户自行下载并管理巨大的模型权重文件（如 46GB+），对磁盘空间和初始加载时间有较高要求"
+    ],
+    "alternatives": [
+      "MLX-LM",
+      "llama.cpp"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并使用 `cargo build --release --locked` 编译二进制文件，确保系统已安装 Rust 工具链",
+      "步骤2：准备一个 MLX 格式的量化模型（如 Mistral Large 5 95B-A7B），使用 `./inferrax serve <model_path> --quant mxfp4` 启动服务并通过 curl 测试 API 响应"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8085,
+    "directUrl": "https://github.com/erfanzar/inferrex",
+    "githubRepo": "erfanzar/inferrex",
+    "stars": "487",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/erfanzar/inferrex",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-23",
+      "daysSincePush": 0,
+      "openIssues": 10,
+      "forks": 24,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2026-12-23"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone erfanzar/inferrex"
+    ]
+  },
+  "lelu": {
+    "key": "lelu",
+    "name": "Lelu",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:25.270Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "使用 Claude Code/Codex 的开发者与 AI Agent 构建者",
+    "tagline": "为 AI Agent 提供操作前授权检查与安全护栏引擎",
+    "introduction": "Lelu 是一个开源授权引擎，通过拦截 AI Agent（如 Claude Code、Codex）的工具调用请求，在执行前进行身份、策略和置信度检查。它支持 YAML/Rego 策略即代码，提供允许、阻止、人工审批或重路由四种决策模式，并记录完整审计日志以防止提示注入和误操作。",
+    "caveats": [
+      "目前仅原生支持 Linux 和 macOS 系统，Windows 用户需通过 WSL 运行",
+      "对于 Cursor/VS Code 等非 MCP 标准客户端，依赖模型主动询问 Lelu，无法强制拦截所有操作"
+    ],
+    "alternatives": [
+      "LangChain Guardrails",
+      "NeMo Guardrails"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `npx -y lelu-mcp setup` 安装钩子，默认进入影子模式（Shadow Mode），此时仅记录不阻断",
+      "步骤2：在 Claude Code 中执行 `/lelu:enforce` 开启强制拦截模式，尝试让 Agent 删除受保护路径以体验安全护栏效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://lelu-ai.com/",
+    "githubRepo": "Lelu-ai/lelu",
+    "stars": "108",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/Lelu-ai/lelu",
+    "canEmbed": false,
+    "demoUrl": "https://lelu-ai.com/sandbox?utm_source=github&utm_medium=readme&utm_campaign=badge",
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 0,
+      "openIssues": 58,
+      "forks": 29,
+      "archived": false,
+      "latestRelease": {
+        "tag": "lelu-mcp-v0.1.11",
+        "publishedAt": "2026-12-23"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx -y lelu-mcp setup",
+      "npx -y lelu-mcp start",
+      "npm install lelu-agent-auth          # TypeScript, or: pip install lelu-agent-auth-sdk"
+    ]
+  },
+  "kitbashui": {
+    "key": "kitbashui",
+    "name": "kitbash-ui",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:25.581Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要构建可视化开发流水线或Agent控制台的开发者",
+    "tagline": "面向软件开发工厂的2D/等距3D UI组件库，源码自有",
+    "introduction": "kitbash-ui 提供了一套专为软件交付流水线设计的 React/Svelte 组件，包含等距视角的生产线可视化、Agent 聊天界面及自定义 SVG 图表。其核心特色在于通过纯 CSS 动画和共享网格系统，直观展示代码从提交到部署的全生命周期状态，且所有组件均为可复制源码而非依赖包。",
+    "caveats": [
+      "目前主要支持 React 和 Svelte，其他框架集成需自行适配",
+      "等距 3D 场景渲染在低端设备上可能影响性能，需优化 DOM 数量"
+    ],
+    "alternatives": [
+      "shadcn/ui",
+      "react-flow"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并运行 `npm install` 或 `pnpm install` 初始化本地环境",
+      "步骤2：访问在线 Demo 查看 'Control Room' 示例，尝试修改 JSON 数据以观察流水线动画变化"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 5173,
+    "directUrl": "https://github.com/plattegruber/kitbash-ui",
+    "githubRepo": "plattegruber/kitbash-ui",
+    "stars": "66",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/plattegruber/kitbash-ui",
+    "canEmbed": false,
+    "demoUrl": "https://plattegruber.github.io/kitbash-ui/live.html",
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 0,
+      "openIssues": 1,
+      "forks": 5,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone plattegruber/kitbash-ui"
+    ]
+  },
+  "jade": {
+    "key": "jade",
+    "name": "Jade",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:26.134Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "注重数据隐私且使用 Markdown 的开发者或知识工作者",
+    "tagline": "基于 Tauri 构建的本地优先 Markdown 知识库桌面应用",
+    "introduction": "Jade 是一款采用 Tauri 2、Rust 和 React 技术栈开发的本地优先 Markdown 桌面知识库。它直接读写磁盘上的 UTF-8 Markdown 文件，无需依赖专有数据库或云端服务，支持实时预览、全文搜索及交互式知识图谱可视化。目前版本聚焦于核心笔记管理与浏览体验，AI 代理集成与语义检索功能尚在规划中。",
+    "caveats": [
+      "当前处于 Phase 2 阶段，宣传中的 AI 代理控制（MCP）和本地语义检索功能尚未实现，仅具备基础笔记管理功能。",
+      "作为早期开源项目（Star < 20），软件稳定性与跨平台兼容性可能不如成熟商业产品，且需自行编译或等待预构建包发布。"
+    ],
+    "alternatives": [
+      "Obsidian",
+      "Logseq"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆 GitHub 仓库 ianchitdas/Jade，确保环境已安装 Rust、Node.js 和 pnpm，运行 `pnpm install` 安装依赖。",
+      "步骤2：执行 `pnpm tauri dev --sample` 启动开发模式并加载内置示例库，体验 Markdown 编辑、双链跳转及知识图谱视图。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/ianchitdas/Jade",
+    "githubRepo": "ianchitdas/Jade",
+    "stars": "11",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/ianchitdas/Jade",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-22",
+      "daysSincePush": 2,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.2.0",
+        "publishedAt": "2026-12-22"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "pnpm install --frozen-lockfile",
+      "pnpm tauri dev",
+      "pnpm tauri dev -- -- --sample",
+      "pnpm dev",
+      "pnpm tauri build --no-bundle"
+    ]
+  },
+  "tesladive": {
+    "key": "tesladive",
+    "name": "Tesla Dive",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:27.508Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 15,
+    "targetAudience": "拥有特斯拉和 Mac 且需在车内远程办公的用户",
+    "tagline": "在特斯拉车机浏览器中远程控制并查看 Mac 屏幕",
+    "introduction": "Tesla Dive 是一款 macOS 应用，通过 WebRTC 技术将 Mac 屏幕和音频流式传输到特斯拉内置浏览器。它支持触摸控制、语音指令（集成 Grok/Claude）及远程键鼠操作，允许用户在停车状态下访问邮件或运行 AI 助手。项目提供云端托管与自托管两种模式，无需额外安装 Node.js 环境即可运行打包后的 DMG 文件。",
+    "caveats": [
+      "仅支持 Apple Silicon (M系列) Mac 且系统需为 macOS 14+，Intel Mac 无法使用",
+      "依赖特斯拉车机浏览器的稳定性，部分固件版本可能限制麦克风权限或全屏体验"
+    ],
+    "alternatives": [
+      "Chrome Remote Desktop",
+      "TeamViewer"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：从官网下载 ARM64 DMG 安装包，拖入 Applications 文件夹并启动，按提示授予“屏幕录制”和“辅助功能”权限",
+      "步骤2：在 Mac 上登录 Tesla Dive Cloud 并配对设备，随后在特斯拉中控屏浏览器打开 tesladive.ai，登录同一账号点击 Connect 即可开始远程操控"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://tesladive.ai/",
+    "githubRepo": "douglac/tesladive",
+    "stars": "4",
+    "license": "GPL-3.0",
+    "ogImage": "https://tesladive.ai/media/supercharger.webp",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-20",
+      "daysSincePush": 3,
+      "openIssues": 1,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone douglac/tesladive"
+    ]
+  },
+  "hnpeek": {
+    "key": "hnpeek",
+    "name": "HNPeek",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:29.453Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望快速掌握 HN 热点争论核心的开发者与极客",
+    "tagline": "评论优先的 Hacker News 阅读器，直击核心争论",
+    "introduction": "HNPeek 是一款专为 Hacker News 设计的第三方阅读工具，采用“评论优先”的信息架构。它通过梳理高赞评论和主要争议点，帮助用户跳过冗长的原文，直接获取社区对新闻的核心观点与辩论脉络。",
+    "caveats": [
+      "依赖官方 API 或抓取策略，若 HN 界面改版可能导致解析失效",
+      "仅展示评论摘要，可能丢失上下文细节，不适合深度技术研读"
+    ],
+    "alternatives": [
+      "Hacker News Official",
+      "Algolia HN Search"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://hnpeek.com/ ，无需登录即可浏览首页热门条目",
+      "步骤2：点击任意标题进入详情页，观察其如何折叠次要评论并高亮主要争论线"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://hnpeek.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://hnpeek.com/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "hackernewssentimenttowardsailabs": {
+    "key": "hackernewssentimenttowardsailabs",
+    "name": "Hacker News sentiment towards AI labs",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:29.968Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "关注AI舆论风向的从业者与分析师",
+    "tagline": "量化Hacker News对各大AI实验室及模型的情绪趋势",
+    "introduction": "该工具通过自然语言处理分类器，自动抓取并分析Hacker News上提及特定AI实验室（如OpenAI、Anthropic等）的评论。它区分了“对公司/实验室的态度”与“对具体模型能力的评价”，提供随时间变化的情绪净值图表及讨论热度数据，帮助用户直观感知社区口碑波动。",
+    "caveats": [
+      "仅基于Hacker News单一平台数据，样本存在极客群体偏差，无法代表大众观点",
+      "情感分类依赖算法判断，可能存在误读讽刺或复杂语境的情况"
+    ],
+    "alternatives": [
+      "Brandwatch",
+      "Talkwalker"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "步骤2：查看“Sentiment and discussion volume by AI lab”板块，对比不同实验室的净情绪分数变化"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "osaurus": {
+    "key": "osaurus",
+    "name": "Osaurus",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:31.811Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "注重隐私且拥有 Apple Silicon Mac 的开发者或极客用户",
+    "tagline": "基于 Swift 原生开发的本地 AI 代理与记忆管理平台",
+    "introduction": "Osaurus 是一款完全在本地运行的 AI 代理系统，通过原生 Swift 构建以优化 Apple Silicon 性能。它将模型、记忆、工具和身份解耦，允许用户在切换底层 LLM（如从本地 Ollama 到云端 API）时保留个人数据和工作流。支持 MCP 协议及多种主流模型接口，提供离线可用的智能助手体验。",
+    "caveats": [
+      "仅支持 macOS (Apple Silicon) 和 Windows 11，Intel Mac 无法运行",
+      "iPhone/iPad 端目前仅为 TestFlight Beta 版本，功能受限且不稳定"
+    ],
+    "alternatives": [
+      "Ollama",
+      "Jan.ai"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 osaurus.ai 下载 macOS 安装包或通过 Homebrew 执行 `brew install --cask osaurus` 进行安装",
+      "步骤2：启动应用后配置本地模型（如连接已安装的 Ollama）或添加云端 API Key，尝试让 Orchestrator 读取本地文件并生成摘要以测试记忆功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://osaurus.ai/",
+    "githubRepo": "osaurus-ai/osaurus",
+    "stars": "8335",
+    "license": "MIT",
+    "ogImage": "https://osaurus.ai/osaurus-og-image-1.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 0,
+      "openIssues": 268,
+      "forks": 511,
+      "archived": false,
+      "latestRelease": {
+        "tag": "1.0.25",
+        "publishedAt": "2026-12-22"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install --cask osaurus"
+    ]
+  },
+  "rarewords": {
+    "key": "rarewords",
+    "name": "Rarewords",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:32.984Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "喜爱词汇挑战、追求独特表达或消磨碎片时间的用户",
+    "tagline": "每日五题限时词汇游戏，比拼谁想到的词更罕见",
+    "introduction": "Rarewords 是一款基于 Web 的每日词汇挑战游戏，包含五个限时 45 秒的题目。玩家需根据字母、发音或语义提示输入一个单词，系统结合开源词频数据集（wordfreq）及语言调查数据，将答案评定为 Common、Familiar、Rare 或 Singular 四个等级，以衡量词汇的独特性。",
+    "caveats": [
+      "Singular（唯一/极罕见）评级依赖近期其他玩家的回答分布，同一单词在不同时间可能获得不同评级",
+      "仅支持英语词汇，且对生僻词的判定逻辑结合了主观认知调查，可能存在边缘案例误判"
+    ],
+    "alternatives": [
+      "Wordle",
+      "NYT Connections"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://pzlgames.com/games/rarewords/ ，无需注册即可直接开始今日谜题",
+      "步骤2：尝试在 45 秒内针对“以 DE 开头”或“与 shoe 押韵”等提示，避开常见词，寻找一个极少被使用的单词以获得 Rare 或 Singular 评级"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://pzlgames.com/games/rarewords/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://pzlgames.com/shared/assets/images/og-rarewords-v5.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "cubicles": {
+    "key": "cubicles",
+    "name": "Cubicles",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:33.621Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "喜欢轻量级逻辑益智游戏的休闲玩家",
+    "tagline": "滑动行列对齐颜色清空棋盘的极简益智游戏",
+    "introduction": "Cubicles 是一款基于浏览器的单页益智小游戏，核心机制是通过滑动行或列来移动方块。玩家需要将相同颜色的方块排列在一起以消除它们，最终目标是清空整个棋盘。游戏界面简洁，无广告干扰，专注于纯粹的逻辑解谜体验。",
+    "caveats": [
+      "关卡数量有限，可能无法提供长期的游戏内容消耗",
+      "作为个人开发者作品，缺乏社区反馈或多人互动功能"
+    ],
+    "alternatives": [
+      "2048",
+      "Threes!"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：直接访问官网 https://karimmaassen.com/cubicles/ 即可开始游戏，无需下载或注册",
+      "步骤2：尝试通过鼠标拖拽或键盘方向键滑动某一行或某一列，观察颜色块如何移动并寻找消除机会"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 3000,
+    "directUrl": "https://karimmaassen.com/cubicles/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "agentfitcheck": {
+    "key": "agentfitcheck",
+    "name": "Agent Fit Check",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:34.596Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需验证网站对 AI Agent 兼容性的开发者",
+    "tagline": "检测网站是否具备 AI Agent 可访问性与交互能力",
+    "introduction": "Agent Fit Check 是一个专注于评估网站对 AI Agent 友好度的在线诊断工具。它通过模拟智能体浏览行为，分析网站的语义结构、API 接口及交互逻辑，判断其是否适合被自动化代理高效使用。该工具旨在帮助开发者优化前端架构，提升产品在 AI 生态中的可用性。",
+    "caveats": [
+      "目前缺乏公开的 GitHub 仓库或详细技术文档，透明度较低",
+      "具体检测算法与评分标准未公开，结果的可解释性可能不足"
+    ],
+    "alternatives": [
+      "Lighthouse",
+      "WebVitals"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 agentfitcheck.com，在输入框中填入待测试的网站 URL",
+      "步骤2：点击开始检测，查看生成的 Agent 兼容性报告，重点关注语义标签缺失或交互阻断项"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://agentfitcheck.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "playyy": {
+    "key": "playyy",
+    "name": "Playyy",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:36.472Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "电商卖家、营销人员及需要快速产出视觉素材的团队",
+    "tagline": "基于画布的AI设计代理，一键生成品牌全套视觉资产",
+    "introduction": "Playyy 是一个集成化的 AI 设计代理平台，允许用户在一个无限画布上通过自然语言描述生成图像、演示文稿、文档和网站。它特别针对电商和营销场景优化，支持从单张产品图批量生成模特上身图、去背景、扩图及多尺寸适配，实现从创意到交付的一站式工作流。",
+    "caveats": [
+      "作为垂直领域 SaaS，高级功能（如高分辨率导出或批量处理）可能受限于订阅层级，免费额度通常有水印或次数限制。",
+      "生成的“整套品牌视觉”一致性高度依赖初始 Prompt 的精准度，复杂排版可能需要较多手动微调才能达到商用标准。"
+    ],
+    "alternatives": [
+      "Canva Magic Studio",
+      "Adobe Firefly",
+      "Midjourney + Figma"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 playyy.ai 并注册账号，进入主界面后选择 'New Canvas' 创建空白画布。",
+      "步骤2：尝试上传一张简单的产品照片，使用 'AI Product Photography' 功能将其转换为不同背景或模特展示图，体验批量编辑流程。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://playyy.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://playyy.ai/marketing-assets/images/brand/playyy-og01.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "crowlang": {
+    "key": "crowlang",
+    "name": "Crowlang",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24T08:07:37.527Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "移居海外或正在学习当地语言且希望结合真实生活场景的用户",
+    "tagline": "基于真实邮件与账单的沉浸式语言学习工具",
+    "introduction": "Crowlang 是一款将语言学习与日常生活紧密结合的工具，允许用户上传真实的电子邮件、账单或消息文本。系统会自动翻译每一句话并提取核心词汇生成个性化测验，通过间隔重复算法帮助用户从“依赖翻译”过渡到“独立理解”。",
+    "caveats": [
+      "目前处于 Beta 阶段，免费试用期结束后需订阅付费才能继续使用完整功能",
+      "上传个人邮件或账单涉及隐私数据，需仔细评估对敏感信息的处理政策"
+    ],
+    "alternatives": [
+      "Anki",
+      "Duolingo"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 crowlang.com 官网，选择目标语言并注册账号以开启免费试用",
+      "步骤2：复制一段真实的当地语言邮件或账单文本粘贴至输入框，体验自动翻译与随后的词汇测验流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://crowlang.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://crowlang.com/static/og/homepage.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "movievibes": {
+    "key": "movievibes",
+    "name": "MovieVibes",
+    "date": "2026-12-23",
+    "updatedAt": "2026-12-24T08:07:38.696Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "有选择困难症、想快速决定今晚看什么的普通观众",
+    "tagline": "基于情绪氛围而非类型标签的电影推荐工具",
+    "introduction": "MovieVibes 是一个专注于“观看感觉”（Vibe）的电影发现平台。它摒弃了传统的剧情简介或类型分类，转而通过用户设定的情绪氛围画像来匹配电影，帮助用户在碎片化时间内快速做出观影决策。",
+    "caveats": [
+      "目前仅支持英文界面及主要英语区电影库，非英语内容覆盖可能有限",
+      "作为垂直领域工具，其推荐算法的透明度较低，难以手动微调具体偏好"
+    ],
+    "alternatives": [
+      "Letterboxd",
+      "JustWatch"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://movievibes.io/ ，无需注册即可浏览首页",
+      "步骤2：尝试选择几种不同的“Vibe”标签（如 Cozy, Thrilling），观察生成的电影列表是否符合预期心情"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 443,
+    "directUrl": "https://movievibes.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://movievibes.io/og/site/default.22a68e5e549f2e6d.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
