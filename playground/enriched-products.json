@@ -103774,5 +103774,618 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "buse": {
+    "key": "buse",
+    "name": "BUSE",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:09.655Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要跨平台用户态块设备或存储后端开发的系统工程师",
+    "tagline": "跨平台用户态块设备框架，实现文件到真实磁盘的映射",
+    "introduction": "BUSE 是一个基于 Rust 编写的跨平台用户态块设备框架，旨在为 Linux、macOS、Windows 及 BSDs 提供类似 FUSE 的块设备抽象能力。它支持将文件、内存、RAID 集合和加密卷转换为操作系统原生块设备，或通过 NBD/ISCSI 协议提供服务。其核心架构采用分层组合模式，允许开发者灵活叠加镜像格式解析、数据变换（如加密、缓存）及分区管理功能。",
+    "caveats": [
+      "Linux 环境依赖 ublk_drv 内核模块及 ublk 工具，旧内核版本可能不支持",
+      "macOS 原生 attach 仅支持单个 raw/sparse 镜像，复杂拓扑需配置 iSCSI/NBD 客户端"
+    ],
+    "alternatives": [
+      "FUSE",
+      "nbd-server",
+      "losetup"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并编译安装 buse CLI 工具，确保系统具备相应平台的块设备驱动支持（如 Linux 的 ublk）",
+      "步骤2：创建一个测试镜像 `buse create test.raw --size 64M`，使用 `buse info test.raw` 查看元数据，并通过 `buse nbd test.raw` 启动网络块设备服务进行连接测试"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 10809,
+    "directUrl": "https://github.com/guilt/buse",
+    "githubRepo": "guilt/buse",
+    "stars": "57",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/guilt/buse",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 3,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.15.0",
+        "publishedAt": "2026-12-24"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone guilt/buse"
+    ]
+  },
+  "plainreq": {
+    "key": "plainreq",
+    "name": "PlainReq",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:09.882Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "使用 VS Code 且希望 API 请求随 Git 版本控制的开发者",
+    "tagline": "基于 .http 文件与 Git 的本地化 VS Code API 测试插件",
+    "introduction": "PlainReq 是一款专为 VS Code、Cursor 等编辑器设计的本地 API 客户端，核心机制是将 HTTP 请求保存为标准的 .http 文件。这种设计使得 API 测试用例能直接纳入 Git 版本控制，实现团队共享与历史追溯，同时确保所有数据仅在本地处理，无需依赖云端服务。",
+    "caveats": [
+      "高级功能（如环境变量管理、复杂断言）需购买 $29 的一次性 Pro 许可证，免费版功能受限",
+      "强依赖 VS Code 生态，无法在独立浏览器或终端中直接使用"
+    ],
+    "alternatives": [
+      "REST Client",
+      "Thunder Client"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在 VS Code 扩展商店搜索 'PlainReq' 并安装，重启编辑器后在侧边栏找到图标",
+      "步骤2：新建一个 .http 文件，编写简单的 GET 请求（如 https://jsonplaceholder.typicode.com/posts/1），点击运行按钮查看响应结果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://claspware.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://claspware.com/og-card.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "n8nwerk": {
+    "key": "n8nwerk",
+    "name": "n8n Werk",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:09.884Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要多智能体协作与可视化的开发者及团队",
+    "tagline": "n8n Labs推出的开源代理工作区，支持Worktree线程管理与可视化批注。",
+    "introduction": "n8n Werk 是一个基于 TypeScript 构建的开源代理工作台，提供高性能的智能体运行环境（Harness）。它允许用户通过可视化的方式与 AI 代理协作，支持在代码、原型和图表中直接添加批注并让代理即时响应。核心特性包括原生的 Git Worktree 管理、自主运行的机器人以及跨会话的长期记忆系统。",
+    "caveats": [
+      "目前处于 Research Preview 阶段，官方明确提示存在粗糙边缘和不稳定性。",
+      "Windows 版本标记为 Experimental，且 macOS 仅支持 Apple Silicon (M1/M2/M3+)，Intel Mac 无法使用。"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Windsurf",
+      "Claude Code"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应系统的安装包（macOS .dmg 或 Linux AppImage），或通过 curl 脚本一键安装 Linux 版本。",
+      "步骤2：启动应用后配置 API Key（支持 Anthropic/OpenAI 等）或连接本地模型，尝试创建一个新线程并让代理生成一个交互式架构图，测试“可视批注”功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/n8n-io/werk",
+    "githubRepo": "n8n-io/werk",
+    "stars": "677",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/n8n-io/werk",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-25",
+      "daysSincePush": 0,
+      "openIssues": 25,
+      "forks": 56,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.102",
+        "publishedAt": "2026-12-24"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://raw.githubusercontent.com/n8n-io/werk/main/scripts/install-linux.sh | sh"
+    ]
+  },
+  "skylight": {
+    "key": "skylight",
+    "name": "Skylight",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:11.460Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "追求桌面美学与效率的开发者及重度电脑用户",
+    "tagline": "跨平台原生桌面灵动岛，聚合音乐、AI状态与系统监控",
+    "introduction": "Skylight 是一款基于 Rust 开发的轻量级跨平台桌面工具，旨在为 Windows、macOS 和 Linux 提供类似 iOS 灵动岛的交互体验。它通过顶部悬浮条实时展示音乐播放控制、歌词同步、AI 工具使用额度及权限请求，并支持构建状态监控、通话计时及自定义主题。该工具以极低的内存占用（约 5-20MB）运行，允许用户在保持窗口整洁的同时快速访问关键系统信息与应用状态。",
+    "caveats": [
+      "Windows 版本目前仅支持 Windows 11，且因未进行代码签名，安装时可能触发系统安全警告。",
+      "Linux 版本对发行版有特定要求（如 Ubuntu 22.04+），且在 macOS/Linux 上的资源占用略高于 Windows。"
+    ],
+    "alternatives": [
+      "Boring Notch",
+      "Dynamic Island for Windows",
+      "NotchNook"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应操作系统的安装包（Windows .exe / macOS .dmg / Linux .tar.gz）。",
+      "步骤2：安装后启动应用，在设置中启用“Music”或“AI tools”模块，尝试播放本地音乐或发起 AI 对话以观察灵动岛的状态变化。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/COPPSARY/skylight",
+    "githubRepo": "COPPSARY/skylight",
+    "stars": "35",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/COPPSARY/skylight",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-25",
+      "daysSincePush": 0,
+      "openIssues": 22,
+      "forks": 7,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.8.5",
+        "publishedAt": "2026-12-24"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/COPPSARY/skylight.git"
+    ]
+  },
+  "theberlinwallreconstructed": {
+    "key": "theberlinwallreconstructed",
+    "name": "The Berlin Wall, reconstructed",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:14.424Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "历史爱好者、数字人文研究者及3D可视化关注者",
+    "tagline": "基于真实数据的1984年柏林墙3D数字化复原与漫步体验",
+    "introduction": "该项目利用3D建模技术精确复原了1984年6月西柏林一侧5.3公里的柏林墙结构。它不仅重现了墙体上的涂鸦细节，还整合了遇难者姓名及墙体碎片去向等历史数据，提供沉浸式的线上漫步体验。",
+    "caveats": [
+      "对浏览器WebGL性能有一定要求，低端设备或移动端可能出现加载缓慢或卡顿",
+      "内容侧重于特定时间点（1984年）的静态复原，缺乏动态交互或实时多人协作功能"
+    ],
+    "alternatives": [
+      "Google Arts & Culture",
+      "Sketchfab Historical Models"
+    ],
+    "scenarios": [
+      "teaching",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://mackgrenfell.com/berlin-wall 等待3D场景加载完成",
+      "步骤2：使用鼠标拖拽视角或键盘方向键沿墙体移动，观察涂鸦细节并点击标记查看历史人物信息"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://mackgrenfell.com/berlin-wall",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://mackgrenfell.com/berlin-wall/viewer/share.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "nanofile": {
+    "key": "nanofile",
+    "name": "nanofile",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:15.131Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "注重隐私且需快速处理多格式文件的个人用户",
+    "tagline": "纯浏览器端运行的37种格式文件压缩与转换工具",
+    "introduction": "nanofile 是一款完全在浏览器本地运行的文件处理工具，支持图片、PDF、文档、音频及代码等37种常见格式的压缩与转换。其核心机制利用 WebAssembly 和原生 JS 实现客户端计算，确保数据无需上传至服务器即可处理，兼顾了隐私安全与离线可用性。",
+    "caveats": [
+      "受限于浏览器内存与算力，超大文件或批量处理复杂格式时可能卡顿或失败",
+      "部分高级编码格式（如特定视频编码）可能因浏览器原生支持限制而无法处理"
+    ],
+    "alternatives": [
+      "TinyPNG",
+      "CloudConvert"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://nanofile.io/ ，直接拖拽任意图片或 PDF 文件到页面中央区域",
+      "步骤2：观察自动路由后的压缩界面，拖动预览分割线对比原图与压缩后效果，调整参数后点击保存验证本地下载功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://nanofile.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://nanofile.io/og.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "21st": {
+    "key": "21st",
+    "name": "21st",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:15.541Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "使用 AI 编码代理但缺乏设计审美的开发者",
+    "tagline": "为 AI 编码代理注入设计品味与参考库的协作平台",
+    "introduction": "21st.dev 是一个连接人类设计直觉与 AI 编码能力的中间层工具。它允许用户收集真实界面灵感、标注设计偏好（Taste），并将这些上下文自动同步给 Claude Code、Cursor 等主流编码代理，从而在生成代码时保持视觉一致性。此外，它还提供基于 PR 的设计 Bug 审查功能，帮助团队在合并前拦截 UI 缺陷。",
+    "caveats": [
+      "核心功能依赖特定编码代理（如 Cursor/Claude Code）的插件或 MCP 支持，非通用 API 接入",
+      "目前主要面向 Web/UI 开发场景，对后端逻辑或非可视化界面的辅助作用有限"
+    ],
+    "alternatives": [
+      "Vercel v0",
+      "Galileo AI"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网注册账号，浏览 Inspiration 板块并保存几个喜欢的界面组件到个人 Taste 库中",
+      "步骤2：安装对应 IDE 插件或在 CLI 中配置 MCP 服务，尝试让编码代理读取你的 Taste 库并生成一个登录页面，对比有无该上下文时的设计差异"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://21st.dev/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://21st.dev/opengraph-image.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "opensurgery": {
+    "key": "opensurgery",
+    "name": "OpenSurgery",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:16.012Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "医学生、外科医生及手术模拟爱好者",
+    "tagline": "基于浏览器与手机动作捕捉的腹腔镜胆囊切除模拟器",
+    "introduction": "OpenSurgery 是一款运行在浏览器中的腹腔镜手术模拟工具，专注于胆囊切除术的操作训练。它利用 iPhone 或网络摄像头进行手部动作捕捉，将用户的物理手势实时映射为虚拟手术器械的运动，提供沉浸式的空间智能交互体验。",
+    "caveats": [
+      "对硬件有特定要求，最佳体验依赖 iPhone 的动作追踪功能，普通电脑用户仅能使用受限的网络摄像头模式",
+      "目前主要聚焦于胆囊切除术单一场景，尚未覆盖其他复杂外科手术类型"
+    ],
+    "alternatives": [
+      "Osso VR",
+      "Fundamental Surgery"
+    ],
+    "scenarios": [
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 opensurgery.com 并注册账号，确保使用支持 WebXR 的现代浏览器（如 Chrome）",
+      "步骤2：按照指引连接 iPhone 作为动作传感器或启用电脑摄像头，进入模拟环境尝试抓取组织与旋转镜头操作"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.opensurgery.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.opensurgery.com/opensurgery-browser.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "fastdive": {
+    "key": "fastdive",
+    "name": "Fastdive",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:19.686Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "拥有 Apple Silicon Mac 且已配置 Claude Code 的用户",
+    "tagline": "基于 Claude Code 的 macOS 语音视觉自动化助手",
+    "introduction": "Fastdive 是一款运行在 macOS 上的开源语音代理，通过屏幕识别与无障碍接口实现自然语言操控电脑。它利用 Anthropic 的 Rattle 语言构建可证明的逻辑引擎，并依赖用户本地的 Claude Code 进行推理，支持填表、绘图标注及安全确认机制。",
+    "caveats": [
+      "严格限制硬件与系统：仅支持 Apple Silicon 芯片且必须为 macOS 26 或更高版本。",
+      "强依赖外部组件：必须预先安装并登录 Claude Code，否则无法执行核心推理任务。"
+    ],
+    "alternatives": [
+      "Raycast AI",
+      "Shortcuts (macOS)"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保 Mac 满足 Apple Silicon + macOS 26+ 条件，并在终端运行 `curl -fsSL https://fastdive.velofy.co/install.sh | sh` 完成安装。",
+      "步骤2：首次启动后授予麦克风、辅助功能和屏幕录制权限，连接已有的 Claude Code 账户，尝试说“Fastdive, what is this?”测试基础交互。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://fastdive.velofy.co/",
+    "githubRepo": "velofy/fastdive",
+    "stars": "11",
+    "license": "Apache-2.0",
+    "ogImage": "https://fastdive.velofy.co/og.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 0,
+      "openIssues": 1,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.6.0",
+        "publishedAt": "2026-12-23"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://fastdive.velofy.co/install.sh | sh",
+      "brew install --cask velofy/tap/fastdive"
+    ]
+  },
+  "wikimile": {
+    "key": "wikimile",
+    "name": "Wikimile",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:19.836Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "喜欢城市漫步、探索冷门地点的步行爱好者",
+    "tagline": "基于地理位置与步数的维基百科卡片收集游戏",
+    "introduction": "Wikimile 是一款将现实世界行走与维基百科知识结合的手机游戏。用户通过积累步数解锁位于真实地理坐标上的“卡片”，这些卡片源自维基百科条目，涵盖历史遗迹、冷门街道等地点。到达指定位置后，用户可开启卡片获取照片、简介及原文链接，并在个人地图上点亮足迹。",
+    "caveats": [
+      "Android 版本目前未上架 Google Play，需手动下载 APK 安装，存在一定安全信任门槛",
+      "核心玩法强依赖 GPS 定位精度和计步器权限，室内或信号弱区域体验受限"
+    ],
+    "alternatives": [
+      "Pokemon GO",
+      "Geocaching"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 wikimile.com，iOS 用户跳转 App Store 下载，Android 用户点击链接下载并允许安装未知来源应用",
+      "步骤2：授予应用位置与运动数据权限，在户外步行累积 2000 步以解锁第一张卡片，前往附近地标尝试开启"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://wikimile.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://wikimile.com/assets/social.jpg?v=3",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "gitgp": {
+    "key": "gitgp",
+    "name": "git.gp",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:19.970Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 1,
+    "targetAudience": "希望以游戏化方式回顾代码贡献的开发者",
+    "tagline": "将 GitHub 提交记录可视化为赛车城市的游戏化工具",
+    "introduction": "git.gp 是一款基于 Web 的代码贡献可视化工具，它将用户的 GitHub 提交历史映射为虚拟赛车城市的赛道与建筑。用户通过连接 GitHub 账号，即可在生成的场景中“驾驶”自己的代码贡献，体验竞速或挑战好友的乐趣。该工具旨在通过游戏化机制增强开发者对日常编码活动的感知与互动性。",
+    "caveats": [
+      "依赖 GitHub API 数据同步，若提交频率极低可能导致场景内容单薄",
+      "目前仅支持网页端体验，无移动端适配或离线版本"
+    ],
+    "alternatives": [
+      "GitHub Insights",
+      "Code Climate"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://www.git.gp/ 并使用 GitHub 账号授权登录",
+      "步骤2：等待系统生成个人专属的赛车城市地图，尝试点击不同区域查看对应的提交详情"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://www.git.gp/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.git.gp/og.jpg?v=2",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "railwayexpress": {
+    "key": "railwayexpress",
+    "name": "Railway Express",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:20.309Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要为 AI 编码代理提供安全迭代环境的开发者",
+    "tagline": "为 AI 代理提供可无限快照与回滚的云端生产环境副本",
+    "introduction": "Railway Express 是 Railway 云平台针对 AI 编码代理推出的专用功能，允许代理在隔离的“虚拟生产环境”中构建、预览和部署代码。它通过即时快照技术实现无限计算资源的快速分叉，支持从生产环境安全复制数据并在验证后一键应用变更，同时提供自动回滚和全栈可观测性能力。",
+    "caveats": [
+      "依赖 Railway 平台生态，无法独立作为本地工具使用，需绑定其云服务账户",
+      "高频次创建临时环境可能产生额外的云资源计费成本，需监控用量"
+    ],
+    "alternatives": [
+      "Vercel",
+      "Render"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 railway.com/express 并登录或注册 Railway 账户，连接现有项目仓库",
+      "步骤2：配置 CLI 工具（railway login），尝试运行 'railway status' 查看服务状态，或创建一个测试分支触发代理自动部署流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://railway.com/express",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://railway.com/og.png?v=2",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "saysans": {
+    "key": "saysans",
+    "name": "Say Sans",
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T08:07:24.207Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "英语学习者、语言教师及需要直观发音辅助的设计师",
+    "tagline": "将英语音标提示直接嵌入字形中的创新字体",
+    "introduction": "Say Sans 是一款通过视觉设计展示英语发音的字体，它将国际音标或简化发音提示直接融入字母形态中。用户无需额外软件即可在支持彩色字体的环境中查看单词读音，且所有处理均在本地完成，保障隐私。该字体目前主要面向美式英语，旨在降低阅读时的认知负荷。",
+    "caveats": [
+      "仅针对美式英语优化，英式或其他口音可能不准确；早期版本存在约0.3%的标记错误率",
+      "依赖系统对彩色字体（Color Fonts）的支持，目前在 Windows 和 Microsoft Word 中兼容性未测试，Mac 和 Chrome/Safari 体验最佳"
+    ],
+    "alternatives": [
+      "IPA Font",
+      "Lexend"
+    ],
+    "scenarios": [
+      "teaching",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 1MB 的 zip 包，解压后双击 SaySans.ttf 文件并在系统中选择“安装”",
+      "步骤2：在支持彩色字体的编辑器（如 Mac 上的 Pages 或浏览器网页）中输入英文句子，观察字母内部显示的红色小写 i 等发音提示符号"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://adam.am/saysans/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://adam.am/saysans/card.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
