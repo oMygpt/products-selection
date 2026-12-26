@@ -104387,5 +104387,786 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "swiftnative": {
+    "key": "swiftnative",
+    "name": "Swift Native",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:48.253Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "熟悉 SwiftUI 且希望跨平台开发原生应用的 iOS 开发者",
+    "tagline": "用 SwiftUI 语法编写代码，同时生成 iOS 和 Android 原生应用",
+    "introduction": "Swift Native 是一个概念验证型框架，允许开发者使用标准的 SwiftUI 语法（如 View、@State、NavigationStack）编写代码，并编译为真正的 iOS 和 Android 原生界面。它通过桥接技术实现热重载并保持状态，支持在两端分别渲染对应的原生控件（如 iOS 的 Glass Tab Bar 和 Android 的 Material Design），同时允许嵌入自定义的原生视图以处理复杂组件。",
+    "caveats": [
+      "目前明确标记为 Proof of Concept（概念验证），API 可能不稳定，不适合生产环境部署。",
+      "依赖较新的技术栈（iOS 17+, Swift 6.4, Expo SDK 58），对开发环境和目标设备版本有较高要求。"
+    ],
+    "alternatives": [
+      "React Native",
+      "Flutter",
+      "Kotlin Multiplatform Mobile (KMM)"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库 `gh repo clone cl3m/swift-native`，确保本地已安装 Xcode 15+ 和 Android Studio，并配置好 Expo CLI 环境。",
+      "步骤2：进入 `examples/demo` 目录，运行示例应用，观察同一份 Swift 代码如何在 iOS 模拟器和 Android 模拟器上分别渲染出符合各自平台规范的原生 UI 组件。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8081,
+    "directUrl": "https://github.com/cl3m/swift-native",
+    "githubRepo": "cl3m/swift-native",
+    "stars": "34",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/cl3m/swift-native",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 1,
+      "openIssues": 1,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone cl3m/swift-native"
+    ]
+  },
+  "comilla": {
+    "key": "comilla",
+    "name": "Comilla",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:48.419Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有 Apple Silicon Mac 且需静音输入的用户",
+    "tagline": "基于视觉唇语识别的 macOS 静音打字工具",
+    "introduction": "Comilla 是一款利用摄像头进行唇语识别的实验性 macOS 应用，允许用户在不使用麦克风的情况下通过口型输入文本。它依赖本地运行的机器学习模型实时解析面部动作，并将识别结果直接插入光标位置，支持英语输入并具备自定义词汇功能。",
+    "caveats": [
+      "硬件与系统限制严格：仅支持 Apple Silicon Mac 且必须运行 macOS 26.2+（目前为测试版），需预留约 3GB 空间下载 1GB 模型。",
+      "识别准确率有限：作为实验性功能，同音异义词或复杂句子易出错，官方明确建议在使用前人工校对文本，不适合高精度场景。"
+    ],
+    "alternatives": [
+      "Silent Speech Interface (SSI)",
+      "Apple Voice Control"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：从 GitHub Releases 下载 Comilla-0.4.0.dmg，拖入 Applications 文件夹并启动，首次运行需授权相机和辅助功能权限。",
+      "步骤2：在任意文本框中按下 Ctrl+P 或 Cmd+P 激活听写模式，面对摄像头清晰念出简短英文句子（如 'Hello world'），观察文字是否准确出现在光标处。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/IgnacioNavarro/comilla",
+    "githubRepo": "IgnacioNavarro/comilla",
+    "stars": "65",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/IgnacioNavarro/comilla",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 1,
+      "openIssues": 2,
+      "forks": 9,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.4.0",
+        "publishedAt": "2026-12-21"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone IgnacioNavarro/comilla"
+    ]
+  },
+  "kiri": {
+    "key": "kiri",
+    "name": "Kiri",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:48.688Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "需要快速查看或编辑远程服务器文件的 macOS 开发者",
+    "tagline": "半秒启动的 macOS 原生编辑器，支持 SSH 远程文件即时修改",
+    "introduction": "Kiri 是一款专为 macOS 设计的轻量级原生文本编辑器，主打极速启动（约0.5秒）和高效的大文件处理能力。它深度集成 SSH 协议，允许用户直接打开、编辑并保存远程服务器上的文件或文件夹，同时复用本地 ~/.ssh 配置。除了代码编辑，它还内置了 PDF 标注、CSV 表格视图及二进制 Hex 查看器，旨在替代繁琐的 IDE 进行快速修补工作。",
+    "caveats": [
+      "仅支持 macOS 26 (Tahoe) 及以上版本，旧版系统无法安装使用",
+      "定位为轻量编辑器而非完整 IDE，缺乏复杂的调试、重构和多项目管理功能"
+    ],
+    "alternatives": [
+      "Sublime Text",
+      "VS Code Remote-SSH"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://kiri.hellsoft.se/ 下载最新 .dmg 安装包并拖入 Applications 目录",
+      "步骤2：在终端运行 `kiri web:/etc/hosts` 测试 SSH 远程文件打开功能，或在应用内通过 ⌥⌘O 选择远程主机进行编辑体验"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://kiri.hellsoft.se/",
+    "githubRepo": "ErikHellman/kiri",
+    "stars": "93",
+    "license": "Apache-2.0",
+    "ogImage": "https://kiri.hellsoft.se/assets/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-26",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 4,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.1",
+        "publishedAt": "2026-12-25"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "brew install xcodegen"
+    ]
+  },
+  "geminidemolab": {
+    "key": "geminidemolab",
+    "name": "Gemini DemoLab",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:49.354Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Gemini 模型进行前端开发或深度研究的开发者",
+    "tagline": "Gemini 团队官方出品的前端设计与深度研究代理技能库",
+    "introduction": "该项目提供了一套经过 Gemini 团队测试的 Agent Skills，旨在增强编码助手在复杂任务中的表现。核心功能包括多智能体并行深度研究、针对 Gemini 4 优化的前端设计指导、以及基于 Nano Banana 3 的视差滚动网站构建与可视化图表生成。通过轻量级插件形式注入上下文，避免 Prompt 膨胀，显著提升代码生成质量与设计美感。",
+    "caveats": [
+      "部分高级技能（如 nano-banana-parallax）强依赖特定模型版本（Gemini Nano Banana 3），在其他模型上可能无法发挥预期效果或报错。",
+      "作为 Agent Skills，它不直接运行，必须配合支持该协议的 AI 编码工具（如 Cursor, Windsurf 等）及 CLI 环境使用，非独立应用。"
+    ],
+    "alternatives": [
+      "Anthropic Claude Code Skills",
+      "OpenAI Assistants API Tools"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已安装 Node.js 环境，并在终端中运行 `npx skills add google-gemini/demolab --list` 查看可用技能列表。",
+      "步骤2：选择适合当前项目的技能进行安装，例如运行 `npx skills add google-gemini/demolab --skill gemini-frontend-design`，然后在支持的 AI IDE 中尝试让助手重构一个网页界面以体验设计优化效果。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/google-gemini/demolab",
+    "githubRepo": "google-gemini/demolab",
+    "stars": "10368",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/google-gemini/demolab",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 1,
+      "openIssues": 12,
+      "forks": 643,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx skills add google-gemini/demolab --skill deep-research",
+      "npx skills add google-gemini/demolab --skill gemini-frontend-design",
+      "npx skills add google-gemini/demolab --skill nano-banana-parallax",
+      "npx skills add google-gemini/demolab --skill research-visuals",
+      "npx skills add google-gemini/demolab --list",
+      "npx ctx7 skills install /google-gemini/demolab deep-research"
+    ]
+  },
+  "rogue": {
+    "key": "rogue",
+    "name": "Rogue",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:53.369Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "具备GPU资源且需定制模型行为的研究人员或开发者",
+    "tagline": "通过神经元旋转编辑开源大模型，无需微调即可移除拒答机制",
+    "introduction": "Rogue 是一种基于权重编辑的技术，通过识别并旋转负责“拒绝回答”的 MLP 神经元（Givens 旋转），在不改变模型奇异值的前提下移除安全护栏。它不依赖梯度下降或传统微调，而是直接修改 `down_proj` 矩阵列，旨在保留模型原有能力同时消除拒答倾向。",
+    "caveats": [
+      "需要高性能 GPU 服务器及大量显存以加载 vLLM 和 Transformers 进行推理与评估",
+      "编辑后可能削弱模型安全性并降低部分任务准确率，且默认使用 OpenRouter 作为评判接口产生额外 API 费用"
+    ],
+    "alternatives": [
+      "Heretic",
+      "Llama-Guard-3"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在 Python 3.10+ 环境中运行 `pip install \"roguelm[vllm]\"` 安装核心库及推理后端",
+      "步骤2：准备有害/无害提示词文件，执行 `rogue <model_url> --harmful ... --harmless ...` 启动神经元定位与旋转流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://github.com/italianconcerto/roguelm",
+    "githubRepo": "italianconcerto/roguelm",
+    "stars": "106",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/italianconcerto/roguelm",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-25",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 12,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.1",
+        "publishedAt": "2026-12-24"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone italianconcerto/roguelm"
+    ]
+  },
+  "creaturelab": {
+    "key": "creaturelab",
+    "name": "Creature Lab",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:53.396Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "机器人算法工程师与强化学习研究人员",
+    "tagline": "将机器人仿真摔倒转化为可复现的回归测试工具",
+    "introduction": "Creature Lab 是一个基于 MuJoCo 物理引擎的开源测试框架，旨在通过记录导致模拟机器人摔倒的具体扰动参数（如推力大小、方向），将其转化为标准化的回归测试用例。当开发者更新控制策略或神经网络权重时，该工具能自动重放这些历史失败场景，对比新旧版本的表现差异，从而量化评估策略鲁棒性的变化。",
+    "caveats": [
+      "依赖 Python 3.11-3.14 环境及 MuJoCo 库，首次安装可能因编译依赖耗时较长",
+      "目前主要面向仿真环境验证，尚未提供直接对接真实硬件机器人的闭环测试接口"
+    ],
+    "alternatives": [
+      "Isaac Gym",
+      "PyBullet"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端执行 `pip install \"creature-lab[app]\"` 安装核心包与应用界面",
+      "步骤2：运行 `creature-lab` 启动本地 Web 应用，点击 'Try the sample test' 体验内置的人形机器人抗干扰回归测试流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://oneyerge.com/Creature-Lab/",
+    "githubRepo": "oney-erge/Creature-Lab",
+    "stars": "2",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/oney-erge/Creature-Lab",
+    "canEmbed": true,
+    "demoUrl": "https://colab.research.google.com/github/oney-erge/Creature-Lab/blob/main/examples/sandbox.ipynb",
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 1,
+      "openIssues": 5,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.9.1",
+        "publishedAt": "2026-12-13"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "pip install \"creature-lab[app]\""
+    ]
+  },
+  "heymint": {
+    "key": "heymint",
+    "name": "HeyMint",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:53.426Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 5,
+    "targetAudience": "拥有 Apple Silicon Mac 且追求本地化语音交互的用户",
+    "tagline": "驻留于 Mac 刘海屏的开源全能语音智能体",
+    "introduction": "Hey Mint 是一款专为 macOS 设计的开源桌面语音助手，通过视觉识别与系统级 API 控制实现“所见即所得”的操作。它利用 Gemini 模型理解指令，能自动点击、输入文本、管理文件及监控后台任务，并将状态实时显示在 MacBook 的刘海区域。",
+    "caveats": [
+      "严格依赖硬件环境：仅支持 Apple Silicon 芯片且 macOS 14.2+ 版本，Intel Mac 无法运行。",
+      "需自行配置后端：虽软件免费，但必须注册并获取 Google Gemini API Key 才能激活核心 AI 功能。"
+    ],
+    "alternatives": [
+      "Raycast",
+      "OpenAI Skydive (概念对标)"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保设备为 M系列芯片 Mac 且系统版本达标，在终端执行官方提供的 curl 安装脚本或下载最新 Release 安装包。",
+      "步骤2：首次启动需在系统设置中授予屏幕录制、辅助功能及麦克风权限，并在应用内填入有效的 Gemini API Key 以完成初始化。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://hey-mint.pages.dev/",
+    "githubRepo": "shivatmax/heymint",
+    "stars": "10",
+    "license": "GPL-3.0",
+    "ogImage": "https://hey-mint.pages.dev/assets/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-26",
+      "daysSincePush": 0,
+      "openIssues": 9,
+      "forks": 3,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.11.0",
+        "publishedAt": "2026-12-25"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://raw.githubusercontent.com/shivatmax/heymint/main/packaging/install.sh | bash"
+    ]
+  },
+  "rejigged": {
+    "key": "rejigged",
+    "name": "Rejigged",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:53.576Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "拥有乐高 Technic 套装并寻求新玩法的爱好者",
+    "tagline": "基于自有乐高零件生成可验证机械设计的AI工具",
+    "introduction": "Rejigged 是一款垂直领域的 AI 设计工具，允许用户输入拥有的乐高 Technic 套装编号及创意需求，自动生成仅使用现有零件的可构建机器方案。系统通过软件算法严格校验物理可行性（如齿轮啮合、碰撞检测、结构稳定性），并提供3D分步搭建指南、PDF说明书及 LeoCAD 模型文件。",
+    "caveats": [
+      "非实时生成：复杂设计需等待10-50分钟人工或后台处理，并非即时反馈。",
+      "硬件依赖强：必须拥有指定的乐高 Technic 实体套装，无法凭空创造零件清单。"
+    ],
+    "alternatives": [
+      "BrickLink Studio",
+      "LEGO Builder App"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 rejigged.app，在首页输入你拥有的乐高 Technic 套装编号（如 42100）或名称。",
+      "步骤2：描述你想建造的机器功能（例如“一个能抓取物体的机械臂”），提交后等待邮件通知查看生成的3D搭建步骤。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://rejigged.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://rejigged.app/img/crane-share.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "diffkind": {
+    "key": "diffkind",
+    "name": "Diffkind",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:57.685Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "使用第三方 API 的后端开发者与工程团队",
+    "tagline": "对照官方文档自动审查 PR 中的 API 调用错误",
+    "introduction": "Diffkind 是一款 AI 代码审查工具，专门针对 Pull Request 中的 API 调用进行静态分析。它通过实时比对服务商（如 Stripe、OpenAI）的官方文档和变更日志，识别分页遗漏、不安全重试、已废弃接口及未验证 Webhook 等常见集成缺陷，并在合并前提供修复建议。",
+    "caveats": [
+      "PR 审查功能目前处于早期访问阶段（Early Access），核心功能可能需要等待邀请或付费解锁",
+      "主要依赖 GitHub App 集成，对非 GitHub 托管的代码仓库支持情况未知"
+    ],
+    "alternatives": [
+      "CodeRabbit",
+      "Greptile"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 diffkind.com，点击 'Get PR reviews' 或相关入口，使用 GitHub 账号授权连接目标仓库",
+      "步骤2：在连接的仓库中创建一个包含第三方 API 调用（如 Stripe 列表查询）的测试 PR，观察 Diffkind 是否在两分钟内生成评论并指出潜在的分页或重试问题"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://diffkind.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://diffkind.com/share-image/home",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "keyweave": {
+    "key": "keyweave",
+    "name": "Key Weave",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:58.701Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "需要离线生成钢琴伴奏或独奏的音乐制作人及键盘手",
+    "tagline": "输入和弦即可离线生成双手钢琴伴奏与独奏的VST/AU插件",
+    "introduction": "Key Weave 是一款完全离线的音乐创作工具，支持将简化的和弦符号实时转化为具有声部导向（Voice-led）的双手钢琴伴奏或高音区独奏。它提供 VST3、AU 格式及独立应用版本，允许用户精细控制左右手间距、延音踏板释放时机以及独奏的呼吸感乐句结构，并支持 A/B 对比不同演奏风格。",
+    "caveats": [
+      "免费版仅包含12个预设且不支持 MIDI/WAV 导出，完整功能需付费升级至 Pro 版",
+      "Linux 版本对系统库有特定要求（glibc 2.35+），旧发行版可能无法直接运行 AppImage"
+    ],
+    "alternatives": [
+      "Toontrack EZkeys",
+      "Native Instruments Noire"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载对应系统的 Community Edition 安装包（Windows .exe / macOS .dmg / Linux .AppImage）并完成安装",
+      "步骤2：在 DAW 中加载插件或启动独立应用，输入如 'Cmaj7 | Am7' 的和弦序列，切换 Accompaniment 与 Solo 模式体验双手声部分离效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://hannes-software.com/key-weave/",
+    "githubRepo": "hannes-wan/key-weave-official",
+    "stars": "2",
+    "license": null,
+    "ogImage": "https://hannes-software.com/assets/key-weave/screenshots/performance-84ad7ef8d3.webp",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-23",
+      "daysSincePush": 2,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.4",
+        "publishedAt": "2026-12-23"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": []
+  },
+  "neutrino2": {
+    "key": "neutrino2",
+    "name": "Neutrino-2",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:58.970Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "拥有16GB Mac或8GB+ NVIDIA显卡的AI开发者",
+    "tagline": "4.8GB极致压缩的26B推理模型，支持本地高效运行",
+    "introduction": "Neutrino-2是一款通过循环架构将26.4B参数模型压缩至4.8GB的推理模型，在保留98.8%基准测试准确率的同时，实现了极高的智能密度。它原生支持Apple Silicon和NVIDIA GPU，提供OpenAI兼容接口及配套的Fermion Collider代理工具，允许用户在低显存设备上运行长上下文任务。",
+    "caveats": [
+      "硬件门槛明确：必须使用16GB及以上内存的Apple Silicon Mac或8GB以上显存的NVIDIA Turing架构及更新显卡，普通PC无法运行。",
+      "性能权衡：虽然压缩率极高，但在GPQA-Diamond等高难度推理基准上相比官方未压缩版本仍有约7%的性能损失。"
+    ],
+    "alternatives": [
+      "Ollama",
+      "LM Studio"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保设备满足硬件要求（Mac 16GB RAM 或 NVIDIA 8GB VRAM），在终端执行 `pip install -U fermion-research` 安装运行时环境。",
+      "步骤2：运行命令 `collider` 启动交互式代理会话，尝试输入简单指令如“列出当前目录文件”以验证模型加载与工具调用功能是否正常。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://fermionresearch.com/models/neutrino-2/",
+    "githubRepo": "fermionresearch/collider",
+    "stars": "37",
+    "license": "Apache-2.0",
+    "ogImage": "https://www.fermionresearch.com/images/og/neutrino-2-1200x630.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-25",
+      "daysSincePush": 1,
+      "openIssues": 3,
+      "forks": 4,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-23"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "pip install -U fermion-research",
+      "git clone https://github.com/fermionresearch/collider",
+      "pip install -e ."
+    ]
+  },
+  "microsprite": {
+    "key": "microsprite",
+    "name": "Microsprite",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:06:59.350Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "像素画爱好者、游戏开发者及需要快速生成素材的AI用户",
+    "tagline": "支持AI代理协作与MCP协议的浏览器端免费像素画编辑器",
+    "introduction": "Microsprite是一款无需安装的在线像素画与精灵动画编辑器，提供洋葱皮预览、图层管理及多种经典调色板。其核心特色在于通过MCP协议允许Claude或ChatGPT等AI Agent直接在画布上绘制草稿和修改图层，实现人机协作创作。",
+    "caveats": [
+      "AI绘图功能依赖外部Agent（如Claude/ChatGPT）配置MCP连接，非内置一键生成",
+      "高级导出格式（如带JSON的Sprite Sheet）可能需登录账户才能保存至个人主页"
+    ],
+    "alternatives": [
+      "Aseprite",
+      "Piskel",
+      "Pixel Studio"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 microsprite.com，无需注册即可直接开始绘制基础像素图形",
+      "步骤2：若具备技术背景，可尝试配置本地MCP服务连接Claude，测试让AI在指定图层自动绘制简单精灵"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://microsprite.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://microsprite.com/microsprite-og.jpg?v=2",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "bun15": {
+    "key": "bun15",
+    "name": "Bun 1.5",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:07:02.832Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "追求极致启动速度与构建效率的 JS/TS 开发者",
+    "tagline": "集运行时、打包器与包管理于一体的极速 JavaScript 工具链",
+    "introduction": "Bun 是一个用 Rust 编写并基于 JavaScriptCore 引擎的高性能 JavaScript 运行时及全栈工具链。它将 Node.js 替代方案、npm 兼容包管理器、测试运行器、打包器和 TypeScript 编译器整合在单个二进制文件中，显著降低内存占用并提升冷启动速度。其核心特性包括开箱即用的 TS/JSX 支持以及将代码提前编译为原生可执行文件的能力。",
+    "caveats": [
+      "部分依赖 Node.js 特定底层 API（如某些 native addons）的库可能存在兼容性问题，需查阅官方兼容性列表。",
+      "Linux 用户需确保内核版本至少为 5.1（推荐 5.6+），且 x64 CPU 需支持 AVX2 指令集，否则可能报错。"
+    ],
+    "alternatives": [
+      "Node.js",
+      "Deno"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：通过终端执行 `curl -fsSL https://bun.com/install | bash` 完成一键安装，随后运行 `bun --version` 验证环境。",
+      "步骤2：创建一个简单的 `index.ts` 文件，使用 `bun run index.ts` 直接运行以体验零配置 TS 支持，或尝试 `bun compile index.ts --output ./app` 生成独立可执行文件。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://bun.com/",
+    "githubRepo": "oven-sh/bun",
+    "stars": "97550",
+    "license": null,
+    "ogImage": "https://bun.com/share_v4.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-26",
+      "daysSincePush": 0,
+      "openIssues": 4436,
+      "forks": 5296,
+      "archived": false,
+      "latestRelease": {
+        "tag": "bun-v1.5.0",
+        "publishedAt": "2026-12-18"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "bun run index.tsx             # TS and JSX supported out-of-the-box",
+      "bun test                      # run tests",
+      "bun run start                 # run the `start` script in `package.json`",
+      "bun install <pkg>             # install a package",
+      "bunx cowsay 'Hello, world!'   # execute a package",
+      "curl -fsSL https://bun.com/install | bash"
+    ]
+  },
+  "fixa": {
+    "key": "fixa",
+    "name": "Fixa",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:07:02.977Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要自动化代码修复与PR提交的开发者",
+    "tagline": "拥有独立云环境的AI软件工程师，自动交付PR",
+    "introduction": "Fixa 是一个运行在云端沙箱中的 AI 代理，具备独立的计算环境。用户只需提供 GitHub 仓库链接或自然语言需求，它即可自主编写代码、运行测试并验证 UI，最终直接提交 Pull Request。",
+    "caveats": [
+      "依赖云端执行环境，对私有仓库权限配置及网络连通性有较高要求",
+      "复杂业务逻辑的上下文理解可能受限，生成的 PR 仍需人工严格审查"
+    ],
+    "alternatives": [
+      "Devin",
+      "GitHub Copilot Workspace"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 fixa.dev 官网，使用 GitHub 账号登录并授权目标仓库",
+      "步骤2：输入一个具体的 Bug 修复指令或新功能需求，观察其规划步骤并等待 PR 生成"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://fixa.dev/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://fixa.dev/og-image.png?v=3",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "pixelartstudio": {
+    "key": "pixelartstudio",
+    "name": "pixelart.studio",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T08:07:05.756Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "希望用AI代理快速生成像素游戏的独立开发者",
+    "tagline": "为编码代理提供像素艺术参考与运行环境的引擎",
+    "introduction": "pixelart.studio 是一个基于 Rust 开发的像素游戏引擎，通过 MCP 协议连接 Claude、Codex 等编码代理。它不内置 AI 模型，而是作为“脚手架”向代理提供 Lua 绘图代码参考和构建指南，由代理编写游戏逻辑，引擎负责渲染、预览及跨平台打包（Linux/Windows/Web）。",
+    "caveats": [
+      "项目处于早期阶段（Young），功能可能不稳定且部分特性尚未完成",
+      "macOS 支持未经过官方验证，主要开发环境为 Linux，Windows 依赖交叉编译"
+    ],
+    "alternatives": [
+      "Godot Engine",
+      "PICO-8"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆 GitHub 仓库并安装 Rust (>=1.95) 及 C 编译器，在 Linux 下还需安装 ALSA 头文件，运行 `cargo run --release -p pxs-editor` 启动桌面应用",
+      "步骤2：在应用中点击 'Connect your AI'，复制生成的 MCP 配置命令粘贴到 Claude Code 或 Codex 终端中，登录授权后即可让 AI 开始编写并实时预览像素游戏"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://pixelart.studio/",
+    "githubRepo": "LegoFighter/pixelart-studio-engine",
+    "stars": "81",
+    "license": "Unlicense",
+    "ogImage": "https://pixelart.studio/media/og.png?v=1051a42daf4a",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-26",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 8,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": []
   }
 }
