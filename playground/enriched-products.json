@@ -105168,5 +105168,893 @@
       "activityTier": "active"
     },
     "quickCommands": []
+  },
+  "uiuxpromax": {
+    "key": "uiuxpromax",
+    "name": "UI UX Pro Max",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:46.683Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 AI 编码代理（如 Cursor/Copilot）的开发者",
+    "tagline": "为 AI 编码代理注入专业 UI/UX 设计智能的技能库",
+    "introduction": "UI UX Pro Max 是一个专为 AI 编码代理设计的开源技能包，内置 194 条推理规则和 80 种可搜索的 UI 风格。它通过提供结构化的设计上下文，帮助 AI 生成符合现代审美、响应式且具备专业交互细节的前端代码，而非仅依赖通用训练数据。",
+    "caveats": [
+      "需配合支持自定义系统提示或工具调用的 AI IDE（如 Cursor、Windsurf）才能发挥最佳效果，纯聊天界面集成较复杂",
+      "生成的代码质量高度依赖底层 LLM 的能力，若模型本身对 CSS/Tailwind 理解不足，可能产生样式冲突"
+    ],
+    "alternatives": [
+      "v0.dev",
+      "Shadcn UI"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：运行 `npm install -g ui-ux-pro-max-cli` 安装 CLI 工具，或在 GitHub 仓库中下载对应的 Skill 文件",
+      "步骤2：在 AI IDE 的系统提示词中引用该 Skill 的规则，并尝试让 AI 基于特定风格（如 'Minimalist SaaS'）生成一个登录页面组件"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "githubRepo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars": "173369",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/nextlevelbuilder/ui-ux-pro-max-skill",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-27",
+      "daysSincePush": 0,
+      "openIssues": 209,
+      "forks": 17983,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v2.15.0",
+        "publishedAt": "2026-08-13"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install -g ui-ux-pro-max-cli"
+    ]
+  },
+  "loglane": {
+    "key": "loglane",
+    "name": "Loglane",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:46.978Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 10,
+    "targetAudience": "使用 Claude Code/Cursor 等代理且需生产环境可观测性的开发者",
+    "tagline": "基于 Cloudflare 的 OTel 原生可观测平台，支持 AI 代理通过 MCP 查询日志链路",
+    "introduction": "Loglane 是一个运行在 Cloudflare Workers 上的开源可观测性平台，采用 OpenTelemetry 标准收集日志、追踪和指标。其核心特性是内置 MCP 服务器，允许编码代理（如 Claude Code）直接查询遥测数据以调试生产问题。数据以 Apache Iceberg 格式存储在用户自有的 R2 桶中，支持 SQL 查询和全栈监控。",
+    "caveats": [
+      "强依赖 Cloudflare 基础设施（Workers/R2），无法在非 CF 环境轻松自托管",
+      "目前主要面向 TypeScript/Node.js 生态优化，其他语言 SDK 兼容性需自行验证"
+    ],
+    "alternatives": [
+      "Sentry",
+      "Grafana Loki"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 console.loglane.dev 注册账号并创建 Workspace，获取 API Key (llk_...)",
+      "步骤2：在终端运行 `claude mcp add --scope user --transport http loglane https://console.loglane.dev/mcp --header \"Authorization: Bearer llk_你的Key\"` 配置 Claude Code 连接"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://loglane.dev/",
+    "githubRepo": "coreplanelabs/loglane",
+    "stars": "189",
+    "license": "MIT",
+    "ogImage": "https://loglane.dev/og/home.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-27",
+      "daysSincePush": 0,
+      "openIssues": 5,
+      "forks": 9,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.6.0",
+        "publishedAt": "2026-12-24"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "bunx loglane install",
+      "claude plugin marketplace add coreplanelabs/loglane",
+      "claude plugin install loglane@loglane",
+      "claude mcp add --scope user --transport http loglane https://console.loglane.dev/mcp --header \"Authorization: Bearer llk_...\""
+    ]
+  },
+  "secondbrainforai42": {
+    "key": "secondbrainforai42",
+    "name": "Second Brain for AI 4.2",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:47.031Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用多个 AI 工具且希望共享上下文的开发者",
+    "tagline": "基于 Cloudflare Workers 的跨 AI 工具统一记忆系统",
+    "introduction": "Second Brain for AI 是一个运行在用户自有 Cloudflare 账号中的 MCP (Model Context Protocol) 服务器，旨在为 Claude、ChatGPT、Cursor 等 AI 工具提供统一的持久化记忆层。它通过语义检索而非关键词匹配来召回上下文，支持个人与团队层级隔离，并提供桌面客户端以实现快速部署和配置。",
+    "caveats": [
+      "依赖 Cloudflare Workers 环境，虽提供免费额度但重度使用可能产生费用或受限于免费配额",
+      "需要用户具备基本的 Cloudflare 账号管理能力或接受桌面端自动配置的权限"
+    ],
+    "alternatives": [
+      "Mem0",
+      "Zep"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应操作系统的桌面客户端（Mac/Windows），或通过 'Deploy to Cloudflare' 按钮一键部署到云端",
+      "步骤2：启动桌面应用完成初始化后，在 Claude Desktop 或 Cursor 的配置文件中添加该 MCP Server 地址，尝试让不同 AI 工具读取同一份记忆数据以验证连通性"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8787,
+    "directUrl": "https://github.com/rahilp/second-brain-cloudflare",
+    "githubRepo": "rahilp/second-brain-cloudflare",
+    "stars": "1019",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/rahilp/second-brain-cloudflare",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-26",
+      "daysSincePush": 0,
+      "openIssues": 11,
+      "forks": 147,
+      "archived": false,
+      "latestRelease": {
+        "tag": "installer-v4.2.6",
+        "publishedAt": "2026-12-25"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone rahilp/second-brain-cloudflare"
+    ]
+  },
+  "agentspriteforge": {
+    "key": "agentspriteforge",
+    "name": "Agent Sprite Forge",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:48.413Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "使用 Claude Code/Codex 等代理的独立游戏开发者",
+    "tagline": "让编码代理将一句话描述转化为全套2D游戏资产与可玩原型",
+    "introduction": "Agent Sprite Forge 是一套专为 AI 编码代理（如 Claude Code、Codex）设计的技能插件，旨在自动化生成 2D 游戏美术资源。它通过“单张主图生成多动作视频片段”再经确定性 Python 工具链处理，输出关键帧动画、地图及可直接在浏览器中运行的 HD-2D 或横版过关游戏原型。该工具大幅降低了从概念到可玩 Demo 的制作门槛，支持导出至 Godot 或 Aseprite 等引擎。",
+    "caveats": [
+      "必须依赖特定的 AI 编码代理环境（如 Claude Code CLI）才能运行，无法作为独立桌面软件直接使用。",
+      "生成高质量像素艺术和流畅动画极度依赖底层图像/视频生成模型的能力与 API 配额，可能产生较高的 Token 消耗成本。"
+    ],
+    "alternatives": [
+      "PixelLab.ai",
+      "Aseprite (with AI plugins)"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已安装 Claude Code CLI，并配置好相应的 API Key；执行 `claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills` 添加插件源。",
+      "步骤2：运行 `claude plugin install agent-sprite-forge@agent-sprite-forge` 安装插件后，在对话中输入类似“创建一个穿黄色雨衣送快递的小男孩角色，包含跑步、跳跃和攻击动作”的提示词，观察代理自动调用工具生成 sprite sheet 和可玩 HTML 文件的过程。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/0x0funky/agent-sprite-forge",
+    "githubRepo": "0x0funky/agent-sprite-forge",
+    "stars": "8301",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/0x0funky/agent-sprite-forge",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-26",
+      "daysSincePush": 1,
+      "openIssues": 19,
+      "forks": 786,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.2",
+        "publishedAt": "2026-12-26"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills",
+      "claude plugin install agent-sprite-forge@agent-sprite-forge",
+      "git clone https://github.com/0x0funky/agent-sprite-forge.git"
+    ]
+  },
+  "futureagi": {
+    "key": "futureagi",
+    "name": "Future AGI",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:51.193Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要监控、评测并优化 AI Agent 性能的开发者与团队",
+    "tagline": "开源可自托管的 AI Agent 自我改进基础设施平台",
+    "introduction": "Future AGI 提供了一套完整的工具链，用于追踪 AI Agent 的执行轨迹、运行自动化评测以及模拟场景。它通过网关和护栏机制收集数据，并将这些洞察转化为对 Agent 行为的持续优化建议，支持 Python、TypeScript 等多语言 SDK 集成。",
+    "caveats": [
+      "完全自托管部署需要配置 Docker 环境及数据库依赖，初始搭建复杂度较高",
+      "核心功能深度依赖 OpenTelemetry 标准，现有非 OTel 架构的项目迁移成本较大"
+    ],
+    "alternatives": [
+      "LangSmith",
+      "Arize Phoenix"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并安装基础依赖包 `pip install -U \"fi-instrumentation-otel>=1.5.0\" traceai-openai openai`",
+      "步骤2：使用提供的 SDK 在代码中初始化 Trace 客户端，运行一个简单的 LLM 调用以生成第一条执行轨迹并在控制台查看"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/future-agi/future-agi",
+    "githubRepo": "future-agi/future-agi",
+    "stars": "6685",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/future-agi/future-agi",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-27",
+      "daysSincePush": 0,
+      "openIssues": 1259,
+      "forks": 808,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.68.2",
+        "publishedAt": "2026-12-25"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/future-agi/future-agi.git",
+      "pip install -U \"fi-instrumentation-otel>=1.5.0\" traceai-openai openai"
+    ]
+  },
+  "piweb": {
+    "key": "piweb",
+    "name": "Pi Web",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:52.070Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "已使用 pi 编码代理并偏好图形化界面的开发者",
+    "tagline": "为 pi 编码代理提供本地浏览器可视化交互界面",
+    "introduction": "Pi Web 是专为 pi 编码代理设计的本地前端工具，通过复用 pi 的配置文件与会话数据，实现无缝衔接。它提供基于浏览器的图形界面，支持会话管理、Git 差异查看、文件预览及多模型配置，旨在提升命令行代理的可操作性与可视性。",
+    "caveats": [
+      "必须预先安装并配置好 pi 编码代理才能正常使用，无法独立运行",
+      "npm 方式启动要求 Node.js 版本不低于 22.19.0，旧环境需升级"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Windsurf"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：下载对应系统的桌面版压缩包（Mac/Windows）或确保 Node.js >= 22.19.0 后运行 `npx @agegr/pi-web@latest`",
+      "步骤2：在自动打开的浏览器界面中，尝试新建一个会话，并使用 `#` 引用历史对话上下文，同时检查侧边栏的 Git diff 视图功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 30141,
+    "directUrl": "https://github.com/agegr/pi-web",
+    "githubRepo": "agegr/pi-web",
+    "stars": "9396",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/agegr/pi-web",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-27",
+      "daysSincePush": 0,
+      "openIssues": 13,
+      "forks": 1424,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.25.0",
+        "publishedAt": "2026-12-24"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx @agegr/pi-web@latest",
+      "npm install -g @agegr/pi-web@latest"
+    ]
+  },
+  "astryx": {
+    "key": "astryx",
+    "name": "Astryx",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:52.125Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 React 19+ 的前端工程师与 AI 辅助开发者",
+    "tagline": "Meta 开源的 React 设计系统，支持人与 AI 协同构建",
+    "introduction": "Astryx 是 Meta 内部演进八年的开源设计系统，提供 150+ 可访问性组件、主题定制及 CLI 工具。它基于 React 19 和 StyleX 构建，允许通过 CSS 变量或 className 灵活覆盖样式，无需绑定特定样式库。其核心特性包括为 AI 代理优化的 API 文档结构以及一键初始化功能，旨在统一人类开发者与 AI 助手的开发体验。",
+    "caveats": [
+      "强制依赖 React 19 及以上版本，旧版 React 项目无法直接使用",
+      "目前处于 Beta 阶段，API 和组件行为可能在正式版发布前发生破坏性变更"
+    ],
+    "alternatives": [
+      "shadcn/ui",
+      "Material UI",
+      "Ant Design"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `npx @astryxdesign/cli init` 完成基础配置并生成 AGENTS.md/CLAUDE.md 指引文件",
+      "步骤2：访问官方 Sandbox (https://astryx.atmeta.com/sandbox/) 在线预览组件效果，或在项目中导入 `@astryxdesign/core` 尝试渲染一个 Button 组件"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/meta/astryx",
+    "githubRepo": "meta/astryx",
+    "stars": "37945",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/meta/astryx",
+    "canEmbed": false,
+    "demoUrl": "https://astryx.atmeta.com/sandbox/",
+    "health": {
+      "pushedAt": "2026-12-27",
+      "daysSincePush": 0,
+      "openIssues": 733,
+      "forks": 2881,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.7.36",
+        "publishedAt": "2026-12-25"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
+      "npm install -D @astryxdesign/cli",
+      "pnpm add @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
+      "pnpm add -D @astryxdesign/cli",
+      "npx @astryxdesign/cli init   # or: pnpm exec astryx init / yarn astryx init",
+      "npm i -g @astryxdesign/cli"
+    ]
+  },
+  "wholechip": {
+    "key": "wholechip",
+    "name": "WholeChip",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:53.927Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有 Apple Silicon Mac 的 AI 开发者与研究人员",
+    "tagline": "基于 Swift/Metal 原生引擎，解锁 M6 芯片 FP8 与神经引擎训练潜力",
+    "introduction": "WholeChip 是一个零依赖的 Swift/Metal 原生引擎及 macOS 应用，旨在充分利用 Apple M6 芯片中常被闲置的 8-bit FP8 GPU 单元和 16-core 神经引擎。通过直接设备 FlashAttention-2 训练和硬件 BF16 梯度优化，它在小型 LLM 训练中实现了比 Apple MLX 快 2.1x 至 2.4x 的速度，并支持在有限内存下运行量化大模型。",
+    "caveats": [
+      "仅支持 macOS Apple Silicon (M4/M5/M6) 平台，且部分特性依赖最新的 Metal 4.1 API 和 macOS 27.2.1+ 系统版本",
+      "目前主要面向小参数模型（如 Stories110M, Qwen3-0.6B）的训练加速，对超大模型的显存管理仍受限于消费级 Mac 的统一内存架构"
+    ],
+    "alternatives": [
+      "Apple MLX",
+      "PyTorch MPS"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库 `git clone https://github.com/RavenscarAI/WholeChip.git` 并在 Xcode 或命令行中构建 macOS 应用",
+      "步骤2：运行内置基准测试脚本 `scripts/bench_mlx_stories110m.py` 对比 WholeChip FP8 路径与标准 MLX BF16 路径的训练吞吐量差异"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/RavenscarAI/WholeChip",
+    "githubRepo": "RavenscarAI/WholeChip",
+    "stars": "11",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/RavenscarAI/WholeChip",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-27",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.2.0",
+        "publishedAt": "2026-12-25"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/RavenscarAI/WholeChip.git"
+    ]
+  },
+  "tessera": {
+    "key": "tessera",
+    "name": "Tessera",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:56.690Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有 Home Assistant 和 ESP32 触摸屏的智能家居极客",
+    "tagline": "将廉价 ESP32 触摸屏转化为 Home Assistant 可视化控制面板",
+    "introduction": "Tessera（原名 ESP Screens）是一个专为 Home Assistant 设计的开源插件，允许用户通过简单的图形编辑器配置界面，将 CYD、Guition 或 Waveshare 等低成本 ESP32 彩色触摸屏变为智能家居控制终端。它支持灯光、温控、安防等多种实体展示，并提供深色/浅色模式切换，旨在以极低硬件成本实现全屋智能中控屏功能。",
+    "caveats": [
+      "仅支持彩色 LCD 触摸屏，不支持电子墨水屏（E-ink），后者需使用同名但独立的 Tesserae 项目。",
+      "项目目前处于寻求资金维持阶段，单人维护可能导致更新频率不稳定或长期支持存在不确定性。"
+    ],
+    "alternatives": [
+      "Lovelace UI",
+      "Home Assistant Companion App",
+      "ESPHome Dashboard"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在 Home Assistant 中点击“设置”->“加载项”->“加载项商店”，添加仓库 URL https://github.com/MaxGramser/homeassistant_espscreen 并安装 Tessera Screen Manager。",
+      "步骤2：准备一台刷好固件的 ESP32 触摸屏（如 CYD），连接同一局域网 Wi-Fi，在 Tessera 面板中添加设备并拖拽组件构建你的第一个房间控制界面。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 80,
+    "directUrl": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "githubRepo": "MaxGramser/homeassistant_espscreen",
+    "stars": "2019",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/MaxGramser/homeassistant_espscreen",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-27",
+      "daysSincePush": 0,
+      "openIssues": 149,
+      "forks": 303,
+      "archived": false,
+      "latestRelease": {
+        "tag": "screens-v0.4.134",
+        "publishedAt": "2026-12-27"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone MaxGramser/homeassistant_espscreen"
+    ]
+  },
+  "thinkrail": {
+    "key": "thinkrail",
+    "name": "ThinkRail",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:57.810Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要并行运行多个 AI 编码代理的开发者",
+    "tagline": "基于 Git Worktree 隔离与 Spec 驱动的开源 Agentic IDE",
+    "introduction": "ThinkRail 是一款由 JetBrains 孵化的开源 Agentic IDE，核心机制是利用 Git Worktree 为每个 AI 代理任务创建独立的分支和工作目录，实现多代理并行开发且互不干扰。它内置 pi 编码代理引擎，并引入“Spec Graph”（规格图谱）概念，让代理能够读取和维护项目意图文件，从而在长期会话中保持对代码库上下文的理解。",
+    "caveats": [
+      "必须依赖本地 Git 环境及 Worktree 机制，非纯 Web 体验，需下载桌面客户端或 CLI 启动器",
+      "作为 JetBrains 孵化项目，目前处于早期阶段，部分高级功能可能仍在迭代中，稳定性需自行验证"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Windsurf"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://thinkrail.ai/ 下载对应操作系统的原生安装包，或通过终端执行 `curl -fsSL https://install.thinkrail.ai | bash` 安装 CLI 启动器",
+      "步骤2：打开一个现有的 Git 仓库作为项目，尝试创建一个新 Workspace，观察其如何自动切分 Git 分支，并在编辑器中与 pi 代理进行对话以生成代码变更"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://thinkrail.ai/",
+    "githubRepo": "JetBrains/thinkrail",
+    "stars": "8643",
+    "license": "Apache-2.0",
+    "ogImage": "https://thinkrail.ai/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-26",
+      "daysSincePush": 0,
+      "openIssues": 320,
+      "forks": 572,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.6.1",
+        "publishedAt": "2026-12-23"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://install.thinkrail.ai | bash"
+    ]
+  },
+  "vercelracingclub": {
+    "key": "vercelracingclub",
+    "name": "Vercel Racing Club",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:57.831Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "对AI模型能力对比感兴趣的开发者或极客玩家",
+    "tagline": "基于浏览器运行的AI模型赛车竞技平台",
+    "introduction": "Vercel Racing Club (VRC) 是一个允许用户在浏览器中直接与多个主流 AI 模型进行赛车对抗的互动项目。它通过可视化方式展示不同大语言模型在特定任务（如驾驶逻辑生成）上的表现差异，提供即时且无需配置的娱乐化技术演示体验。",
+    "caveats": [
+      "作为实验性 Demo，服务器冷启动可能导致首次加载等待时间较长",
+      "游戏逻辑完全依赖前端 JavaScript 执行，弱网环境或禁用 JS 将无法运行"
+    ],
+    "alternatives": [
+      "Hugging Face Spaces",
+      "Replit Projects"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://vracing.vercel.app/ ，若提示加载慢请刷新页面等待 Serverless 实例唤醒",
+      "步骤2：在界面中选择赛道与对手 AI 模型（如 Claude Fable 5.2），点击开始观察 AI 生成的驾驶行为与实时竞速结果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://vracing.vercel.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://vracing.vercel.app/opengraph-image.gif",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "goopso": {
+    "key": "goopso",
+    "name": "goop.so",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:06:59.478Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Claude Code/Cursor 等 AI 代理构建前端界面的开发者",
+    "tagline": "为 AI 编码代理提供真实网站设计代码库与 MCP 插件",
+    "introduction": "Goop 是一个将知名 SaaS 产品（如 Linear, Sentry）的 UI 重构为 React/Tailwind 代码的设计库。它通过 MCP 服务器和 MIT 协议的 Design Skill 插件，让 Claude Code、Cursor 等 AI 代理能直接读取并复用这些高质量组件，从而生成风格统一且美观的前端界面。",
+    "caveats": [
+      "核心功能依赖外部 MCP 服务器 (mcp.goop.so)，需注册账号才能解锁完整页面或高级设计，非纯离线工具。",
+      "生成的代码强绑定 React 和 Tailwind CSS 技术栈，若项目使用 Vue/Svelte 或其他样式方案则无法直接复用。"
+    ],
+    "alternatives": [
+      "shadcn/ui",
+      "Tailwind UI"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "claude-code"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `claude plugin marketplace add goop-so/skills` 和 `claude plugin install goop@goop` 安装插件。",
+      "步骤2：在 Claude Code 中提示“参考 Goop 的 Linear 设计风格创建一个仪表盘”，观察 AI 如何调用 MCP 获取组件代码并生成页面。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://goop.so/",
+    "githubRepo": "goop-so/skills",
+    "stars": "0",
+    "license": "MIT",
+    "ogImage": "https://goop.so/og/index.jpg?v=3",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-25",
+      "daysSincePush": 1,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.3.1",
+        "publishedAt": "2026-12-09"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "claude plugin marketplace add goop-so/skills",
+      "claude plugin install goop@goop",
+      "codex plugin marketplace add goop-so/skills",
+      "npx skills add goop-so/skills",
+      "claude mcp add --transport http goop https://mcp.goop.so/mcp"
+    ]
+  },
+  "lastpage": {
+    "key": "lastpage",
+    "name": "Last Page",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:07:00.469Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "喜欢极简手绘风与怀旧校园题材的休闲玩家",
+    "tagline": "基于浏览器的手绘风格笔记本平台射击小游戏",
+    "introduction": "Last Page 是一款运行在浏览器中的轻量级独立游戏，视觉风格模拟真实学校笔记本。核心玩法结合页面翻转机制与红笔射击动作，旨在提供短平快的休闲体验。",
+    "caveats": [
+      "仅支持桌面端浏览器访问，移动端触控适配可能不佳",
+      "作为个人或小团队作品，内容深度和关卡数量相对有限"
+    ],
+    "alternatives": [
+      "Celeste (Web Demo)",
+      "Vampire Survivors (Web)"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：直接访问官网 https://last-page-game.vercel.app/ 即可开始游戏，无需下载或安装",
+      "步骤2：尝试使用键盘方向键控制角色移动，空格键跳跃，鼠标点击进行“射红笔”操作，体验翻页带来的场景切换"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://last-page-game.vercel.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://last-page-game.vercel.app/cover.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "quibble": {
+    "key": "quibble",
+    "name": "Quibble",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:07:02.671Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "喜欢沉浸式阅读与世界观探索的小说读者及作者",
+    "tagline": "融合互动地图与设定卡的沉浸式小说平台",
+    "introduction": "Quibble 是一个面向创作者的沉浸式虚构故事平台，允许作者在正文中嵌入可交互的世界观元素。读者在阅读过程中可以即时展开地图、查看角色档案和历史背景，从而在不中断叙事流的情况下深入理解复杂的故事世界。",
+    "caveats": [
+      "目前主要依赖移动端或响应式 Web 体验，桌面端深度功能可能受限",
+      "内容生态尚处于早期阶段，热门作品数量相对传统网文平台较少"
+    ],
+    "alternatives": [
+      "Wattpad",
+      "Kindle Vella"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 goquibble.com 并注册账号，浏览首页推荐的不同题材（如奇幻、科幻）的短篇或连载作品",
+      "步骤2：选择一部带有“World”标签的作品开始阅读，尝试点击文中高亮的专有名词或地点，体验弹出的设定卡与地图联动效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.goquibble.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.goquibble.com/assets/images/misc/card-2026.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "aisvgconverter": {
+    "key": "aisvgconverter",
+    "name": "AI SVG Converter",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:07:03.597Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速将位图转为可编辑矢量图的平面设计师或开发者",
+    "tagline": "结合本地描摹与AI重建的在线SVG转换工具",
+    "introduction": "该工具提供两种核心模式：基于浏览器的本地矢量描摹（Quick Trace）和云端AI矢量重建。它不仅能追踪像素轮廓，还能通过AI识别并重构形状、颜色和文本结构，生成包含分组元素的可编辑SVG代码，适用于Logo、插图及图表的矢量化处理。",
+    "caveats": [
+      "AI重建模型目前显示为暂时不可用，用户可能仅能使用基础本地描摹功能",
+      "上传文件限制为10MB以内，且仅支持PNG、JPG、JPEG和WebP格式"
+    ],
+    "alternatives": [
+      "Vectorizer.AI",
+      "Adobe Illustrator Image Trace"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://aisvgconverter.com/ ，直接拖拽一张简单的Logo图片到上传区域",
+      "步骤2：选择 'Quick Trace' 模式进行本地处理，查看生成的SVG代码结构及下载选项"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://aisvgconverter.com/",
+    "githubRepo": "sing1ee/ai-svg-converter-com",
+    "stars": null,
+    "license": null,
+    "ogImage": "https://aisvgconverter.com/og-image.avif",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "aesop": {
+    "key": "aesop",
+    "name": "Aesop",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:07:05.340Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "需要结构化规划长篇小说或剧本的创作者",
+    "tagline": "基于看板隐喻的免费长篇小说与剧本创作工具",
+    "introduction": "Aesop 是一款专为长篇小说和剧本设计的桌面写作软件，摒弃传统文档线性结构，采用“看板+卡片”的非线性组织方式。它将场景、角色、设定和研究笔记模块化，支持无限历史版本回溯，并允许同一场景卡片在不同视图间同步，旨在通过可视化结构辅助复杂的叙事规划与修订。",
+    "caveats": [
+      "必须下载并安装桌面客户端才能使用，无在线网页版直接体验入口",
+      "核心卖点依赖本地文件管理，跨设备实时同步能力未明确提及，可能需配合网盘使用"
+    ],
+    "alternatives": [
+      "Scrivener",
+      "Obsidian"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.aesop.ink/ 点击 Download for Windows/macOS/Linux 下载安装包并完成安装",
+      "步骤2：新建项目后，尝试创建几个“Board”（如大纲板、角色板），将不同场景作为“Card”拖入其中，测试卡片在多板间的联动及全屏编辑体验"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.aesop.ink/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://aesop.ink/img/aesop-writing-software.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "compactagenda": {
+    "key": "compactagenda",
+    "name": "Compact Agenda",
+    "date": "2026-12-27",
+    "updatedAt": "2026-12-27T08:07:05.698Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "一次性买断",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "重度使用 Apple 生态且追求高效日程管理的 Mac/iOS 用户",
+    "tagline": "整合日历、提醒与笔记的本地化效率工具，无账号依赖",
+    "introduction": "Compact Agenda 是一款专为 Apple 生态设计的生产力应用，将原生日历、提醒事项和笔记功能整合在单一界面中。它直接读取设备本地的日历和提醒数据，并将笔记存储在用户的 iCloud Drive 中，无需创建新账户或依赖第三方服务器。核心特性包括支持多视图切换（日/周/月/季/年）、表格化的批量编辑与撤销功能，以及将会议笔记与具体事件自动关联的能力。",
+    "caveats": [
+      "仅支持 Apple 生态系统（Mac/iPhone/iPad），无法用于 Windows 或 Android 平台",
+      "采用一次性买断制，不同设备端需分别付费，且无免费试用版"
+    ],
+    "alternatives": [
+      "Fantastical",
+      "Things 3",
+      "Notion Calendar"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 compactagenda.com 下载 Mac 版本安装包并完成安装",
+      "步骤2：首次启动时授权访问系统日历和提醒事项权限，尝试在“Calendar”视图中通过拖拽创建事件并添加关联笔记，体验批量编辑功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://compactagenda.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://compactagenda.com/assets/og.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
