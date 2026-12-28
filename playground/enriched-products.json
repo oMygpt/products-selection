@@ -106056,5 +106056,728 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "hy41flash": {
+    "key": "hy41flash",
+    "name": "Hy4.1 flash",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:16.112Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 30,
+    "targetAudience": "具备多卡大显存资源的AI研究员与开发者",
+    "tagline": "腾讯220B参数MoE多模态模型，支持1M上下文与高效推理",
+    "introduction": "Hy4.1 flash是腾讯推出的高性价比多模态大语言模型，采用混合专家（MoE）架构，总参数量达220B但每Token仅激活12B参数。它原生支持文本与图像输入，拥有1M Token的超长上下文窗口，并内置DFly2.1推测解码模块以优化长文本生成效率。",
+    "caveats": [
+      "自部署门槛极高，需配备多张高显存GPU（如A100/H800集群）才能运行完整权重",
+      "依赖特定版本的Transformers库及自定义补丁，环境配置复杂且可能存在兼容性风险"
+    ],
+    "alternatives": [
+      "Qwen2.5-VL",
+      "GLM-4V"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆GitHub仓库并安装指定分支的Transformers库：pip install \"transformers[torch,vision] @ git+https://github.com/huggingface/transformers.git@refs/pull/50903/head\"",
+      "步骤2：从Hugging Face或ModelScope下载模型权重，使用vLLM或SGLang框架加载模型进行多模态对话测试"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "githubRepo": "Tencent-Hunyuan/Hy4.1-flash",
+    "stars": "118",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/Tencent-Hunyuan/Hy4.1-flash",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-24",
+      "daysSincePush": 4,
+      "openIssues": 2,
+      "forks": 7,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "pip install \"transformers[torch,vision] @ git+https://github.com/huggingface/transformers.git@refs/pull/50903/head\""
+    ]
+  },
+  "agentreach": {
+    "key": "agentreach",
+    "name": "Agent Reach",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:16.341Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要让 AI Agent 读取社交媒体内容的开发者",
+    "tagline": "为 AI Agent 提供小红书、B站等平台的深度内容解析能力",
+    "introduction": "Agent Reach 是一个开源工具，旨在解决 AI Agent 无法有效获取和解析受登录限制或动态加载的社交媒体内容（如小红书、B站、YouTube）的问题。它通过集成特定的爬虫与解析逻辑，使 Claude Code、Cursor 等主流 Agent 能够直接“读懂”这些平台上的笔记、评论及视频元数据，而不仅仅是搜索标题。",
+    "caveats": [
+      "依赖第三方代理或浏览器环境，若目标平台反爬策略升级可能导致功能暂时失效",
+      "本地部署需配置 Python 3.10+ 环境及可能的 API Key，对非技术用户有一定门槛"
+    ],
+    "alternatives": [
+      "Bright Data Scraper Studio",
+      "BrowserAct"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并安装依赖：`gh repo clone Panniantong/Agent-Reach && cd Agent-Reach && pip install -r requirements.txt`",
+      "步骤2：在支持 MCP 或插件的 Agent（如 Cursor/Claude Code）中配置 Agent Reach 服务，尝试输入一个小红书链接测试内容提取效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://github.com/Panniantong/Agent-Reach",
+    "githubRepo": "Panniantong/Agent-Reach",
+    "stars": "127599",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/Panniantong/Agent-Reach",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-28",
+      "daysSincePush": 0,
+      "openIssues": 296,
+      "forks": 11551,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.6.3",
+        "publishedAt": "2026-12-22"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone Panniantong/Agent-Reach"
+    ]
+  },
+  "linkedinskills": {
+    "key": "linkedinskills",
+    "name": "LinkedIn Skills",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:16.860Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要批量生成个性化LinkedIn内容的职场人士与营销人员",
+    "tagline": "基于Claude/Codex的12个技能，以你的口吻自动撰写并审核LinkedIn内容",
+    "introduction": "该项目提供12个专为Claude Code和Codex设计的Agent技能，旨在模拟用户个人语气生成LinkedIn帖子、评论及回复。核心机制包含内容起草、去除AI痕迹以及发布前的人工审批流程，确保内容既符合平台调性又保留个人风格。",
+    "caveats": [
+      "必须订阅付费版Claude（Pro/Max等）或配置Codex环境才能运行这些插件技能",
+      "仅支持LinkedIn场景，无法直接用于其他社交平台（尽管同团队有类似产品）"
+    ],
+    "alternatives": [
+      "Jasper AI",
+      "Copy.ai"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `codex plugin marketplace add sergebulaev/linkedin-skills` 或在 Claude Desktop 中通过 Plugins 标签页添加该 GitHub 仓库地址",
+      "步骤2：向 Agent 发送指令如“用我的语气写一条关于远程工作的 LinkedIn 帖子”，观察其生成的草稿及去AI化效果，并在确认无误后手动复制发布"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/sergebulaev/linkedin-skills",
+    "githubRepo": "sergebulaev/linkedin-skills",
+    "stars": "8359",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/sergebulaev/linkedin-skills",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-23",
+      "daysSincePush": 4,
+      "openIssues": 26,
+      "forks": 1169,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.1.33",
+        "publishedAt": "2026-12-23"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "codex plugin marketplace add sergebulaev/linkedin-skills",
+      "codex plugin add linkedin-skills@linkedin-skills",
+      "git clone https://github.com/sergebulaev/linkedin-skills.git",
+      "codex plugin marketplace add .",
+      "git clone https://github.com/sergebulaev/linkedin-skills.git ~/.hermes/skills/linkedin-skills",
+      "npx skills add sergebulaev/linkedin-skills"
+    ]
+  },
+  "bloodbrowser": {
+    "key": "bloodbrowser",
+    "name": "Blood Browser",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:17.559Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "需要轻量级无头浏览器进行网页抓取或自动化测试的开发者",
+    "tagline": "26MB单文件自研引擎，兼容主流自动化工具的无头浏览器",
+    "introduction": "Blood Browser 是一个完全从零开始编写的无头浏览器，核心引擎基于 Blood 语言构建，不依赖 Chromium。它提供 HTML、CSS、布局及 JavaScript 执行能力，体积仅 26MB，支持通过命令行或 HTTP 服务运行。该工具旨在为网页抓取和自动化任务提供比传统浏览器更轻量、隔离性更强的解决方案，并兼容 Playwright、Puppeteer 和 Selenium 等主流框架。",
+    "caveats": [
+      "作为自研引擎，对复杂现代 Web 标准（如特定 CSS 特性或高级 JS API）的支持可能不如 Chromium 完善，存在兼容性风险。",
+      "目前主要支持 Linux (x64/Arm)、macOS (Apple Silicon) 和 Windows x64 (需 AVX2)，其他架构或旧硬件可能无法运行。"
+    ],
+    "alternatives": [
+      "Playwright",
+      "Puppeteer",
+      "Selenium"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `npx -y @context-dot-dev/blood-browser html example.com` 快速体验无需安装的 CLI 模式，查看页面渲染后的 HTML 输出。",
+      "步骤2：若需集成到现有工作流，参考官方文档配置其作为 Playwright 或 Puppeteer 的后端浏览器驱动，尝试执行简单的截图或 PDF 生成任务以验证兼容性。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://bloodbrowser.context.dev/",
+    "githubRepo": "context-dot-dev/blood-browser",
+    "stars": "3609",
+    "license": "MIT",
+    "ogImage": "https://bloodbrowser.context.dev/brand/og.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-28",
+      "daysSincePush": 0,
+      "openIssues": 181,
+      "forks": 252,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.1.12",
+        "publishedAt": "2026-12-28"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx -y @context-dot-dev/blood-browser html example.com"
+    ]
+  },
+  "learninglooplab": {
+    "key": "learninglooplab",
+    "name": "Learning Loop Lab",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:21.514Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望可视化理解AI与软件架构的初学者及开发者",
+    "tagline": "通过276节动画图解直观学习AI与软件工程原理",
+    "introduction": "Learning Loop Lab 是一个专注于技术教育的在线平台，提供12门涵盖人工智能与软件工程的免费课程。其核心特色在于将复杂的代码逻辑、算法流程及系统架构转化为276节动态图解，帮助用户以视觉化方式逐步掌握底层原理。",
+    "caveats": [
+      "内容更新频率未知，可能无法覆盖最新发布的模型或框架版本",
+      "纯阅读/观看模式，缺乏交互式编程环境或即时反馈机制"
+    ],
+    "alternatives": [
+      "3Blue1Brown",
+      "Excalidraw Diagrams"
+    ],
+    "scenarios": [
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://lllab.space/ ，浏览首页列出的12门课程目录",
+      "步骤2：选择一门感兴趣的课程（如Transformer原理），点击任意章节查看动画图解，观察数据流动过程"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://lllab.space/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "moltskinbrowser": {
+    "key": "moltskinbrowser",
+    "name": "Moltskin Browser",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:21.617Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要多账号隔离或AI代理自动化操作的开发者与运营人员",
+    "tagline": "基于Chromium深度补丁的开源反指纹浏览器，支持每窗口独立环境",
+    "introduction": "Moltskin Browser 是一款基于 Chromium 159 深度修改的开源反指纹浏览器，通过 C++ 内核级补丁实现每个窗口独立的硬件、OS及Canvas指纹隔离。它专为多账号管理及 AI Agent（如 Claude Code、Playwright）设计，提供内置代理池管理、WebRTC 防泄漏及零扩展原生翻译功能，确保操作环境的隐蔽性与一致性。",
+    "caveats": [
+      "仅支持 macOS (arm64)、Windows (x64) 和 Linux (x86_64)，且需手动配置 Python 3.12 环境及依赖库才能运行后台守护进程",
+      "作为底层修改版浏览器，部分最新 Web 标准兼容性可能滞后于官方 Chrome，且需自行维护代理源的有效性"
+    ],
+    "alternatives": [
+      "AdsPower",
+      "BitBrowser",
+      "Multilogin"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆 GitHub 仓库并进入目录，使用 uv 创建 Python 3.12 虚拟环境并安装 requirements.txt 中的依赖",
+      "步骤2：根据 README 指引下载对应系统的预构建内核二进制文件，启动后台守护进程后打开桌面控制台，尝试创建一个新配置文件并绑定本地代理测试指纹隔离效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/yushui2022/Moltskin-Browser",
+    "githubRepo": "yushui2022/Moltskin-Browser",
+    "stars": "1453",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/yushui2022/Moltskin-Browser",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-28",
+      "daysSincePush": 0,
+      "openIssues": 12,
+      "forks": 260,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.20",
+        "publishedAt": "2026-12-27"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/yushui2022/Moltskin-Browser.git && cd Moltskin-Browser",
+      "uv venv .venv --python 3.12",
+      "uv pip install --python .venv/bin/python -r requirements.txt",
+      "uv pip install --python .venv/bin/python -e . --no-deps"
+    ]
+  },
+  "obscreen": {
+    "key": "obscreen",
+    "name": "Obscreen",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:21.685Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要离线容灾能力的数字标牌运维人员",
+    "tagline": "支持断网续播的自托管数字标牌系统",
+    "introduction": "Obscreen 是一款专为数字标牌设计的自托管解决方案，核心优势在于其播放器具备离线缓存能力，确保在网络中断时屏幕内容依然持续播放。它提供统一的 Studio 管理后台用于创建菜单、公告和仪表盘，并支持从单台电视到多站点集群的大规模设备调度与管理。",
+    "caveats": [
+      "Studio 服务端必须部署在 Linux 服务器或 Raspberry Pi 上，不支持直接在 Windows/macOS 桌面运行后端服务",
+      "虽然核心功能开源，但部分高级企业级特性或官方云托管服务可能涉及商业订阅费用"
+    ],
+    "alternatives": [
+      "Screenly OSE",
+      "Xibo"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在一台 Linux 服务器或树莓派终端中执行 `curl -fsSL https://obscreen.com/install.sh | bash` 一键安装脚本，该脚本会自动配置 Docker 环境并启动 Studio 服务",
+      "步骤2：访问生成的 Web 管理界面（默认端口通常为 8080 或 3000），创建一个简单的测试海报，并在另一台设备上安装 Player 客户端连接至该 Studio 地址进行投屏测试"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/obscreen/obscreen",
+    "githubRepo": "obscreen/obscreen",
+    "stars": "79",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/obscreen/obscreen",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-28",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 6,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v2026.12.59",
+        "publishedAt": "2026-12-27"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://obscreen.com/install.sh | bash",
+      "curl -fsSL https://obscreen.com/install.sh | OBSCREEN_INSTALL_DIR=/opt/obscreen OBSCREEN_PORT=8080 bash",
+      "docker compose up -d"
+    ]
+  },
+  "towerofhn": {
+    "key": "towerofhn",
+    "name": "Tower of HN",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:22.449Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望以沉浸式听觉方式浏览 Hacker News 的用户",
+    "tagline": "将 HN 首页可视化为大楼并朗读评论的创意工具",
+    "introduction": "Tower of HN 是一个实验性 Web 应用，将 Hacker News 首页重构为垂直堆叠的“大楼”视觉隐喻。每个楼层代表一条新闻故事，用户进入后可通过浏览器原生语音合成技术（TTS）自动或手动收听评论区内容，实现从阅读到聆听的信息获取转换。",
+    "caveats": [
+      "依赖浏览器 TTS 引擎，不同设备/浏览器的语音自然度与响应速度差异较大",
+      "实时抓取 HN API 可能导致加载延迟，且长评论朗读耗时较长，不适合快速扫读"
+    ],
+    "alternatives": [
+      "Hacker News Official",
+      "Algolia HN Search"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://towerofhn.taptappers.club/ ，等待页面加载完成 HN 最新头条列表",
+      "步骤2：点击任意“楼层”（新闻条目），观察界面展开评论树，并启用音频播放功能试听评论朗读效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 80,
+    "directUrl": "https://towerofhn.taptappers.club/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "nycoverworld": {
+    "key": "nycoverworld",
+    "name": "NYC Overworld",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:25.396Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "对城市模拟、像素艺术或纽约地理感兴趣的浏览器用户",
+    "tagline": "基于真实数据的曼哈顿像素级自由漫游模拟器",
+    "introduction": "NYC Overworld 是一个在浏览器中运行的交互式地图项目，以像素为单位精确还原了曼哈顿的街道布局。它整合了实时交通、天气数据以及行人动态，为用户提供了一种独特的上帝视角城市漫步体验。该项目目前处于 Beta 阶段，主要依赖键盘和鼠标进行交互控制。",
+    "caveats": [
+      "仅支持桌面端浏览器（需键盘鼠标），移动端体验受限或未优化",
+      "作为 Beta 版本，可能存在加载缓慢、Bug 或功能不完整的情况"
+    ],
+    "alternatives": [
+      "Google Maps Street View",
+      "City Skylines (游戏)"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：使用桌面端 Chrome 或 Firefox 浏览器访问 https://nycoverworld.volkopat.me/",
+      "步骤2：等待地图加载完成后，尝试使用 WASD 键移动视角，观察街道上的行人和车辆动态"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 80,
+    "directUrl": "https://nycoverworld.volkopat.me/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://nycoverworld.volkopat.me/share/card.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "gounhyped": {
+    "key": "gounhyped",
+    "name": "GoUnhyped",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:26.497Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "计划购买网红课程或辅导服务的消费者",
+    "tagline": "基于真实付费用户评价的网红课程避坑指南",
+    "introduction": "GoUnhyped 是一个独立的评论平台，专门收录由实际付费用户撰写的关于网红课程、辅导及活动的真实评价。网站通过“Unhyped Score”评分系统，结合平均星级与承诺交付情况，帮助用户判断产品是否物有所值。所有已发布的评价均经过收据验证以确保真实性，且无论好评差评均予以展示。",
+    "caveats": [
+      "目前覆盖的创作者和课程数量有限，长尾小众产品可能缺乏数据支持",
+      "评价质量高度依赖用户的主观描述，缺乏标准化的量化对比维度"
+    ],
+    "alternatives": [
+      "Trustpilot",
+      "Reddit (r/OnlineCourses)"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://gounhyped.com/ ，在搜索栏输入你感兴趣的网红名字或课程名称（如 'Tim Ruscica'）",
+      "步骤2：查看该产品的 Unhyped Score 及具体评论，重点关注带有 'Verified buyer' 徽章的评价以获取可信反馈"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://gounhyped.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://gounhyped.com/og.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "whatthefuckin": {
+    "key": "whatthefuckin",
+    "name": "whatthefuck.in",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:26.519Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "喜欢视觉化冷知识、数据图表及日常解构的普通网民",
+    "tagline": "每日更新一张将日常事物切开展示内部构成的趣味信息图",
+    "introduction": "whatthefuck.in 是一个专注于“解构日常”的创意内容网站，每天发布一张新的信息图表。它将抽象或具体的概念（如周末时间分配、萨莫萨饼成分、薪资去向等）通过可视化的方式“切开”，直观展示其内部构成比例与流向。该站点无需登录即可浏览历史归档，支持 RSS 订阅以获取每日更新。",
+    "caveats": [
+      "内容更新频率固定为每日一更，非实时数据工具，仅适合碎片化阅读",
+      "部分图表基于特定文化背景（如印度食物、美国职场），可能存在语境理解门槛"
+    ],
+    "alternatives": [
+      "Visual Capitalist",
+      "Information is Beautiful"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：直接访问官网首页，查看当日更新的“Today”图表，了解最新解构主题",
+      "步骤2：点击底部分类标签（如 Money, Daily life）或“See all charts”浏览历史归档，寻找感兴趣的主题进行对比阅读"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 80,
+    "directUrl": "https://whatthefuck.in/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://whatthefuck.in/opengraph-image?cad0f7a1b21fcc6a",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "songpressstudio": {
+    "key": "songpressstudio",
+    "name": "Songpress Studio",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:26.844Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "希望零成本快速生成背景音乐的内容创作者",
+    "tagline": "基于WebML技术的浏览器端本地音乐生成工具",
+    "introduction": "Songpress Studio 利用 WebAssembly 和 WebGPU 技术，将轻量级音乐生成模型直接部署在浏览器中运行。用户无需上传数据或依赖云端服务器，即可通过文本描述实时生成短片段音乐，实现了完全离线的隐私保护与低延迟体验。",
+    "caveats": [
+      "受限于浏览器算力，生成的音频时长较短且音质细节不如云端大模型丰富",
+      "对设备硬件有一定要求，老旧手机或无独立显卡的笔记本可能加载缓慢或无法运行"
+    ],
+    "alternatives": [
+      "Suno AI",
+      "Udio"
+    ],
+    "scenarios": [
+      "instant-web",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Hugging Face Spaces 页面，等待模型权重在浏览器后台下载完成（首次需联网）",
+      "步骤2：在输入框尝试简单的风格描述（如 'lo-fi hip hop'），点击生成并试听本地渲染效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://huggingface.co/spaces/webml-community/songpress-studio",
+    "githubRepo": null,
+    "stars": null,
+    "license": "Apache-2.0",
+    "ogImage": "https://cdn-uploads.huggingface.co/production/uploads/61b253b7ac5ecaae3d1efe0c/U3YDHCAGDPJxpbLuQFs3U.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/webml-community/songpress-studio",
+    "health": null,
+    "quickCommands": []
+  },
+  "dubmeet": {
+    "key": "dubmeet",
+    "name": "Dubmeet",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:29.438Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "跨语言家庭、需实时翻译的远程亲属聚会",
+    "tagline": "无需安装的浏览器端实时语音翻译视频通话工具",
+    "introduction": "Dubmeet 是一款专为跨语言家庭设计的 WebRTC 视频通话服务，支持多人同时使用不同母语交流并实时听到自然语音翻译。用户无需安装应用或注册账号，通过分享链接即可在浏览器中发起会议，系统会在创建前显示每小时费用。其核心机制利用低延迟 AI 语音识别与合成技术，实现约 2-3 秒的同步翻译体验。",
+    "caveats": [
+      "按小时计费且价格不透明，需在创建通话前确认具体费率",
+      "依赖网络质量，弱网环境下可能出现翻译延迟或音频卡顿"
+    ],
+    "alternatives": [
+      "Zoom (with Interpreter)",
+      "Microsoft Teams (Live Translation)"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网点击 'Start a call'，选择参与者的语言组合并查看预估费用",
+      "步骤2：生成邀请链接发送给家人，测试对方在手机浏览器中直接加入并验证翻译延迟"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://dubmeet.com/family?utm_source=facebook&utm_medium=paid&utm_campaign=christmas",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "elevenlabsvoicedesignv4": {
+    "key": "elevenlabsvoicedesignv4",
+    "name": "ElevenLabs Voice Design v4",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:31.238Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "游戏开发者、有声书创作者及需要定制角色配音的内容团队",
+    "tagline": "通过文字描述精准生成具有独特口音与性格特征的AI语音",
+    "introduction": "ElevenLabs Voice Design v4 允许用户仅通过自然语言提示词（如口音、语调、性格细节）来创建全新的合成声音，无需提供音频样本。该模型基于 Eleven v4 架构，增强了对细微语音特征（如嘶哑、轻语、特定地区口音）的控制力，并确保生成的声音在多次调用中保持音色一致性。它主要服务于需要快速原型化角色声音或批量生产多样化配音的场景。",
+    "caveats": [
+      "免费额度有限且首月优惠后价格较高，高频商用需订阅付费计划",
+      "生成的声音版权及商用许可条款复杂，需仔细查阅具体套餐的使用限制"
+    ],
+    "alternatives": [
+      "PlayHT",
+      "Murf.ai"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 elevenlabs.io/voice-design 并注册账号，进入 Voice Design 界面",
+      "步骤2：在输入框中尝试编写详细的角色描述（例如：“一个疲惫的伦敦出租车司机，带有浓重的 Cockney 口音”），点击生成并试听效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://elevenlabs.io/voice-design",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://eleven-public-cdn.elevenlabs.io/payloadcms/99kw5ahsm77-Open-Graph-Image.webp",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "traversal": {
+    "key": "traversal",
+    "name": "Traversal",
+    "date": "2026-12-28",
+    "updatedAt": "2026-12-28T08:08:31.671Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "需要在移动端远程操控 Mac 的开发者和设计师",
+    "tagline": "专为 iOS 优化的 Mac 远程桌面工具，支持高帧率低延迟",
+    "introduction": "Traversal 是一款专注于在 iPhone 和 iPad 上远程控制 Mac 的桌面级应用。它通过优化视频编码与网络传输协议，实现了最高 120 fps 的流畅画面同步，旨在提供接近本地操作的远程办公体验。",
+    "caveats": [
+      "依赖稳定的局域网或高质量互联网连接，弱网环境下延迟显著增加",
+      "iOS 端触控映射对复杂快捷键操作支持有限，可能需外接键盘"
+    ],
+    "alternatives": [
+      "Jump Desktop",
+      "TeamViewer",
+      "Chrome Remote Desktop"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在 App Store 下载 Traversal 客户端，并在 Mac 上安装对应的服务端组件",
+      "步骤2：确保设备在同一 Wi-Fi 下，启动配对后尝试打开 Xcode 或浏览器进行远程操作测试"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
