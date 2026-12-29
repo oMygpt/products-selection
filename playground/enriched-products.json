@@ -106779,5 +106779,713 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "aiengineeringfromscratch": {
+    "key": "aiengineeringfromscratch",
+    "name": "AI Engineering from Scratch",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:07:56.029Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 2,
+    "targetAudience": "希望从零理解AI底层原理的工程开发者与学习者",
+    "tagline": "542节免费课程，手写代码深入AI工程底层逻辑",
+    "introduction": "这是一个涵盖从神经网络基础到生产级代理构建的完整开源课程体系。它强调通过手动实现反向传播、分词器和注意力机制等核心组件来建立直觉，而非直接调用框架。课程支持多种编程语言，并允许用户利用本地AI Agent作为个性化导师进行交互式学习。",
+    "caveats": [
+      "内容深度极大（542节课），对初学者可能存在认知过载风险，需具备一定编程基础才能有效跟进。",
+      "部分高级实验依赖本地环境配置及特定Agent工具链，纯Web端体验可能受限。"
+    ],
+    "alternatives": [
+      "Fast.ai",
+      "Karpathy's Neural Networks: Zero to Hero"
+    ],
+    "scenarios": [
+      "teaching",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 aiengineeringfromscratch.com，点击 'Start where you are' 选择适合当前水平的入口（如 'New to AI' 或 'Build an LLM'）。",
+      "步骤2：尝试运行一个交互式模拟（Interactive Simulation），例如观察改变权重如何减少误差，或克隆GitHub仓库在本地终端配合Agent开始第一阶段的代码实践。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://aiengineeringfromscratch.com/",
+    "githubRepo": "rohitg00/ai-engineering-from-scratch",
+    "stars": "84570",
+    "license": "MIT",
+    "ogImage": "https://aiengineeringfromscratch.com/og/page/home.png?v=9a33e7cbec05",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-28",
+      "daysSincePush": 0,
+      "openIssues": 96,
+      "forks": 15296,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v2026.12.2",
+        "publishedAt": "2026-12-18"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx skills add rohitg00/ai-engineering-from-scratch",
+      "npx --version",
+      "git clone https://github.com/rohitg00/ai-engineering-from-scratch.git",
+      "Claude Code, Codex, ChatGPT, Cursor, or another agent. Run `mcpa-certification` in Codex,"
+    ]
+  },
+  "visiongrep": {
+    "key": "visiongrep",
+    "name": "visiongrep",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:07:56.076Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要本地语义搜图的开发者及AI Agent用户",
+    "tagline": "基于CLIP的本地CLI图片语义搜索工具，专为Agent设计",
+    "introduction": "visiongrep 是一个用 Rust 编写的命令行工具，利用 CLIP 模型在本地对图片文件夹进行语义搜索。它支持通过文本描述、参考图片或两者结合来查找最匹配的图片，并将结果以纯文本、JSON或NUL分隔路径输出，便于与 jq、xargs 等 Unix 工具链集成。首次运行会下载约375MB的模型并生成嵌入缓存，后续搜索可离线快速执行。",
+    "caveats": [
+      "仅支持 Apple Silicon macOS 和特定 Linux 发行版（glibc 2.39+），Intel Mac 因缺少 ONNX Runtime 预编译包而不支持",
+      "首次索引大量图片时速度较慢且占用磁盘空间存储 .visiongrep.db 缓存文件"
+    ],
+    "alternatives": [
+      "clip-retrieval",
+      "img2txt"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：运行官方提供的 curl 安装脚本将 visiongrep 二进制文件安装到 ~/.cargo/bin 目录",
+      "步骤2：创建一个包含若干图片的测试文件夹，执行 `visiongrep \"a dog on a beach\" --dir ./test_folder` 体验文本搜图功能，并尝试添加 `--json` 参数查看结构化输出"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/udayj/visiongrep",
+    "githubRepo": "udayj/visiongrep",
+    "stars": "19",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/udayj/visiongrep",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-29",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.6.1",
+        "publishedAt": "2026-12-26"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl --proto '=https' --tlsv1.2 -LsSf https://github.com/udayj/visiongrep/releases/latest/download/visiongrep-installer.sh | sh"
+    ]
+  },
+  "agentwechat": {
+    "key": "agentwechat",
+    "name": "Agent WeChat",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:07:56.602Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要自动化微信交互的开发者与AI代理构建者",
+    "tagline": "基于Rust实现的无GUI微信协议客户端，支持CLI、API及AI集成",
+    "introduction": "Agent WeChat 是一个用 Rust 编写的开源微信客户端替代方案，直接通过底层协议与微信服务器通信，无需运行官方 GUI 应用或依赖 RPA 技术。它提供桌面端、命令行（CLI）、HTTP/WebSocket API 以及 OpenClaw AI 插件等多种接入方式，覆盖消息收发、朋友圈、转账等核心功能，并兼容 Linux 版微信配置文件。",
+    "caveats": [
+      "仅支持 Linux 平台作为主要运行环境（Windows/macOS 需通过 WSL 或容器间接使用），且需自行配置 FFmpeg 以支持语音/视频处理。",
+      "逆向工程协议存在封号风险，且随着微信官方协议更新可能需要频繁维护兼容性，不适合生产环境关键业务。"
+    ],
+    "alternatives": [
+      "Wechaty",
+      "itchat (已停更)"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应平台的安装包，或通过 npm install -g @agent-wechat/cli 安装 CLI 工具。",
+      "步骤2：启动服务 wx serve，在另一终端执行 wx auth login 扫码登录，随后尝试使用 wx messages send 发送测试消息体验 API 能力。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/thisnick/agent-wechat",
+    "githubRepo": "thisnick/agent-wechat",
+    "stars": "4409",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/thisnick/agent-wechat",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-28",
+      "daysSincePush": 0,
+      "openIssues": 73,
+      "forks": 1886,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v4.18.0",
+        "publishedAt": "2026-12-26"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli"
+    ]
+  },
+  "lusor": {
+    "key": "lusor",
+    "name": "Lusor",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:07:57.378Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 10,
+    "targetAudience": "需要自动化操作真机App的开发者与AI代理构建者",
+    "tagline": "让AI代理通过MCP或SDK操控真实iPhone/Android设备",
+    "introduction": "Lusor 是一个开源基础设施，允许 AI 代理（如 Claude、Cursor）通过 MCP 协议或 SDK 直接操控真实的 iOS 和 Android 设备。它支持本地连接物理手机或通过云端托管设备运行，提供屏幕抓取、应用爬取、手势交互及脚本执行能力，旨在解决模拟器无法复现真实用户状态和应用生态的问题。",
+    "caveats": [
+      "iOS 本地控制依赖 Mac 环境及 Xcode WebDriverAgent，配置门槛较高；Android 虽支持无线调试但需确保网络互通。",
+      "核心功能依赖外部 LLM API Key 进行视觉理解与决策，且官方云真机服务为付费订阅制（$40/月），非完全免费闭环。"
+    ],
+    "alternatives": [
+      "Appium",
+      "Mobile-Agent"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `npx lusor-ai` 启动本地 CLI，根据提示连接一台开启 USB 调试或无线调试的 Android 手机。",
+      "步骤2：配置你的 LLM API Key，尝试使用自然语言指令让 Lusor 打开特定 App 并执行简单搜索任务，观察其屏幕识别与点击反馈。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://lusor.ai/",
+    "githubRepo": "lusor-ai/lusor",
+    "stars": "2884",
+    "license": "MIT",
+    "ogImage": "https://lusor.ai/og/home.ef105e8c.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-29",
+      "daysSincePush": 0,
+      "openIssues": 17,
+      "forks": 418,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.7.18",
+        "publishedAt": "2026-12-29"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone lusor-ai/lusor"
+    ]
+  },
+  "stemfission": {
+    "key": "stemfission",
+    "name": "Stem Fission",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:00.816Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要高质量音源分离的音频工程师或开发者",
+    "tagline": "Meta 推出的 SOTA 音乐音源分离模型，支持人声/鼓/贝斯/其他四轨拆分",
+    "introduction": "Stem Fission 是 Meta 发布的最新音乐音源分离模型，提供 Large 和 Small 两种规格，分别针对最高质量和快速推理优化。它能够将整首歌曲精准拆分为人声、鼓、贝斯和其他乐器四个独立音轨，其输出质量在人类主观评测中接近原始分轨数据。此外，它还包含专门的去混响模型，可进一步处理隔离后的人声轨道。",
+    "caveats": [
+      "Large 模型显存需求较高（约 7GB），且参考实现未包含高度优化的内核，推理速度可能不如商业软件快",
+      "非 WAV 格式（如 MP3/FLAC）需要额外安装系统级依赖库 TorchCodec 才能读取"
+    ],
+    "alternatives": [
+      "Demucs",
+      "Spleeter"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已安装 uv 包管理器，运行 `uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission` 安装命令行工具",
+      "步骤2：准备一个 WAV 格式的音频文件，执行 `stem-fission song.wav`，首次运行会自动下载权重并生成 separated/song/ 目录下的四个分轨文件"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/facebookresearch/stem-fission",
+    "githubRepo": "facebookresearch/stem-fission",
+    "stars": "222",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/facebookresearch/stem-fission",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-29",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 14,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission",
+      "uv add git+https://github.com/facebookresearch/stem-fission"
+    ]
+  },
+  "lanesbypolylane": {
+    "key": "lanesbypolylane",
+    "name": "Lanes by Polylane",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:00.873Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "关注性能指标与错误率的 DevOps 或后端工程师",
+    "tagline": "基于目标驱动的自主代理，自动优化软件指标并提 PR",
+    "introduction": "Polylane 提供自主代理系统，允许开发者设定具体的软件指标目标（如 API p90 延迟低于 300ms）。当监测到指标偏离时，代理会自动分析根因、定位代码瓶颈，并生成修复补丁提交 Pull Request，实现软件的持续自我改进。",
+    "caveats": [
+      "目前主要聚焦于性能与稳定性指标的自动化修复，对复杂业务逻辑错误的处理能力尚待验证",
+      "作为新兴 SaaS 产品，深度集成现有 CI/CD 流程可能需要额外的配置成本"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Devin",
+      "GitHub Copilot Workspace"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 polylane.com 注册账号，连接你的 GitHub 仓库以授权读取代码和监控数据",
+      "步骤2：在仪表盘设置一个具体指标目标（例如“Checkout API p90 < 300ms”），观察代理如何分析历史部署并生成优化建议或 PR"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://polylane.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://polylane.com/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "holdsync": {
+    "key": "holdsync",
+    "name": "HoldSync",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:00.988Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "拥有多个独立日历账户且注重隐私的职场人士或家庭管理者",
+    "tagline": "跨日历智能同步，防撞期且不泄露事件细节",
+    "introduction": "HoldSync 是一款基于 Web 的日历协调工具，通过连接 Google、Outlook、iCloud 等多个账户，在保护各日历间事件标题与详情完全隔离的前提下，仅同步“忙碌/空闲”状态。它利用 AI 助手功能帮助用户快速查找共同空闲时段并自动发送邀请，同时提供冲突检测以预防双重预订。",
+    "caveats": [
+      "免费版每月仅限 3 次预约操作，重度用户必须升级 Pro 版才能解除限制",
+      "核心功能依赖对第三方日历 API 的深度授权，部分企业级安全策略可能禁止此类 OAuth 连接"
+    ],
+    "alternatives": [
+      "Reclaim.ai",
+      "Motion",
+      "Clockwise"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网点击 'Create an account'，使用 Google 或 Outlook 邮箱注册并授权连接至少两个不同属性的日历（如工作与生活）",
+      "步骤2：在仪表盘尝试指令 'Find 30 minutes with [Name] next week'，观察系统如何在不暴露具体会议名称的情况下匹配双方空闲时间并生成邀请"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://www.holdsync.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.holdsync.com/og-image.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "temptransfer": {
+    "key": "temptransfer",
+    "name": "Temp Transfer",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:01.608Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需快速私密分享文件且不想注册账号的用户",
+    "tagline": "浏览器端AES加密，30分钟自动销毁的临时文件分享工具",
+    "introduction": "Temp Transfer 是一款基于浏览器的端到端加密文件分享服务。它在上传前使用 AES-256-GCM 算法在本地对文件进行加密，确保服务器无法读取内容。生成的链接和二维码在30分钟后自动失效并清理数据，无需注册或安装任何软件。",
+    "caveats": [
+      "仅支持30分钟的极短时效，不适合需要长期存档或多次下载的场景",
+      "大文件上传受限于浏览器内存及网络稳定性，无断点续传功能"
+    ],
+    "alternatives": [
+      "Wormhole.app",
+      "File.io"
+    ],
+    "scenarios": [
+      "instant-web",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 temp-transfer.com，直接拖拽一个非敏感测试文件到页面中央区域",
+      "步骤2：等待加密完成，复制生成的链接或扫描屏幕上的二维码，在另一台设备（如手机）上验证下载流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://temp-transfer.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "notclass": {
+    "key": "notclass",
+    "name": "NotClass",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:05.049Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 2,
+    "targetAudience": "希望深度理解原理而非仅获取答案的自学者",
+    "tagline": "苏格拉底式AI白板导师，引导思考而非直接解答",
+    "introduction": "NotClass 是一款基于 Web 的交互式学习工具，通过动态白板可视化复杂概念（如物理原理、算法逻辑）。其核心机制采用苏格拉底式教学法，AI 不直接提供最终答案，而是根据用户当前的知识图谱提出引导性问题，帮助用户构建对概念的深层理解。",
+    "caveats": [
+      "目前主要聚焦于 STEM 领域的特定概念演示，通用学科覆盖度有限",
+      "交互体验依赖网络加载速度，复杂3D动画在低端设备上可能卡顿"
+    ],
+    "alternatives": [
+      "Khan Academy",
+      "Brilliant"
+    ],
+    "scenarios": [
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 notclass.com 并注册账号，进入主界面选择感兴趣的科学或技术主题卡片",
+      "步骤2：在白板互动中尝试回答 AI 提出的引导性问题，观察系统如何根据你的反馈调整下一步提示，体验“顿悟”时刻"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://notclass.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://notclass.com/landing/notclass-ai-tutor-graph-v1.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "conjuro": {
+    "key": "conjuro",
+    "name": "Conjuro",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:05.894Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要自动化客户通话到发票流程的服务型团队",
+    "tagline": "将客户通话承诺自动转化为任务与发票的AI工作空间",
+    "introduction": "Conjuro 是一款面向服务行业的垂直 SaaS 工具，核心功能是通过 AI 记录客户通话并自动提取承诺生成带负责人的任务。它实现了从“口头承诺”到“完工计时”再到“自动开票”的全链路闭环，并提供 MCP 接口让外部 AI 助手（如 Claude）能基于完整业务上下文执行操作。",
+    "caveats": [
+      "定价模式为按活跃项目收费而非按席位，对于拥有大量小型独立项目的自由职业者可能成本较高",
+      "目前处于早期阶段，部分核心功能如团队聊天、CRM 和电子签名仍在开发中，尚未完全上线"
+    ],
+    "alternatives": [
+      "Harvest",
+      "FreshBooks"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 conjuro.app 官网，点击 'Start Free Trial' 注册账号（无需信用卡，提供13天试用）",
+      "步骤2：上传一段模拟的客户会议录音或文本，观察系统如何自动识别承诺事项并生成待办任务及关联发票草稿"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://conjuro.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://conjuro.app/og-conjure-revenue.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "outfit": {
+    "key": "outfit",
+    "name": "Outfit",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:06.857Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要分发完整CRuby应用的Ruby开发者",
+    "tagline": "随应用分发的完整CRuby构建，支持桌面与移动端",
+    "introduction": "Outfit提供预编译的完整MRI (CRuby)构建版本，允许开发者将非Web Ruby应用直接分发给无需安装Ruby环境的用户。它保留了Ruby的全部动态特性（如eval、monkey-patch及原生扩展gem支持），并针对Linux、Windows、macOS以及iOS和Android平台提供了经过ruby/spec验证的稳定版与每日构建版。",
+    "caveats": [
+      "部分许可证较严格的组件仅包含在opt-in构建中，可能无法通过某些专有商店分发",
+      "目前主要依赖GitHub基础设施自动化发布，缺乏官方GUI管理工具或集成IDE插件"
+    ],
+    "alternatives": [
+      "mruby",
+      "DragonRuby",
+      "Spinel"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 outfit-rb/builds GitHub仓库下载对应目标平台（如macOS ARM64或Android）的Ruby压缩包",
+      "步骤2：解压后运行bin/ruby --version确认环境，尝试加载一个含C扩展的Gem以验证完整CRuby兼容性"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://dotnet.social/system/accounts/avatars/114/034/543/859/976/340/original/92621d6fe6fa3006.jpeg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "neuttsmini1": {
+    "key": "neuttsmini1",
+    "name": "NeuTTS Mini 1",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:07.175Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速生成多语言语音或测试声音克隆效果的开发者与创作者",
+    "tagline": "Neuphonic推出的轻量级端侧多语言TTS模型，支持快速语音合成与声音克隆演示。",
+    "introduction": "NeuTTS Mini 1 是 Neuphonic 发布的一款紧凑型文本转语音（TTS）模型，主打低延迟和高效率。它支持九种语言的语音合成，并具备单词级时间戳功能，便于后续的视频字幕对齐或音频编辑。该模型通过 Hugging Face Space 提供在线 Demo，允许用户直接输入文本进行试听，同时展示了其声音克隆能力。",
+    "caveats": [
+      "作为 Mini 版本，音质和自然度可能不及大型云端 TTS 服务，主要优势在于速度和轻量化。",
+      "声音克隆效果依赖于参考音频的质量，且在线 Demo 可能存在并发限制或排队等待情况。"
+    ],
+    "alternatives": [
+      "Coqui TTS",
+      "Bark",
+      "ElevenLabs"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Hugging Face Space 页面 https://huggingface.co/spaces/neuphonic/neutts-mini-1，无需登录即可进入交互界面。",
+      "步骤2：在文本框中输入一段英文或其他支持语言的句子，点击生成按钮，观察输出音频的语速、清晰度及是否包含单词时间戳信息。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://huggingface.co/spaces/neuphonic/neutts-mini-1",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/neuphonic/neutts-mini-1.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/neuphonic/neutts-mini-1",
+    "health": null,
+    "quickCommands": []
+  },
+  "fairway": {
+    "key": "fairway",
+    "name": "Fairway",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:08.731Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "帆船初学者、新船员及希望练习操控的船长",
+    "tagline": "结合交互理论与3D模拟器的在线帆船学习平台",
+    "introduction": "Fairway 是一个专为帆船新手设计的在线学习工具，提供交互式理论课程以帮助用户理解航行原理。其核心功能包含一个基于浏览器的 3D 游艇模拟器，允许用户在虚拟环境中实时实践所学的操作技巧。",
+    "caveats": [
+      "依赖浏览器 WebGL 性能，低配设备或移动端可能出现卡顿",
+      "目前仅支持基础帆船操作模拟，缺乏复杂气象或多船交互场景"
+    ],
+    "alternatives": [
+      "SailSim",
+      "Virtual Regatta"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://yacht-simulator.up.railway.app/ 并等待 3D 资源加载完成",
+      "步骤2：在模拟器中尝试调整帆角和舵向，观察船只对风向变化的响应以验证理论效果"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 80,
+    "directUrl": "https://yacht-simulator.up.railway.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://yacht-simulator.up.railway.app/share.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "uncraq": {
+    "key": "uncraq",
+    "name": "Uncraq",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:12.441Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速修复老画作裂纹的艺术家或爱好者",
+    "tagline": "基于NAFNet微调的浏览器端油画龟裂纹去除工具",
+    "introduction": "Uncraq 是一个运行在浏览器端的轻量级机器学习模型，专门用于去除古典油画中的龟裂纹（Craquelure）。它通过微调 NAFNet 架构，利用合成数据训练，能够在保留笔触和细节的同时有效修复图像老化痕迹。所有处理均在本地设备完成，无需上传隐私图片至服务器。",
+    "caveats": [
+      "仅针对“龟裂纹”优化，无法修复其他类型的损坏（如撕裂、褪色），且过度使用可能导致画面模糊或失真。",
+      "依赖浏览器算力，处理高分辨率大图时可能在低端设备上出现卡顿或内存溢出。"
+    ],
+    "alternatives": [
+      "Adobe Photoshop Neural Filters",
+      "Topaz Photo AI"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://omalled.com/projects/apps/uncraq/ ，直接拖入一张带有明显裂纹的老油画 JPEG/PNG/WebP 文件。",
+      "步骤2：观察右侧滑块对比原图与修复后的效果，重点检查人物面部或衣物纹理是否保留了原有笔触而非被平滑化。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://omalled.com/projects/apps/uncraq/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://omalled.com/projects/apps/uncraq/assets/uncraq-share.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "aiwritebook": {
+    "key": "aiwritebook",
+    "name": "AIWriteBook",
+    "date": "2026-12-29",
+    "updatedAt": "2026-12-29T08:08:12.474Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "希望保持个人文风并自动化出版流程的独立作者",
+    "tagline": "基于个人文风训练的AI书籍创作与全流程出版平台",
+    "introduction": "AIWriteBook 是一个垂直领域的 AI 写作助手，核心功能是通过导入用户过往文稿来训练模型以模仿特定文风。它提供从大纲构思、章节撰写、编辑润色到封面生成及有声书制作的一站式工作流。最终输出符合 Amazon KDP 等主流发行平台标准的格式化文件，旨在降低非技术背景作者的出版门槛。",
+    "caveats": [
+      "高度依赖用户上传的高质量历史文本进行风格训练，若无足够素材则效果有限",
+      "作为 SaaS 服务，深度定制排版或复杂交互可能受限于平台预设模板"
+    ],
+    "alternatives": [
+      "Sudowrite",
+      "NovelCrafter"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网注册账号，上传几篇代表你个人风格的现有文章或草稿以初始化‘文风模型’",
+      "步骤2：创建一个新书项目，尝试让 AI 根据大纲生成第一章，并使用内置编辑器调整语气，最后导出预览版 PDF 查看排版效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://aiwritebook.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://aiwritebook.com/og-share-v4.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
