@@ -107487,5 +107487,663 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "cloudy": {
+    "key": "cloudy",
+    "name": "Cloudy",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:33.261Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Cloudflare Workers 的 macOS 开发者",
+    "tagline": "Mac 菜单栏中的 Cloudflare Workers 只读监控工具",
+    "introduction": "Cloudy 是一款专为 macOS 设计的菜单栏应用，提供对 Cloudflare Workers 的实时只读监控。它通过连接 Cloudflare API，在系统托盘直观展示请求配额、错误率、CPU 时间及部署状态，无需打开浏览器即可掌握服务健康度。",
+    "caveats": [
+      "仅支持 macOS 15 或更高版本，且目前仅提供 Apple Silicon (M系列芯片) 安装包",
+      "需要用户手动创建具有特定权限（Account Analytics Read）的 Cloudflare API Token"
+    ],
+    "alternatives": [
+      "Cloudflare Dashboard",
+      "Raycast Extension"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：从 GitHub Releases 下载 Cloudy.dmg，将应用拖入 Applications 文件夹并启动",
+      "步骤2：登录 Cloudflare 控制台创建包含 'Account Analytics → Read' 权限的 API Token，并在 Cloudy 中粘贴以连接账户"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/rezaularif/Cloudy",
+    "githubRepo": "rezaularif/Cloudy",
+    "stars": "38",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/rezaularif/Cloudy",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.0.10",
+        "publishedAt": "2026-12-30"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone rezaularif/Cloudy"
+    ]
+  },
+  "amafloat": {
+    "key": "amafloat",
+    "name": "AmaFloat",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:33.487Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要在低显存设备上运行大模型推理的开发者",
+    "tagline": "基于 Rust 实现的无损 BF16 权重压缩与高效推理运行时",
+    "introduction": "AmaFloat 是一个用 Rust 编写的高性能库，通过无损压缩技术将 BF16 模型权重的显存占用降低约 33%，同时保持比特级精确。它提供 CUDA、Vulkan 和 Metal 后端支持，并集成于 mistral.rs 等推理框架中，旨在让大语言模型在消费级 GPU 甚至笔记本上流畅运行。",
+    "caveats": [
+      "需要 NVIDIA sm_75+ (Turing架构及以后) 或 Apple Silicon/AMD Vulkan 兼容硬件才能发挥最佳性能",
+      "作为底层运行时库，通常需配合特定推理框架（如 mistral.rs）使用，非独立聊天应用"
+    ],
+    "alternatives": [
+      "llama.cpp",
+      "vLLM"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行 `pip install amafloat` 安装 Python 绑定，或克隆仓库编译 Rust 核心",
+      "步骤2：下载一个 `.amaf` 格式的预量化模型（如 Qwen2.5），使用提供的 CLI 工具进行推理测试，对比标准 BF16 模型的显存占用差异"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/AmaLS367/AmaFloat",
+    "githubRepo": "AmaLS367/AmaFloat",
+    "stars": "153",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/AmaLS367/AmaFloat",
+    "canEmbed": false,
+    "demoUrl": "https://colab.research.google.com/github/AmaLS367/AmaFloat/blob/master/notebooks/amafloat_colab.ipynb",
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 0,
+      "openIssues": 3,
+      "forks": 19,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.3.0",
+        "publishedAt": "2026-12-26"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "pip install amafloat"
+    ]
+  },
+  "raea": {
+    "key": "raea",
+    "name": "raea",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:34.597Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 AI Agent 进行视频、3D 或游戏开发的开发者",
+    "tagline": "基于 React/TS 的 AI 驱动视频与 3D 渲染引擎",
+    "introduction": "raea 是一个允许 AI Agent 通过编写 React/TypeScript 代码来生成视频、动态图形和游戏的渲染引擎。它利用 Solid.js 和 Three.js 技术栈，支持在本地计算机上高效渲染复杂场景，并通过命令行工具 `raea serve` 提供浏览器预览界面，实现代码即内容的快速迭代。",
+    "caveats": [
+      "仅支持 Mac (Apple Silicon) 和 Linux (x86_64)，Windows 用户需通过 PowerShell 脚本安装且可能依赖特定环境配置。",
+      "Linux 系统需要手动安装 FFmpeg 及音频库依赖才能正常处理声音和视频编码。"
+    ],
+    "alternatives": [
+      "Remotion",
+      "HyperFrames"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行官方提供的安装命令（Mac/Linux: `curl -fsSL https://raea.io/install | sh`；Windows: `irm https://raea.io/install.ps1 | iex`）完成 CLI 工具部署。",
+      "步骤2：创建一个简单的 `.tsx` 文件导入 `raea` 模块并定义一个基础动画场景，随后运行 `raea serve` 在浏览器中查看实时渲染效果并与 AI Agent 交互修改代码。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/shinyobjectz/raea",
+    "githubRepo": "shinyobjectz/raea",
+    "stars": "8403",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/shinyobjectz/raea",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 0,
+      "openIssues": 14,
+      "forks": 623,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.3.0",
+        "publishedAt": "2026-12-30"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://raea.io/install | sh"
+    ]
+  },
+  "trapman": {
+    "key": "trapman",
+    "name": "Trapman",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:34.680Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "安全研究员、红队工程师及AI防御开发者",
+    "tagline": "专为消耗AI攻击代理资源设计的无限确定性蜜罐迷宫",
+    "introduction": "Trapman是一个基于Node.js构建的低交互蜜网系统，通过模拟虚构货运公司的网络服务来诱导并拖垮自动化攻击代理。它利用确定性算法动态生成无限延伸的主机、API和凭证线索，在不存储实际数据的情况下持续提供看似真实的访问路径，从而极大消耗攻击者的计算时间与Token配额。",
+    "caveats": [
+      "仅支持 Node 20+ 环境，且默认依赖 Docker 或 Cloudflare 进行公网部署，纯本地运行需手动配置 hosts 解析以访问特定域名。",
+      "作为低交互蜜罐，其响应逻辑固定，高级攻击者若具备指纹识别能力可能较快识破其为非真实业务系统。"
+    ],
+    "alternatives": [
+      "Cowrie",
+      "T-Pot"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库后执行 `npm start` 启动服务，访问 `http://tarnwick.localhost:8088` 查看初始网站界面。",
+      "步骤2：在另一终端运行 `npm run sim` 模拟攻击代理行为，观察日志中代理如何被不断生成的新主机和线索引导进入深层迷宫。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8088,
+    "directUrl": "https://github.com/colombo-77/trapman",
+    "githubRepo": "colombo-77/trapman",
+    "stars": "104",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/colombo-77/trapman",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-29",
+      "daysSincePush": 0,
+      "openIssues": 5,
+      "forks": 6,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.0.1",
+        "publishedAt": "2026-12-29"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/colombo-77/trapman.git && cd trapman",
+      "docker compose up --build",
+      "docker compose exec trapman node src/token.js"
+    ]
+  },
+  "kantitts": {
+    "key": "kantitts",
+    "name": "Kanti TTS",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:38.261Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "嵌入式开发者与对极致轻量级TTS感兴趣的技术人员",
+    "tagline": "254KB纯CPU神经网络语音合成引擎，专为微控制器设计",
+    "introduction": "Kanti Tiny是一款基于C99编写的超轻量级英语文本转语音（TTS）引擎，核心模型与推理代码仅占254KB。它无需GPU或复杂依赖，支持在ESP32等微控制器上直接运行，通过纯CPU计算生成24kHz音频，实现了极低内存占用下的神经网络语音合成。",
+    "caveats": [
+      "目前仅支持英语，且为早期版本，音质和自然度相比云端大模型仍有差距",
+      "在低端MCU上实时性较差（如ESP32-C3处理1秒语音需约6秒），不适合即时交互场景"
+    ],
+    "alternatives": [
+      "eSpeak NG",
+      "Piper TTS"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并编译测试：执行 `git clone https://github.com/kantiai/kanti-tts && cd kanti-tts && make kanti`",
+      "步骤2：生成语音文件：运行 `./kanti \"Hello world\" output.wav` 并播放生成的WAV文件以体验效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://kantiai.com/",
+    "githubRepo": "kantiai/kanti-tts",
+    "stars": "249",
+    "license": "Apache-2.0",
+    "ogImage": "https://kantiai.com/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 0,
+      "openIssues": 7,
+      "forks": 22,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/kantiai/kanti-tts"
+    ]
+  },
+  "vessel": {
+    "key": "vessel",
+    "name": "Vessel",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:39.017Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "追求极致性能且熟悉 React 的全栈开发者",
+    "tagline": "基于原生 Blood 服务器的高性能 React 框架",
+    "introduction": "Vessel 是一个由原生 C++ 编写的 Blood 服务器驱动的 React 框架，旨在通过消除 Node.js 运行时开销来提供极致的响应速度。它采用文件路由和混合渲染策略，默认在服务端处理数据加载与表单提交，仅对交互组件进行最小化水合，并支持打包为单一可执行文件部署。",
+    "caveats": [
+      "目前处于 Alpha 阶段，API 可能频繁变动，且部分高级功能（如独立构建）仍在实验性开发中。",
+      "强制要求 Node.js 22.18+ 环境，且由于底层依赖原生 Blood 服务器，在某些非主流操作系统或容器环境中可能存在兼容性限制。"
+    ],
+    "alternatives": [
+      "Next.js",
+      "SvelteKit"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：确保本地已安装 Node.js 22.18 或更高版本，在终端运行 `npx create-vessel-app@latest my-app` 初始化项目。",
+      "步骤2：进入目录后运行 `npm run dev` 启动服务，访问生成的 URL，尝试修改 `app/page.tsx` 中的文本以体验热更新，并使用 `npm run explain -- /` 查看请求追踪详情。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://vesseljs.com/",
+    "githubRepo": "handotdev/vessel",
+    "stars": "118",
+    "license": "MIT",
+    "ogImage": "https://vesseljs.com/og.png?v=de46254e3bed",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 0,
+      "openIssues": 1,
+      "forks": 6,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx create-vessel-app@latest my-app"
+    ]
+  },
+  "trinkets": {
+    "key": "trinkets",
+    "name": "Trinkets",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:39.793Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "使用 Claude Code/Codex 的前端开发者与设计师",
+    "tagline": "让 AI 助手生成微型动画 SVG 的 Skill 插件",
+    "introduction": "Trinkets 是一个专为 Claude Code、Codex 等 AI 编程助手设计的技能插件，旨在通过自然语言指令生成轻量级、可交互的微型 SVG 动画。它内置了针对小尺寸（如 96px）优化的绘图逻辑和动效规范，支持悬停播放、键盘焦点触发及减少动态效果（reduced motion）适配，帮助开发者快速为 UI 添加精致的微交互动画。",
+    "caveats": [
+      "必须配合支持 Skills/Plugins 机制的特定 AI 编码工具（如 Claude Code 或 Codex）使用，普通聊天窗口无法直接调用该技能",
+      "生成的 SVG 复杂度受限于模型能力，过于复杂的物理模拟或多层嵌套动画可能需多次迭代修正"
+    ],
+    "alternatives": [
+      "LottieFiles",
+      "Rive"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在项目根目录运行 `npx skills add j4yke/trinkets --skill trinkets` 完成安装并选择你的 AI Agent",
+      "步骤2：在 AI 会话中输入 `/trinkets` 加上具体描述（例如：“画一个红色烤面包机，点击时压下杠杆，停顿后弹出吐司”），查看生成的 SVG 代码与预览"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://drawtrinkets.com/",
+    "githubRepo": "j4yke/trinkets",
+    "stars": "38",
+    "license": null,
+    "ogImage": "https://drawtrinkets.com/trinkets-og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-26",
+      "daysSincePush": 4,
+      "openIssues": 2,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": {
+        "tag": "claude-c3abb994f28cf9a4",
+        "publishedAt": "2026-12-26"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx skills add j4yke/trinkets --skill trinkets"
+    ]
+  },
+  "dinghychat": {
+    "key": "dinghychat",
+    "name": "Dinghy Chat",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:40.962Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要轻量客服系统的独立开发者和小团队",
+    "tagline": "开源轻量级网站实时聊天工具，支持AI辅助与自托管",
+    "introduction": "Dinghy Chat 是一款面向独立开发者和小型团队的开源实时聊天解决方案，旨在替代 Crisp 或 Intercom 等重型客服软件。它提供基于 Web 的聊天窗口、文件传输、自动化消息及 AI 代理集成（如 Claude/ChatGPT），支持云端订阅或完全自托管部署，强调低成本与数据隐私控制。",
+    "caveats": [
+      "自托管版本默认开启每日使用报告遥测，需手动添加 --no-telemetry 参数关闭以保护隐私。",
+      "移动端 App (iOS/Android) 在自托管环境下无法使用推送通知功能，仅支持浏览器通知或邮件提醒。"
+    ],
+    "alternatives": [
+      "Crisp",
+      "Intercom",
+      "Tawk.to"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://dinghy.chat/demo 体验在线演示版，感受聊天界面、文件上传及后台管理流程。",
+      "步骤2：若选择自托管，克隆 GitHub 仓库并运行 `sudo ./install.sh`，按照提示配置 Docker 环境并获取 HTTPS 证书，随后将生成的脚本嵌入网站 HTML。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://dinghy.chat/",
+    "githubRepo": "dinghy-chat/dinghy",
+    "stars": "16",
+    "license": "AGPL-3.0",
+    "ogImage": "https://dinghy.chat/og.png",
+    "canEmbed": false,
+    "demoUrl": "https://dinghy.chat/demo",
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 0,
+      "openIssues": 6,
+      "forks": 4,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.105.0",
+        "publishedAt": "2026-12-30"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone -b v0.105.0 https://github.com/dinghy-chat/dinghy.git",
+      "bun install",
+      "bun run dev"
+    ]
+  },
+  "windows31webassembly": {
+    "key": "windows31webassembly",
+    "name": "Windows 3.1 WebAssembly",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:43.115Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "怀旧爱好者、前端开发者及系统底层技术探索者",
+    "tagline": "基于 WebAssembly 在浏览器中直接运行 Windows 3.1 内核",
+    "introduction": "该项目利用 WebAssembly 技术将 Windows 3.1 操作系统编译为可在现代浏览器中直接执行的二进制代码。它不依赖传统的虚拟机或模拟器架构，而是通过 WASM 运行时直接映射指令集，实现了极高的启动速度和资源效率。用户无需安装任何软件即可体验经典的图形界面交互与基础应用运行。",
+    "caveats": [
+      "仅支持 Windows 3.1 原生 16-bit 应用程序，无法运行后续版本的 32-bit 软件",
+      "受限于浏览器沙箱机制，文件读写和网络连接功能可能受限或不稳定"
+    ],
+    "alternatives": [
+      "Infinite Reality",
+      "WebMSX",
+      "RetroArch Web"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://john-leitch.github.io/win31.html 等待页面加载完成",
+      "步骤2：尝试打开“程序管理器”中的计算器或记事本，观察 WASM 渲染的流畅度与兼容性"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 80,
+    "directUrl": "https://john-leitch.github.io/win31.html",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "weewoo": {
+    "key": "weewoo",
+    "name": "Wee Woo",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:43.631Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "拥有新款 MacBook 且重视物理安全的用户",
+    "tagline": "离座即锁，触碰拍照并邮件通知的 Mac 安全卫士",
+    "introduction": "Wee Woo 是一款专为 macOS 设计的物理安全防护应用，利用设备运动传感器检测异常移动。当检测到非授权触碰时，它会立即调用摄像头拍摄嫌疑人照片，并通过邮件发送包含时间、地点及地图链接的警报。此外，它支持 iPhone 近场识别以自动解锁，并提供被盗后的持续追踪与警方报告生成功能。",
+    "caveats": [
+      "硬件兼容性严格限制：仅支持配备运动传感器的 M1 Pro/Max、M2 及更新芯片的 MacBook，基础款 M1 机型无法使用核心功能。",
+      "依赖网络连接：若设备离线，警报邮件将暂存本地，直到重新联网后才发送，可能延误即时响应。"
+    ],
+    "alternatives": [
+      "Prey",
+      "Find My (macOS 内置)"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://getweewooapp.com/ 下载并安装 .dmg 文件，确保系统为 macOS 13+ 且设备符合芯片要求。",
+      "步骤2：授予摄像头、麦克风及位置权限，配置收件邮箱，尝试在锁定状态下轻微移动笔记本以触发拍照和邮件警报测试。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://getweewooapp.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://getweewooapp.com/img/share.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "yum": {
+    "key": "yum",
+    "name": "yum",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:45.072Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速寻找UI设计灵感与规范的前端开发者或设计师",
+    "tagline": "基于自然语言搜索真实产品界面灵感的引擎",
+    "introduction": "yum 是一个专注于 UI 设计灵感的搜索引擎，收录了超过 34,000 个来自真实上线网站和 App 的屏幕截图。用户可通过自然语言描述（如“带有3D动效的英雄区”）检索匹配案例，系统会提供精确的色彩代码、字体规格及动态效果录屏，帮助开发者无需打开浏览器调试器即可获取设计规范。此外，它还提供 MCP 服务器接口，允许 AI 编程助手直接调用该库进行辅助设计。",
+    "caveats": [
+      "数据源主要依赖已公开的真实产品界面，可能不包含未发布或私有项目的最新设计趋势",
+      "部分高级功能或无限次搜索可能需要付费订阅，免费额度有限"
+    ],
+    "alternatives": [
+      "Mobbin",
+      "Page Flows"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 yum.design 官网，在首页搜索框输入具体的 UI 场景描述，例如 'dark mode settings page' 或 'hero with 3D object'",
+      "步骤2：点击搜索结果中的任一卡片，查看右侧面板提取出的 Hex 颜色值、字体名称及尺寸，并播放底部的 Motion 动效录屏以理解交互逻辑"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://yum.design/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://yum.design/assets/8103f7c45986/img/share.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "melbournenow": {
+    "key": "melbournenow",
+    "name": "Melbourne Now",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:45.560Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "墨尔本居民、游客及交通数据可视化爱好者",
+    "tagline": "墨尔本全城实时3D交通与城市模型可视化平台",
+    "introduction": "Melbourne Now 是一个基于 WebGL 的实时 3D 地图应用，将墨尔本的电车、火车、公交及航班位置映射到精确的城市建筑模型上。它整合了官方实时交通 API 与地理空间数据，允许用户以第一人称视角跟随车辆移动或从高空俯瞰城市动态，无需注册即可直接访问。",
+    "caveats": [
+      "对设备 GPU 性能要求较高，低端手机或老旧电脑可能出现卡顿或加载缓慢",
+      "仅覆盖墨尔本地区，且高度依赖当地实时交通数据的准确性与更新频率"
+    ],
+    "alternatives": [
+      "Google Maps 3D View",
+      "Citymapper"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://melb.now/ ，等待 3D 城市模型加载完成（首次加载可能需数秒）",
+      "步骤2：点击任意一辆行驶中的电车或火车图标，选择“Ride along”体验跟随视角，或切换至街道视图观察实时路况"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://melb.now/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://melb.now/card.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "chorusreview": {
+    "key": "chorusreview",
+    "name": "Chorus Review",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T08:07:47.671Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 15,
+    "targetAudience": "需要评审AI代理生成代码的工程团队",
+    "tagline": "面向AI工程的多层级功能评审协作平台",
+    "introduction": "Chorus Review 提供统一的界面，将运行中的应用、用户旅程、架构设计和代码变更整合在一起供团队评审。它支持从高层抽象到低层代码的多维度审查，帮助产品、设计和工程团队在同一变更请求上协作，验证 AI 代理生成的改动并决定最终发布内容。",
+    "caveats": [
+      "目前主要面向 Team 和 Enterprise 客户，个人开发者可能无法直接免费使用核心功能",
+      "深度集成特定 AI 编码代理（如 Codex），对非兼容工具链的支持程度尚不明确"
+    ],
+    "alternatives": [
+      "GitHub Copilot Workspace",
+      "Cursor",
+      "Sourcegraph"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 buildwithchorus.com/review 并预约演示或联系销售以获取试用权限",
+      "步骤2：在演示环境中尝试导入一个包含 AI 代理修改的 PR，体验从应用预览到代码细节的多层级评论与审批流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://buildwithchorus.com/review",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://buildwithchorus.com/assets/og-image._tMLuGwZ.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
