@@ -108145,5 +108145,542 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "bloodmotion": {
+    "key": "bloodmotion",
+    "name": "Bloodmotion",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:23.022Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要无浏览器环境批量生成视频的前端开发者或自动化脚本工程师",
+    "tagline": "无需浏览器的轻量级 HTML 转视频命令行渲染引擎",
+    "introduction": "bloodmotion 是一个基于自有 HTML/CSS 引擎的开源工具，允许用户通过命令行将包含 CSS、SVG、Canvas 及 WebGL/GSAP 动画的网页直接渲染为 MP4/WebM/MOV/GIF 视频。它摒弃了传统的 Chrome/Puppeteer 方案，实现了极高的渲染速度（1080p60 仅需约 16 秒）和增量更新能力，且完全不需要 GPU 支持。",
+    "caveats": [
+      "必须额外安装 ffmpeg 才能进行高质量编码，且 Fedora 系统需使用 RPM Fusion 版本以支持 H.264 高画质输出",
+      "作为自研引擎，对部分复杂或非标准的 Web API 支持有限，需通过 `bloodmotion check` 命令预先验证页面兼容性"
+    ],
+    "alternatives": [
+      "Puppeteer + FFmpeg",
+      "Remotion",
+      "HyperFrames"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端运行官方提供的 curl 安装脚本完成二进制文件部署，并确保系统中已安装 ffmpeg",
+      "步骤2：创建一个简单的 HTML 文件（含 GSAP 或 CSS 动画），执行 `bloodmotion render input.html output.mp4` 并观察生成的视频效果与耗时"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://github.com/bikinmotion/bloodmotion",
+    "githubRepo": "bikinmotion/bloodmotion",
+    "stars": "401",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/bikinmotion/bloodmotion",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 0,
+      "openIssues": 5,
+      "forks": 40,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.5.0",
+        "publishedAt": "2026-12-28"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://github.com/bikinmotion/bloodmotion/releases/latest/download/install.sh | sh"
+    ]
+  },
+  "leftonreadme": {
+    "key": "leftonreadme",
+    "name": "Left on README",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:24.044Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 2,
+    "targetAudience": "使用 Claude Code/Codex 等 CLI 代理的开发者",
+    "tagline": "本地分析编程代理聊天记录，复盘交互习惯与 API 花费",
+    "introduction": "Left on README 是一个本地运行的 CLI 工具，通过读取 Claude Code、Codex 等编程代理在磁盘上保存的历史会话文件，生成可视化的交互报告。它统计用户与代理的响应延迟、未读消息、高频指令及 Token 消耗成本，旨在帮助开发者优化提示词策略并控制 API 支出。所有数据处理均在本地完成，不上传任何隐私数据。",
+    "caveats": [
+      "仅支持 macOS 和 Linux，暂不支持 Windows；且要求 Node.js 版本严格为 22.15+（排除 23.0-23.7）",
+      "费用估算基于公开 API 价格，若用户使用订阅制套餐（如 Pro/Max），实际支付金额与报告中的估算值不符"
+    ],
+    "alternatives": [
+      "Claude Code Usage Tracker",
+      "OpenTelemetry for LLMs"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保环境满足 Node.js >= 22.15，在终端运行 `npx left-on-readme` 启动本地服务",
+      "步骤2：浏览器自动打开 `left-on-readme.localhost`，查看“账单”标签页以了解各模型项目的具体 Token 花费分布"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://rajsb.github.io/left-on-readme/",
+    "githubRepo": "rajsb/left-on-readme",
+    "stars": "4",
+    "license": "MIT",
+    "ogImage": "https://rajsb.github.io/left-on-readme/og.png",
+    "canEmbed": true,
+    "demoUrl": "https://rajsb.github.io/left-on-readme/demo.html",
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 2,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx left-on-readme",
+      "npm install"
+    ]
+  },
+  "rustcbrr": {
+    "key": "rustcbrr",
+    "name": "rustc-brr",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:24.352Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "追求极致 Rust 开发编译速度的高级开发者",
+    "tagline": "基于 Cranelift 的 Rust 编译器补丁，大幅加速开发构建",
+    "introduction": "rustc-brr 是一个修改版的 rustc 和 Cargo，通过集成 Cranelift 后端及优化并行策略来显著缩短 Rust 项目的开发构建时间。它在增量编译场景下表现尤为突出，但需注意其生成的二进制文件运行速度可能低于标准 LLVM 编译产物。该项目目前定位为研究性质代码，仅针对特定 nightly 版本进行了测试和优化。",
+    "caveats": [
+      "使用 Cranelift 后端会导致程序运行时性能下降（约慢 1.4x-3.9x），若需正常运行速度需切换回 LLVM 后端并牺牲部分编译加速比。",
+      "这是研究性代码，仅适配固定的 Rust nightly 版本，且仅在特定硬件（如 DGX Spark/Arm Linux）上验证过，不建议用于日常生产环境或 CI 流程。"
+    ],
+    "alternatives": [
+      "sccache",
+      "cargo-watch"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库 `gh repo clone eisbaw/rustc-brr` 并按照 README 指引配置环境变量以替换默认的 cargo/rustc 工具链。",
+      "步骤2：在一个大型 Rust 项目（如 ripgrep 或 rust-analyzer）中执行 `brr build`，对比官方 `cargo build` 的全量编译与增量编辑后的耗时差异。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/eisbaw/rustc-brr",
+    "githubRepo": "eisbaw/rustc-brr",
+    "stars": "20",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/eisbaw/rustc-brr",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone eisbaw/rustc-brr"
+    ]
+  },
+  "impeccable": {
+    "key": "impeccable",
+    "name": "Impeccable",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:24.797Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 AI 编程代理构建前端界面的开发者",
+    "tagline": "为 AI 编程代理提供设计审查与去噪能力的 CLI 工具",
+    "introduction": "Impeccable 是一个基于 Rust 开发的命令行工具，旨在解决 AI 生成代码中常见的“AI 味”设计问题（如默认渐变、过度嵌套卡片等）。它通过内置的 63 条确定性规则扫描代码或渲染页面，识别并标记视觉与可用性缺陷。该工具以插件形式集成到 Claude Code、Copilot 等主流编程代理中，提供 critique（设计评审）和 audit（合规检查）功能，帮助开发者在合并 PR 前提升 UI 质量。",
+    "caveats": [
+      "主要依赖静态规则检测，对复杂交互逻辑或高度定制化设计的误报率可能较高",
+      "需配合支持 Slash Command 或特定插件机制的 AI 编程代理使用，独立运行价值有限"
+    ],
+    "alternatives": [
+      "Vercel AI SDK",
+      "Storybook"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在项目根目录运行 `npx impeccable install` 安装技能包，并在你的 AI 代理终端中执行 `/impeccable init` 初始化项目上下文。",
+      "步骤2：针对现有组件运行 `/impeccable critique the pricing cards` 或 `npx impeccable detect src/`，查看生成的设计改进建议与 Slop 检测报告。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://impeccable.style/",
+    "githubRepo": "pbakaus/impeccable",
+    "stars": "134317",
+    "license": "Apache-2.0",
+    "ogImage": "https://impeccable.style/og-image-v8.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-31",
+      "daysSincePush": 0,
+      "openIssues": 86,
+      "forks": 8218,
+      "archived": false,
+      "latestRelease": {
+        "tag": "engine-v0.1.58",
+        "publishedAt": "2026-12-29"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx impeccable install",
+      "npx impeccable detect src/                   # scan a directory",
+      "npx impeccable detect https://example.com    # scan a rendered page (uses your installed Chrome or Edge)",
+      "npx impeccable detect --json .               # machine-readable output",
+      "npx impeccable detect --github src/          # GitHub Actions annotations",
+      "npx impeccable detect --sarif src/           # SARIF 2.1.0 for code scanning"
+    ]
+  },
+  "wislet": {
+    "key": "wislet",
+    "name": "Wislet",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:28.345Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "商业付费",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 2,
+    "targetAudience": "追求极简美学与实时天气可视化的 iOS 用户",
+    "tagline": "将实时气象数据转化为动态 3D 岛屿的 iOS 应用",
+    "introduction": "Wislet 是一款基于 Open-Meteo 数据的 iOS 天气应用，通过程序化生成的 3D 小岛直观呈现风速、日照、降雨及潮汐变化。它摒弃传统图表，利用 WebGL 渲染技术让天气状态随时间实时演变，提供沉浸式的视觉反馈体验。",
+    "caveats": [
+      "仅支持 iOS 平台，无网页版或 Android 版本",
+      "依赖外部 API 数据源，极端网络环境下可能无法加载最新气象信息"
+    ],
+    "alternatives": [
+      "Carrot Weather",
+      "Dark Sky (已停服)"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://wislet.addicted.sh/ 获取 App Store 下载链接并安装应用",
+      "步骤2：授予定位权限后，观察主界面 3D 岛屿如何根据当前风力、光照和降水情况改变形态与动画效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://wislet.addicted.sh/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://wislet.addicted.sh/og.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "voxcpm": {
+    "key": "voxcpm",
+    "name": "VoxCPM",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:28.434Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要高质量多语种语音合成与声音克隆的开发者",
+    "tagline": "无分词器端到端扩散架构，支持30语种及48kHz高保真语音克隆",
+    "introduction": "VoxCPM2 是一款基于 MiniCPM-4 骨干网络的 tokenizer-free TTS 系统，采用端到端扩散自回归架构直接生成连续语音表示。它支持30种语言混合输入、自然语言描述的声音设计以及保留细微情感的高保真声音克隆，可直接输出48kHz录音室级音频。",
+    "caveats": [
+      "模型参数量达2B，本地推理对显存要求较高（建议至少16GB VRAM），且首次运行需下载大量权重文件",
+      "虽然支持实时流式传输，但在低配硬件上可能无法达到理想的RTF（实时因子）指标"
+    ],
+    "alternatives": [
+      "CosyVoice",
+      "Fish Speech",
+      "XTTS v2"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Hugging Face Spaces (OpenBMB/VoxCPM-Demo) 在线体验无需安装的快速测试，或执行 `pip install voxcpm` 准备本地环境",
+      "步骤2：在本地环境中加载 VoxCPM2 模型，尝试使用一段短参考音频进行“Controllable Cloning”，并调整风格提示词以观察情感与语速的变化"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 7860,
+    "directUrl": "https://github.com/OpenBMB/VoxCPM",
+    "githubRepo": "OpenBMB/VoxCPM",
+    "stars": "46974",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/OpenBMB/VoxCPM",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/OpenBMB/VoxCPM-Demo",
+    "health": {
+      "pushedAt": "2026-11-09",
+      "daysSincePush": 52,
+      "openIssues": 211,
+      "forks": 5306,
+      "archived": false,
+      "latestRelease": {
+        "tag": "2.0.3",
+        "publishedAt": "2026-05-11"
+      },
+      "activityTier": "slowing"
+    },
+    "quickCommands": [
+      "pip install voxcpm"
+    ]
+  },
+  "workflou": {
+    "key": "workflou",
+    "name": "workflou",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:28.529Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "非技术背景的产品经理或独立开发者",
+    "tagline": "将AI生成的代码逻辑转化为大白话业务说明",
+    "introduction": "workflou 是一款面向非技术人员的代码解释工具，旨在解析由 AI 生成的应用程序逻辑。它通过静态分析或模拟执行，将复杂的代码流程（如用户注册、支付处理）转化为通俗易懂的自然语言描述，并指出潜在的失败场景及需要反馈给 AI 的关键代码片段。",
+    "caveats": [
+      "目前仅支持特定框架或简单脚本的逻辑解析，复杂后端架构可能无法准确还原",
+      "作为早期产品，对非标准 AI 生成代码的兼容性可能存在波动"
+    ],
+    "alternatives": [
+      "Codeium",
+      "Cursor"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 workflou.com 官网，寻找上传代码文件或粘贴代码片段的入口",
+      "步骤2：输入一段简单的 AI 生成登录或支付逻辑代码，查看其生成的‘大白话’业务流程图及风险提示"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://workflou.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "tesser": {
+    "key": "tesser",
+    "name": "Tesser",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:30.926Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用多代理并行开发或频繁切换 Git Worktree 的开发者",
+    "tagline": "为每个 Git Worktree 提供隔离云机，解决多代理端口冲突与资源争抢",
+    "introduction": "Tesser 是一款面向 AI 编码代理和人类开发者的基础设施工具，通过将开发服务器和重型工作负载卸载到隔离的一次性云虚拟机（VM）上运行。它利用 Git Worktree 机制实现多分支并行开发，并通过自动端口转发技术将云端服务映射至本地 localhost，确保热重载、Cookie 会话及现有开发流程无缝衔接。支持连接自有 AWS 账户或本地 Linux 设备作为计算后端，兼顾数据隐私与弹性算力需求。",
+    "caveats": [
+      "依赖稳定的网络连接，若网络延迟高可能导致本地访问云端 Dev Server 时出现卡顿",
+      "需要配置 TOML 清单文件定义启动命令，对非标准构建流程的项目可能需要额外调试"
+    ],
+    "alternatives": [
+      "Gitpod",
+      "Codespaces"
+    ],
+    "scenarios": [
+      "claude-code",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端执行 `curl -fsSL https://tesser.sh/install | sh` 安装 CLI，并运行 `tesser login` 完成浏览器授权登录",
+      "步骤2：在项目根目录创建 `.tesser.toml` 配置文件，定义 `install` 和 `dev` 命令及端口，随后运行 `tesser dev <app-name>` 启动云端实例并在本地浏览器访问 localhost:3000"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://tesser.sh/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://tesser.sh/assets/og-CYmDQIJn.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "tinyasr": {
+    "key": "tinyasr",
+    "name": "TinyASR",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:32.208Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速多语言语音转文字且注重隐私的用户",
+    "tagline": "基于浏览器的实时多语言语音转文字工具",
+    "introduction": "TinyASR 是一个运行在 Hugging Face Spaces 上的轻量级语音识别应用，利用 WebAssembly 或本地推理技术实现浏览器端实时转录。它支持超过 70 种语言的即时转换，无需上传音频至云端服务器，兼顾了便捷性与数据隐私。",
+    "caveats": [
+      "依赖浏览器性能，长时间运行或复杂背景噪音下可能出现延迟或准确率下降",
+      "作为演示空间（Space），可能因资源限制出现排队等待或服务临时不可用情况"
+    ],
+    "alternatives": [
+      "Whisper Live",
+      "Vosk Browser Demo"
+    ],
+    "scenarios": [
+      "instant-web",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网链接 https://huggingface.co/spaces/mrfakename/tinyasr，等待页面加载完成",
+      "步骤2：点击麦克风图标授权录音权限，对着麦克风说话即可看到实时生成的文本结果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://huggingface.co/spaces/mrfakename/tinyasr",
+    "githubRepo": null,
+    "stars": null,
+    "license": "GPL-3.0",
+    "ogImage": "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/mrfakename/tinyasr.png",
+    "canEmbed": false,
+    "demoUrl": "https://huggingface.co/spaces/mrfakename/tinyasr",
+    "health": null,
+    "quickCommands": []
+  },
+  "strict": {
+    "key": "strict",
+    "name": "Strict",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:32.826Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 10,
+    "targetAudience": "拥有多台 Apple Silicon Mac 的开发者或团队",
+    "tagline": "基于 Tailscale 的 Mac 集群管理与安全监控工具",
+    "introduction": "Strict 是一款专为 macOS 设计的本地优先工具，利用 Tailscale 实现点对点屏幕共享、远程计算机控制及 CI/CD 构建。它支持通过 MCP 协议让 AI Agent 安全操作指定应用，并提供每小时自动化的包漏洞扫描与修复建议，所有数据均保留在本地网络中。",
+    "caveats": [
+      "硬件限制严格：仅支持 Apple Silicon 芯片且必须运行 macOS 26 或更高版本，Intel Mac 无法使用核心功能。",
+      "依赖外部服务：虽然核心功能本地运行，但完整体验需配置 Tailscale 网络环境，且部分高级监控功能可选接入 Strict Cloud。"
+    ],
+    "alternatives": [
+      "Tailscale",
+      "GitHub Actions Self-hosted Runners"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 strict.ai 下载并安装 macOS 客户端，确保两台设备已加入同一 Tailscale 网络。",
+      "步骤2：在应用中启用 Screen Share 功能测试低延迟远程控制，或配置 Remote Computer Use 以允许 Claude Code 等 AI 代理操作特定窗口。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 52948,
+    "directUrl": "https://strict.ai/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://strict.ai/og/home.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "patchshelf": {
+    "key": "patchshelf",
+    "name": "PATCH SHELF",
+    "date": "2026-12-31",
+    "updatedAt": "2026-12-31T08:07:36.421Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "拥有硬件合成器并需要管理音色的音乐制作人",
+    "tagline": "基于硬件面板图的合成器音色存档与MIDI/SysEx召回工具",
+    "introduction": "PATCH SHELF 允许用户通过模拟真实硬件合成器面板的图形界面来保存和分享音色设置。它支持手动对照面板调整旋钮，或在支持的102款合成器上通过 Web MIDI 或 SysEx 协议直接发送参数以还原音色。平台提供社区功能，支持导入 SysEx 库文件并对比不同用户的 patch 差异。",
+    "caveats": [
+      "自动召回功能依赖特定浏览器（如 Chrome/Edge）的 Web MIDI 支持及硬件兼容性，并非所有合成器都支持一键同步。",
+      "免费版限制较多，仅允许存储10个 patch/synth/rack 组合，且其中只有5个可以是私有的，重度用户需订阅付费计划。"
+    ],
+    "alternatives": [
+      "PatchBase",
+      "SynthEdit"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://patchshelf.com/ ，使用邮箱或 Google 账号注册免费账户。",
+      "步骤2：在“Create an account”后选择你拥有的合成器型号，尝试手动调节虚拟面板上的旋钮并保存，若拥有兼容硬件，可连接 MIDI 接口测试 SysEx 召回功能。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://patchshelf.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://patchshelf.com/default-ogimage.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }

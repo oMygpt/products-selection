@@ -16,5 +16,23 @@
       "categoryType": "models",
       "deliveryForm": "api"
     }
+  },
+  "dingbat": {
+    "attempts": 0,
+    "transient": true,
+    "lastError": "fetch failed",
+    "updatedAt": "2026-12-31T08:07:18.214Z",
+    "product": {
+      "key": "dingbat",
+      "name": "Dingbat",
+      "date": "2026-12-31",
+      "url": "https://www.producthunt.com/products/dingbat",
+      "directUrl": "https://github.com/juliaweinberg-ph/dingbat",
+      "githubRepo": "juliaweinberg-ph/dingbat",
+      "tagline": "告诉你 Mac 上刚才是哪个应用在响",
+      "description": "告诉你 Mac 上刚才是哪个应用在响\n\n识别是哪个应用发出提示音的 Mac 小工具",
+      "categoryType": "vertical",
+      "deliveryForm": "github"
+    }
   }
 }
