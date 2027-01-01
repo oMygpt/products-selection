@@ -108734,5 +108734,593 @@
     "quickCommands": [
       "gh repo clone juliaweinberg-ph/dingbat"
     ]
+  },
+  "blooddav": {
+    "key": "blooddav",
+    "name": "blood-dav",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:06.776Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要轻量级临时文件共享或CI集成的开发者",
+    "tagline": "基于Blood语言编写的单二进制高性能WebDAV服务器",
+    "introduction": "blood-dav 是一个用 Blood 语言编写的独立 WebDAV 服务器，主打零外部依赖的单二进制交付。它支持内存与磁盘存储、增量同步、断点续传及浏览器直接访问，专为 macOS 和 Linux 环境优化，旨在提供比传统方案更低的 CPU 占用和更快的响应速度。",
+    "caveats": [
+      "目前处于实验性预览阶段，默认配置下允许本地进程匿名读写当前目录，存在严重安全风险，严禁在生产环境或敏感数据上使用。",
+      "TLS 加密功能尚未经过审计且标记为实验性，不适合处理机密传输场景。"
+    ],
+    "alternatives": [
+      "rclone serve webdav",
+      "Apache mod_dav"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并构建二进制文件（git clone https://github.com/blood-labs/blood-dav && cd blood-dav && make build），或在支持的平台下载预编译版本。",
+      "步骤2：在隔离目录下运行 ./blood-dav --browse 启动服务，通过浏览器访问 localhost 端口测试文件上传、下载及目录浏览功能，验证其零依赖特性。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8080,
+    "directUrl": "https://github.com/blood-labs/blood-dav",
+    "githubRepo": "blood-labs/blood-dav",
+    "stars": "12",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/blood-labs/blood-dav",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2027-01-01",
+      "daysSincePush": 0,
+      "openIssues": 6,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone blood-labs/blood-dav"
+    ]
+  },
+  "typingve": {
+    "key": "typingve",
+    "name": "TypingVE",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:07.601Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "希望减少鼠标依赖、提升全键盘操作效率的开发者与文字工作者",
+    "tagline": "全局 Vim/Emacs 风格光标移动，让双手不离键盘",
+    "introduction": "TypingVE 是一款基于 Rust 开发的全局键盘增强工具，通过拦截系统级输入事件实现跨应用的光标控制。它提供 Vim 风格的命令模式（如 IJKL 移动）和 Emacs 风格的修饰键组合，无需目标软件支持插件即可生效。内置可视化映射编辑器，允许用户自定义快捷键以执行文本选择、日期插入等高级编辑操作。",
+    "caveats": [
+      "Windows 版本未进行 Authenticode 签名，首次运行可能触发 SmartScreen 警告或未知发布者提示。",
+      "Mac 版本目前仅为公共预览版（Beta），且仅支持 Apple Silicon (arm64) 架构，功能稳定性不如 Windows 版。"
+    ],
+    "alternatives": [
+      "AutoHotkey",
+      "Karabiner-Elements"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载对应系统的安装包（Windows EXE/ZIP 或 Mac DMG），解压后保持所有文件在同一目录并运行 TypingVE.exe。",
+      "步骤2：打开任意文本编辑器，单击 Caps Lock 进入命令模式，尝试使用 I/J/K/L 移动光标，或使用 H/P 按单词跳转，体验无鼠标编辑流程。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://xdetail.org/zh-hans/typing/",
+    "githubRepo": "aldetl/TypingVE",
+    "stars": "6",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/aldetl/TypingVE",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-22",
+      "daysSincePush": 10,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v1.6.1",
+        "publishedAt": "2026-12-22"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone aldetl/TypingVE"
+    ]
+  },
+  "picgrep": {
+    "key": "picgrep",
+    "name": "Picgrep",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:07.657Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要本地批量检索图片内容的开发者与AI工程师",
+    "tagline": "基于Rust的本地图片搜索CLI，支持OCR、CLIP及物体检测",
+    "introduction": "Picgrep 是一款专为终端和 CI 环境设计的本地图片搜索工具，被誉为“图片版 ripgrep”。它通过集成 ONNX Runtime 在本地运行物体检测、OCR 文字识别和 CLIP 语义检索模型，实现无需联网即可对图片进行计数、空间布局分析及内容匹配。该工具完全离线且只读，旨在为 AI 编码代理和开发者提供高效、隐私安全的图片数据筛选能力。",
+    "caveats": [
+      "首次运行会自动下载多个 ONNX 模型文件（包括检测、OCR等），占用一定磁盘空间且初始加载较慢",
+      "复杂查询语法（如组合物体位置与排除项）有一定学习曲线，需查阅文档理解特定符号含义"
+    ],
+    "alternatives": [
+      "ripgrep",
+      "OpenCV",
+      "LlamaIndex (Multimodal)"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：执行一键安装脚本 `curl -fsSL https://sunmodza.github.io/picgrep/install.sh | sh` 完成二进制文件及基础模型部署",
+      "步骤2：准备一个包含多种场景的图片文件夹，运行命令 `picgrep -r \"cat{2} on sofa -dog\" ./photos` 测试多条件物体检索功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/sunmodza/picgrep",
+    "githubRepo": "sunmodza/picgrep",
+    "stars": "356",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/sunmodza/picgrep",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2027-01-01",
+      "daysSincePush": 0,
+      "openIssues": 3,
+      "forks": 11,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.3.6",
+        "publishedAt": "2027-01-01"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://sunmodza.github.io/picgrep/install.sh | sh"
+    ]
+  },
+  "0security": {
+    "key": "0security",
+    "name": "0security",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:08.736Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要自动化安全测试与AI红队评估的开发者",
+    "tagline": "开源AI安全代理，自动扫描代码漏洞并生成修复PR",
+    "introduction": "0security 是一个基于 TypeScript 构建的开源 AI 安全代理，旨在通过自动化工作流提升代码与 AI 应用的安全性。它集成了代码静态分析、依赖项扫描以及针对 LLM 和 Agent 的红队测试功能，能够识别 SQL 注入、数据泄露等风险。其核心特性在于不仅能发现漏洞，还能在 GitHub 上自动创建包含修复建议的 Pull Request，并支持对 Prompt 进行成本与效果优化。",
+    "caveats": [
+      "作为 CLI 工具运行，需配置本地开发环境及 GitHub API 权限才能启用自动开 PR 功能",
+      "高级企业级集成（如 CI/CD 深度绑定或私有模型托管）可能引导至付费服务"
+    ],
+    "alternatives": [
+      "Semgrep",
+      "Snyk"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在终端执行 `npx 0security --help` 快速验证安装，或使用 `npm install -g 0security` 全局安装命令行工具",
+      "步骤2：进入目标代码仓库目录，运行 `0security scan` 启动代码安全扫描，观察其对常见漏洞（如硬编码密钥、SQL注入）的检测报告及修复建议"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://0.security/",
+    "githubRepo": "0sec-labs/0security",
+    "stars": "2108",
+    "license": "Apache-2.0",
+    "ogImage": "https://0.security/og-site-20261020.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-31",
+      "daysSincePush": 0,
+      "openIssues": 25,
+      "forks": 341,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.49.0",
+        "publishedAt": "2026-12-09"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx 0security --help          # run it once, nothing to install",
+      "npm install -g 0security      # or install the `0security` command (alias `0`)",
+      "curl -fsSL https://raw.githubusercontent.com/0sec-labs/0security/main/install.sh | bash",
+      "docker run --rm ghcr.io/0sec-labs/0security:latest --help"
+    ]
+  },
+  "warpstt": {
+    "key": "warpstt",
+    "name": "warp-stt",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:11.914Z",
+    "categoryType": "models",
+    "categoryLabel": "AI 模型与多模态",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要浏览器端离线语音识别的前端开发者",
+    "tagline": "基于 WebAssembly 的轻量级浏览器内多语言语音识别引擎",
+    "introduction": "Warp STT 是一个纯 WebAssembly 实现的语音转文字库，核心运行时仅约 32KB。它集成了 Cactus Compute 的 Whistle 模型（16.9MB），支持在浏览器中离线运行 7 种语言的实时或批量语音识别，无需服务器往返。",
+    "caveats": [
+      "首次加载需下载约 16.9MB 的模型文件，对移动端弱网环境不友好",
+      "目前仅支持英语、德语、法语等 7 种欧洲语言，不支持中文"
+    ],
+    "alternatives": [
+      "Whisper.cpp (Web)",
+      "Vosk Browser",
+      "Sherpa-onnx"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://chuanqisun.github.io/warp-stt/ 点击 'Download speech model' 按钮体验在线 Demo",
+      "步骤2：若用于开发，执行 `npm install warp-stt`，并在代码中引入 `Transcriber` 类初始化引擎"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://chuanqisun.github.io/warp-stt/",
+    "githubRepo": "chuanqisun/warp-stt",
+    "stars": "5",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/chuanqisun/warp-stt",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-31",
+      "daysSincePush": 0,
+      "openIssues": 0,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone chuanqisun/warp-stt"
+    ]
+  },
+  "unslothcreativestudio": {
+    "key": "unslothcreativestudio",
+    "name": "Unsloth Creative Studio",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:12.484Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "追求隐私与零成本本地多模态生成的创作者",
+    "tagline": "基于Unsloth优化的本地多模态生成桌面应用",
+    "introduction": "Unsloth Creative Studio 是一款专为本地运行设计的多模态生成工具，支持图片、带声视频及音频的离线创作。它利用 Unsloth 在模型微调与推理加速方面的技术优势，旨在降低硬件门槛并提升生成效率。该应用完全在用户设备端运行，无需联网即可保护数据隐私。",
+    "caveats": [
+      "对本地显卡显存有一定要求，低配设备可能无法流畅运行或需大幅降低分辨率",
+      "作为较新的垂直领域工具，社区教程与预设模板可能不如成熟商业软件丰富"
+    ],
+    "alternatives": [
+      "ComfyUI",
+      "Stable Diffusion WebUI"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网 https://www.unsloth.ai/creative 下载对应操作系统的安装包并完成本地部署",
+      "步骤2：尝试使用默认模型生成一张静态图片，随后测试将图片转化为带背景音乐的短视频以评估性能"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 8080,
+    "directUrl": "https://www.unsloth.ai/creative",
+    "githubRepo": null,
+    "stars": null,
+    "license": "Apache-2.0",
+    "ogImage": null,
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "firecrawlpeoplesearch": {
+    "key": "firecrawlpeoplesearch",
+    "name": "Firecrawl People Search",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:13.192Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "api",
+    "deliveryLabel": "模型/API",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需自备 Key",
+    "setupMinutes": 5,
+    "targetAudience": "需要批量获取职场人物画像的销售与招聘人员",
+    "tagline": "在 ChatGPT/Claude 中一键检索 2.5 亿职场档案",
+    "introduction": "Firecrawl People Search 是集成于 Firecrawl Alexandria 知识库的垂直数据接口，允许 AI Agent 通过单一 API 密钥查询超过 2.5 亿份职场人物档案。它聚合了 65+ 个人才数据源，支持按职位、公司和地点筛选，并自动处理多源回退以返回结构化的头衔、工作经历和技能信息。",
+    "caveats": [
+      "People Search 功能仅限付费或注册账户使用，Keyless（免密）连接不包含此高级数据源。",
+      "部分底层数据提供商要求组织管理员首次调用前手动接受数据条款，否则无法获取结果。"
+    ],
+    "alternatives": [
+      "Apollo.io",
+      "LinkedIn Sales Navigator"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 firecrawl.dev 注册账号并获取 API Key，或在本地运行 `npx -y firecrawl-cli@latest scrape https://firecrawl.dev` 测试基础抓取能力。",
+      "步骤2：在配置了 Firecrawl MCP 插件的 Claude/ChatGPT 环境中，输入提示词如“查找位于旧金山的资深后端工程师”，体验跨源聚合的人物搜索效果。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://www.firecrawl.dev/changelog/people-search",
+    "githubRepo": "firecrawl/firecrawl",
+    "stars": "227868",
+    "license": "AGPL-3.0",
+    "ogImage": "https://www.firecrawl.dev/images/changelog/people-search.webp",
+    "canEmbed": false,
+    "demoUrl": "https://firecrawl.dev/playground",
+    "health": {
+      "pushedAt": "2027-01-01",
+      "daysSincePush": 0,
+      "openIssues": 1313,
+      "forks": 11896,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v2.11.0",
+        "publishedAt": "2026-06-19"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npx -y firecrawl-cli@latest scrape https://firecrawl.dev"
+    ]
+  },
+  "notioncustomblocks": {
+    "key": "notioncustomblocks",
+    "name": "Notion Custom Blocks",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:15.162Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要定制工作流视图的 Notion 高级用户或团队管理员",
+    "tagline": "通过自然语言描述在 Notion 中生成自定义交互块与视图",
+    "introduction": "Notion Custom Blocks 是一项处于 Beta 阶段的功能，允许用户通过自然语言描述需求，利用 AI 代理（如 ChatGPT）生成基于代码的交互式工具、仪表盘及自定义视图。这些自定义块能够实时连接 Notion 数据库数据，并严格遵循现有的权限体系，确保用户仅能访问其有权查看的信息。该功能旨在降低构建复杂工作流工具的门槛，无需传统前端开发技能即可实现高度定制化的页面布局。",
+    "caveats": [
+      "目前处于 Beta 测试阶段，功能稳定性有限，且明确不支持 Claude.ai，仅支持桌面版 ChatGPT（Web 版不可用）。",
+      "生成的自定义块依赖底层代码执行，若描述模糊可能导致生成结果不符合预期，调试过程可能仍需一定的技术理解能力。"
+    ],
+    "alternatives": [
+      "Notion API + React",
+      "Airtable Interfaces",
+      "Retool"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：登录 Notion 账户，进入任意页面，点击输入框旁的 '+' 号或搜索 'Custom Block' 选项（需确认账户已开通 Beta 权限）。",
+      "步骤2：在弹出的对话框中，使用清晰的语言描述你需要的工具（例如：“创建一个显示本周待办任务进度的进度条”），系统将调用 AI 生成预览，确认后插入页面。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://www.notion.com/help/custom-blocks",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://www.notion.com/front-static/meta/help-center.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "murror": {
+    "key": "murror",
+    "name": "Murror",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:17.618Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "希望改善人际疏离感、练习主动关怀的 iOS 用户",
+    "tagline": "通过日常微互动练习对他人的真诚关怀与连接",
+    "introduction": "Murror 是一款专注于情感连接的 iOS 应用，旨在帮助用户克服社交惰性，主动向亲友表达关心。它通过引导用户反思关系现状并生成简短、真诚的问候语，鼓励用户迈出“先联系”的一小步，从而缓解现代生活中的孤独感与人际疏离。",
+    "caveats": [
+      "目前仅支持 iOS 平台，Android 或其他设备用户无法使用",
+      "核心功能依赖用户主动发起对话，缺乏自动化提醒或深度社交图谱分析"
+    ],
+    "alternatives": [
+      "Locket Widget",
+      "Between"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：在 App Store 搜索并下载 Murror 应用，完成基础注册后进入主界面",
+      "步骤2：尝试选择一位近期疏远的朋友，按照应用引导输入你的感受，查看生成的关怀文案并模拟发送流程"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://murror.app/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://murror.app/og-care.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "loreledger": {
+    "key": "loreledger",
+    "name": "Lore Ledger",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:17.728Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要精细控制信息可见度的桌面角色扮演游戏主持人",
+    "tagline": "专为跑团设计的战役管理与世界构建工具，支持逐条内容权限控制。",
+    "introduction": "Lore Ledger 是一款面向 Dungeon Master (DM) 的在线战役管理应用，整合了笔记、地图、日历和秘密信息管理。其核心特性在于细粒度的玩家可见性控制，允许 DM 逐条决定哪些内容对玩家公开，同时提供从宏观六角格地图到微观战斗网格的无缝缩放绘图功能，以及基于链接自动生成的实体关系图谱。",
+    "caveats": [
+      "DM 端采用 Freemium 模式，免费试用期为 14 天，后续需订阅或购买一次性终身版（限制单个战役）。",
+      "作为垂直领域 SaaS 产品，数据迁移依赖导入功能（Word/Markdown），导出格式及长期数据所有权需仔细评估。"
+    ],
+    "alternatives": [
+      "World Anvil",
+      "Obsidian Portal"
+    ],
+    "scenarios": [],
+    "experienceGuide": [
+      "步骤1：访问 loreledger.io 点击 'Start Free Trial' 注册 DM 账号，无需绑定信用卡即可体验完整功能。",
+      "步骤2：创建一个新战役，尝试使用 'Entries' 功能添加一个 NPC，并在分享设置中测试如何隐藏特定段落仅对自己可见，以验证权限控制逻辑。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://loreledger.io/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://loreledger.io/img/og-card.jpg",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "uptimewire": {
+    "key": "uptimewire",
+    "name": "UptimeWire",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:17.910Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要一站式监控网站健康状态的独立开发者或小团队",
+    "tagline": "按网站维度聚合六项核心指标的一站式监控服务",
+    "introduction": "UptimeWire 将传统分散的监控工具整合为以“网站”为单位的检查包，每个网站自动包含可用性、SSL证书、域名有效期、DNS解析、邮件域配置及定时任务六项检查。它通过简单的订阅模式（按网站数量计费）提供统一仪表盘，支持 Web、iOS 和 Android 多端查看，并在确认故障后通过邮件或 Telegram 发送告警。",
+    "caveats": [
+      "免费计划仅允许监控 1 个网站，对于拥有多个子域或不同业务线的用户来说扩展成本较高。",
+      "部分高级功能如详细的性能剖析或自定义阈值可能受限于付费层级，且依赖外部 API 数据源（如域名注册局），存在数据延迟风险。"
+    ],
+    "alternatives": [
+      "UptimeRobot",
+      "Pingdom",
+      "Better Uptime"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 uptimewire.com 并注册账号，在 Dashboard 中添加一个测试用的公开网站 URL。",
+      "步骤2：观察初始扫描结果，重点查看 SSL 剩余天数和 DNS 状态，并尝试在设置中配置 Telegram 通知以测试告警链路。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://uptimewire.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://uptimewire.com/images/og.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "willflock": {
+    "key": "willflock",
+    "name": "willFlock",
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T14:06:20.863Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需跨时区协调会议且不想强制他人注册的用户",
+    "tagline": "免注册跨时区群体时间协调工具，支持本地日历隐私读取",
+    "introduction": "willFlock 是一款专为跨时区群体设计的轻量级日程协调工具。用户创建事件后生成唯一链接，参与者无需注册即可在各自时区标记空闲时间，系统自动计算最佳重叠时段。其核心亮点在于支持浏览器端本地解析 ICS 文件或通过 OAuth 授权仅读取“忙碌/空闲”状态，严格保护日历标题、地点及联系人隐私，数据不上传服务器。",
+    "caveats": [
+      "Outlook 集成权限较粗粒度：虽声称只读忙碌状态，但 Microsoft API 限制导致应用需申请读取所有日历条目的权限（尽管前端逻辑过滤了敏感信息），部分企业环境可能因安全策略拒绝授权。",
+      "无持久化账户体系：若未手动保存或导出最终结果，关闭浏览器后可能丢失已收集的投票进度，适合一次性短期协调而非长期项目管理。"
+    ],
+    "alternatives": [
+      "Doodle",
+      "When2meet"
+    ],
+    "scenarios": [
+      "instant-web",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 willflock.com，点击 'Create an event'，输入活动名称并选择候选日期范围（如未来5天）。",
+      "步骤2：尝试使用 'Open an example event' 查看已有100人投票的演示页面，体验时区自动转换与重叠高亮功能；随后生成自己的链接发送给朋友测试免注册投票流程。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 443,
+    "directUrl": "https://willflock.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://willflock.com/og-image.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
   }
 }
