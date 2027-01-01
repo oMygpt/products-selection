@@ -108682,5 +108682,57 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "dingbat": {
+    "key": "dingbat",
+    "name": "Dingbat",
+    "date": "2026-12-31",
+    "updatedAt": "2027-01-01T00:15:18.303Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "受困于Mac通知来源不明的重度用户",
+    "tagline": "识别Mac提示音来源并智能分类通知的桌面小工具",
+    "introduction": "Dingbat 是一款 macOS 原生应用，通过监听 CoreAudio 进程列表和系统音频流，实时识别发出声音的应用或网站。它结合 Apple Intelligence 对过去24小时的通知进行智能分类（如“现在”、“稍后”），并提供一键跳转至原始消息源的功能，所有数据处理均在本地完成以保护隐私。",
+    "caveats": [
+      "高级智能分类功能依赖 macOS 26 及开启 Apple Intelligence，否则仅使用基础规则且大量通知会被归为“稍后”。",
+      "需要手动授予“系统音频录制”和“完全磁盘访问权限”，且因 Ad-hoc 签名，重装或更新后可能需要重置 TCC 权限才能正常工作。"
+    ],
+    "alternatives": [
+      "Notification Center (macOS Native)",
+      "Raycast"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库 `gh repo clone juliaweinberg-ph/dingbat`，进入目录运行 `./build.sh` 生成应用，然后执行 `open \"build/Dingbat.app\"` 启动。",
+      "步骤2：在系统设置中授予“系统音频录制”和“完全磁盘访问权限”，触发一个 Slack 或邮件通知，观察菜单栏图标变化及浮窗中的来源识别与分类结果。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/juliaweinberg-ph/dingbat",
+    "githubRepo": "juliaweinberg-ph/dingbat",
+    "stars": "10",
+    "license": null,
+    "ogImage": "https://opengraph.githubassets.com/1/juliaweinberg-ph/dingbat",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-29",
+      "daysSincePush": 2,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone juliaweinberg-ph/dingbat"
+    ]
   }
 }
