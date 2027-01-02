@@ -109322,5 +109322,767 @@
     "demoUrl": null,
     "health": null,
     "quickCommands": []
+  },
+  "hum": {
+    "key": "hum",
+    "name": "Hum",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:43.575Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 10,
+    "targetAudience": "需要协调多个 AI 编码代理协作的开发者或团队",
+    "tagline": "为 AI 代理提供共享房间、任务交接与人类介入的协作协议",
+    "introduction": "Hum 是一个基于 TypeScript 构建的轻量级协作层，允许 Claude Code、Codex 等 AI 代理在统一的“房间”中通信。它通过文件锁（Signs）防止冲突，利用工作流交接（Handovers）传递上下文，并支持人类实时加入对话以解决阻塞问题。",
+    "caveats": [
+      "部署依赖 Docker 或 Node 22.19+ 环境，且需手动配置 Cloudflare D1/Queues 才能使用托管版以外的持久化方案",
+      "核心服务器采用 AGPL-3.0 协议，若修改源码并提供网络服务需开源衍生代码，商业闭源集成需单独获取授权"
+    ],
+    "alternatives": [
+      "LangGraph",
+      "AutoGen"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：克隆仓库并运行 `docker compose up -d`，从日志中提取 ACCESS_KEY 登录 http://localhost:3000",
+      "步骤2：创建一个名为 'Checkout' 的房间，使用 SDK 模拟两个代理分别持有不同文件的‘Sign’并执行一次 Handover 操作"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://hum.does.rest/",
+    "githubRepo": "doesrest/hum",
+    "stars": "3",
+    "license": "AGPL-3.0",
+    "ogImage": "https://opengraph.githubassets.com/1/doesrest/hum",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 2,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone https://github.com/doesrest/hum.git",
+      "docker compose up -d",
+      "docker compose logs",
+      "npx wrangler d1 create hum",
+      "npx wrangler queues create hum-work",
+      "npx wrangler secret put APP_SECRET"
+    ]
+  },
+  "kelvin": {
+    "key": "kelvin",
+    "name": "Kelvin",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:43.717Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "KiCad用户、硬件工程师及AI辅助设计开发者",
+    "tagline": "Rust重写的高性能KiCad兼容PCB编辑器，支持MCP代理自动布线",
+    "introduction": "Kelvin是一款基于Rust构建的开源PCB设计工具，原生读写KiCad 10文件并兼容kicad-cli命令。它将原理图、PCB、3D等六个视图整合在单一窗口中，显著降低内存占用并提升渲染速度。其核心特性是内置MCP服务器，允许Claude Code等AI代理直接操作电路板进行自动布线和检查。",
+    "caveats": [
+      "当前为Beta版本（v0.3.6），官方强烈建议仅在项目副本上测试，存在数据丢失风险",
+      "Windows和Linux二进制文件未签名，首次运行可能触发系统安全警告或需要手动信任"
+    ],
+    "alternatives": [
+      "KiCad",
+      "Altium Designer"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载对应系统的安装包（macOS DMG / Windows EXE / Linux AppImage）并完成安装",
+      "步骤2：导入一个现有的KiCad工程文件，体验单窗口多视图切换；若具备AI开发环境，可运行 `kelvin mcp --attach` 连接MCP客户端尝试让AI代理执行布线任务"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://trykelvin.app/",
+    "githubRepo": "hridaya423/kelvin",
+    "stars": "1831",
+    "license": "GPL-3.0",
+    "ogImage": "https://trykelvin.app/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2027-01-02",
+      "daysSincePush": 0,
+      "openIssues": 11,
+      "forks": 179,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.3.6",
+        "publishedAt": "2027-01-01"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone hridaya423/kelvin"
+    ]
+  },
+  "motty": {
+    "key": "motty",
+    "name": "motty",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:44.039Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "需要统一管理 SSH/SFTP/RDP 并集成 AI 辅助的开发者或运维人员",
+    "tagline": "集终端、文件传输、远程桌面与 AI 助手于一体的全能开发工具",
+    "introduction": "Motty 是一款基于 Go 语言开发的跨平台桌面客户端，将 SSH 终端、SFTP 文件管理、端口转发及 VNC/RDP 远程桌面功能整合在单一窗口中。其核心亮点在于内置 AI 助手，能够实时读取当前终端会话上下文，提供命令解释、故障排查及代码生成支持，同时提供 Docker Web 版本以适配无头服务器场景。",
+    "caveats": [
+      "AI 助手功能需用户自行配置第三方 LLM API Key（如 OpenAI/Claude），否则无法使用智能辅助特性",
+      "作为较新的开源项目，部分高级远程协议兼容性可能不如老牌商业软件稳定，建议生产环境先测试"
+    ],
+    "alternatives": [
+      "Termius",
+      "Tabby",
+      "MobaXterm"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应操作系统的安装包（macOS 可通过 brew install --cask motty 快速安装）",
+      "步骤2：启动应用后添加一个 SSH 主机连接，尝试在右侧 SFTP 面板上传文件，并在底部 AI 聊天框询问刚才执行的命令含义以体验上下文感知能力"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8090,
+    "directUrl": "https://github.com/t8y2/motty",
+    "githubRepo": "t8y2/motty",
+    "stars": "7120",
+    "license": "Apache-2.0",
+    "ogImage": "https://opengraph.githubassets.com/1/t8y2/motty",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2027-01-02",
+      "daysSincePush": 0,
+      "openIssues": 693,
+      "forks": 645,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.5.25",
+        "publishedAt": "2027-01-02"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "docker run -d --name motty -p 8090:8090 -e 'MOTTY_PASSWORD=change-me' -v motty-data:/data t8y2/motty-web:latest",
+      "brew install --cask motty"
+    ]
+  },
+  "cadence": {
+    "key": "cadence",
+    "name": "Cadence",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:45.206Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "需要离线、隐私且高效规划全年的 Windows 用户",
+    "tagline": "基于 Tauri 的 Windows 本地全年日历规划器，一屏展示十二个月。",
+    "introduction": "Cadence 是一款专为 Windows 设计的本地优先年度规划工具，采用 Tauri + React + SQLite 架构。它通过连续的 31 列网格在一屏内展示全年 12 个月，支持拖拽创建跨月事件、分类管理及键盘快捷键操作，所有数据均存储在本地 SQLite 数据库中，无需联网或注册账号。",
+    "caveats": [
+      "仅支持 Windows 平台，且依赖系统 WebView2 Runtime，其他操作系统无法直接运行。",
+      "从源码构建环境复杂，需同时配置 Node.js、Rust (MSVC)、Visual Studio Build Tools 及 Windows SDK，非开发者上手门槛高。"
+    ],
+    "alternatives": [
+      "Microsoft To Do",
+      "TickTick"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载最新的 .exe 安装包并运行（确保已安装 WebView2 Runtime）。",
+      "步骤2：打开应用后，尝试在任意日期点击输入标题并按 Enter 创建事件，或使用鼠标拖拽跨越月份边界以创建长期项目，体验其无滚动的全年视图。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://github.com/ianchitdas/Cadence",
+    "githubRepo": "ianchitdas/Cadence",
+    "stars": "88",
+    "license": "MIT",
+    "ogImage": "https://opengraph.githubassets.com/1/ianchitdas/Cadence",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-30",
+      "daysSincePush": 2,
+      "openIssues": 3,
+      "forks": 6,
+      "archived": false,
+      "latestRelease": {
+        "tag": "0.0.1",
+        "publishedAt": "2026-12-30"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone ianchitdas/Cadence"
+    ]
+  },
+  "vectorrabbit": {
+    "key": "vectorrabbit",
+    "name": "VectorRabbit",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:48.564Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要快速将位图转为可编辑矢量图的UI设计师或前端开发者",
+    "tagline": "基于WebAssembly的浏览器端位图转SVG工具，支持离线运行与深度编辑",
+    "introduction": "VectorRabbit是一款完全在浏览器本地运行的图像追踪器，利用C++编译的WebAssembly引擎将PNG、JPG等位图转换为结构清晰的SVG矢量图形。它不仅提供基础的轮廓追踪，还具备智能分组、同色形状合并以及渐变重建功能，生成的SVG可直接导入Figma或Illustrator进行二次编辑。由于所有处理均在客户端完成，无需上传文件，保障了隐私且支持离线使用。",
+    "caveats": [
+      "对于复杂照片类图像，生成的SVG节点数量巨大，可能导致文件体积过大及后续编辑软件卡顿",
+      "自动分组和颜色合并逻辑依赖算法判断，对于色彩过渡模糊或背景复杂的图片可能需要大量手动调整"
+    ],
+    "alternatives": [
+      "Vectorizer.AI",
+      "Adobe Illustrator Image Trace"
+    ],
+    "scenarios": [
+      "instant-web",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：直接访问官网 https://off-by-some.github.io/VectorRabbit/ ，拖入一张简单的Logo或图标图片（如PNG格式）",
+      "步骤2：观察右侧生成的SVG预览，尝试点击“Group”按钮将分散的同色块合并，并导出SVG文件检查其在代码编辑器中的结构是否清晰"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://off-by-some.github.io/VectorRabbit/",
+    "githubRepo": "off-by-some/VectorRabbit",
+    "stars": "59",
+    "license": "MIT",
+    "ogImage": "https://off-by-some.github.io/VectorRabbit/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2027-01-02",
+      "daysSincePush": 0,
+      "openIssues": 1,
+      "forks": 8,
+      "archived": false,
+      "latestRelease": null,
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "gh repo clone off-by-some/VectorRabbit"
+    ]
+  },
+  "lucebox": {
+    "key": "lucebox",
+    "name": "Lucebox",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:49.001Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 15,
+    "targetAudience": "拥有AMD R9700或Ryzen AI MAX+硬件的本地AI开发者",
+    "tagline": "专为AMD异构硬件优化的极速本地推理引擎与工作站方案",
+    "introduction": "Lucebox是一款开源的高性能本地推理引擎，专门针对AMD Radeon R9700和Ryzen AI MAX+处理器进行深度优化。它通过双芯片协同计算技术（将注意力机制、KV缓存分配至GPU，其余专家层分配至CPU）实现比llama.cpp更快的token生成速度，并支持OpenAI/Anthropic兼容API及多种主流编码代理工具。",
+    "caveats": [
+      "严格依赖特定硬件：仅支持AMD R9700/Ryzen AI MAX+组合或单独使用，普通NVIDIA显卡用户无法体验其核心异构加速优势",
+      "编译环境复杂：需手动克隆子模块并配置HIP/CUDA开发环境，对非资深Linux/Windows开发者存在较高门槛"
+    ],
+    "alternatives": [
+      "Ollama",
+      "llama.cpp",
+      "LM Studio"
+    ],
+    "scenarios": [
+      "local-privacy",
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：确保已安装Git及对应硬件驱动，执行 `git clone --recurse-submodules https://github.com/Luce-Org/lucebox.git` 获取源码",
+      "步骤2：根据README指引编译引擎，启动服务后尝试加载Qwen 3.8或DeepSeek V4模型，并通过curl测试OpenAI兼容接口以验证推理速度"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8000,
+    "directUrl": "https://www.lucebox.com/",
+    "githubRepo": "Luce-Org/lucebox",
+    "stars": "3104",
+    "license": "Apache-2.0",
+    "ogImage": "https://www.lucebox.com/og-hero-paper.jpg",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2027-01-02",
+      "daysSincePush": 0,
+      "openIssues": 121,
+      "forks": 332,
+      "archived": false,
+      "latestRelease": {
+        "tag": "lucebox-v0.1.0",
+        "publishedAt": "2026-12-28"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "git clone --recurse-submodules https://github.com/Luce-Org/lucebox.git"
+    ]
+  },
+  "graphify": {
+    "key": "graphify",
+    "name": "Graphify",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:49.234Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "github",
+    "deliveryLabel": "开源项目",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 5,
+    "targetAudience": "使用 AI 编码助手且关注代码上下文准确性的开发者",
+    "tagline": "为 AI 代理提供共享的代码知识图谱与变更影响分析",
+    "introduction": "Graphify 是一个开源的代码知识图谱引擎，通过解析代码库结构、文档和依赖关系，构建可查询的语义网络。它利用 MCP 协议或 CLI 工具，让 Claude Code、Cursor 等 AI 助手直接读取图谱而非原始文件，从而精准定位变更影响范围并减少 Token 消耗。所有解析均在本地完成，确保代码隐私安全。",
+    "caveats": [
+      "需要配置特定的 Agent Hook（如 PreToolUse）才能启用严格模式下的 Grep/Read 拦截，不同 IDE 支持程度不一",
+      "大型仓库首次索引可能耗时较长，且需定期更新以保持图谱与代码同步"
+    ],
+    "alternatives": [
+      "Sourcegraph",
+      "Aider"
+    ],
+    "scenarios": [
+      "claude-code",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：运行 `uv tool install graphifyy` 或 `pipx install graphifyy` 安装 CLI 工具",
+      "步骤2：在项目根目录执行 `graphify index` 生成初始图谱，并在 AI 助手中配置 MCP 连接以测试查询功能"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://graphify.com/",
+    "githubRepo": "Graphify-Labs/graphify",
+    "stars": "168277",
+    "license": "Apache-2.0",
+    "ogImage": "https://graphify.com/og/general.jpg?7fd43dc9",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2027-01-01",
+      "daysSincePush": 0,
+      "openIssues": 2167,
+      "forks": 16233,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.9.140",
+        "publishedAt": "2027-01-01"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "uv tool install graphifyy      # install the CLI (or: pipx install graphifyy)",
+      "Codex users also need `multi_agent = true` under `[features]` in `~/.codex/config.toml` for parallel extraction. CodeBuddy uses the same Agent tool and PreToolUse hook mechanism as Claude Code. Factory Droid uses the `Task` tool for parallel subagent dispatch. OpenClaw and Aider use sequential extraction (parallel agent support is still early on those platforms). Trae uses the Agent tool for parallel subagent dispatch and does **not** support `PreToolUse` hooks, so AGENTS.md is the always-on mechanism.",
+      "Claude Code's `graphify install --project --strict` makes Read and dedicated Grep share one denial per session unless a recent graph query has oriented the agent (default 30 minutes). A Grep over a directory needs no indexed-file match; a Grep pinned to a single file is denied only when the graph indexes that file, as with Read. External and graph-output Grep targets produce neither a deny nor a nudge, in soft mode as well as strict mode, matching Read's scope. A graph marked `needs_update` never triggers a Grep denial. Bash searches and Glob stay advisory. `GRAPHIFY_HOOK_STRICT=1` enables the policy without reinstalling; `GRAPHIFY_HOOK_STRICT=0` disables it even when installed with `--strict`. Existing strict installs need a reinstall to add the search hook's `--strict` flag, or the environment override. Soft nudges are capped per session (`GRAPHIFY_HOOK_NUDGE_CAP`, default 5). After a context compaction, a `SessionStart` hook (matcher `compact`) resets that budget, the subagents' budgets and the strict denial, since the compacted context no longer holds the earlier nudges."
+    ]
+  },
+  "beepo": {
+    "key": "beepo",
+    "name": "Beepo",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:50.632Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "需要移动端即时操作反馈的独立开发者或运维人员",
+    "tagline": "将Webhook与脚本事件转化为手机可交互卡片推送",
+    "introduction": "Beepo 是一个托管式推送通知服务，允许开发者通过 SDK 或 HTTP API 发送事件。它在手机端以聊天流形式展示带有自定义按钮的卡片，点击按钮可直接触发后端代码执行（如审批、重试），实现从监控到操作的闭环。",
+    "caveats": [
+      "免费额度限制为每月 5000 个事件，高频应用需付费",
+      "核心功能依赖移动端 App 安装，无法仅通过 Web 端完成所有交互"
+    ],
+    "alternatives": [
+      "Pushover",
+      "ntfy.sh"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 beepo.dev 注册账号并创建 Chat，获取 BEEPO_TOKEN",
+      "步骤2：在项目中运行 npm i @getbeepo/sdk，配置环境变量后调用 send() 方法测试推送效果"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 3000,
+    "directUrl": "https://beepo.dev/",
+    "githubRepo": "adam-computer/beepo-sdk",
+    "stars": "0",
+    "license": "MIT",
+    "ogImage": "https://beepo.dev/og/landing.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-21",
+      "daysSincePush": 11,
+      "openIssues": 0,
+      "forks": 0,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v0.6.0",
+        "publishedAt": "2026-12-12"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "npm i @getbeepo/sdk"
+    ]
+  },
+  "ooopsie": {
+    "key": "ooopsie",
+    "name": "OoOpsie",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:52.812Z",
+    "categoryType": "devtools",
+    "categoryLabel": "开发与基础设施",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "计算机体系结构学生、CPU架构师及底层系统开发者",
+    "tagline": "逐周期可视化乱序执行与缓存行为的3D模拟器",
+    "introduction": "OoOpsie 是一个基于 Web 的交互式 CPU 模拟器，通过 3D 视图逐周期展示乱序执行（Out-of-Order Execution）的内部机制。它动态呈现流水线阶段、寄存器重命名（RAT）、分支预测错误以及缓存层级（L1/L2等）的数据流动，帮助用户直观理解 Spectre/Meltdown 等侧信道攻击原理及性能瓶颈。",
+    "caveats": [
+      "仅支持现代浏览器访问，无离线版本或本地部署包",
+      "模拟粒度为教学演示级，非工业级精确时序模型，不适合用于真实芯片验证"
+    ],
+    "alternatives": [
+      "gem5",
+      "SimpleScalar"
+    ],
+    "scenarios": [
+      "teaching"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://ooopsie.dev/ ，等待页面加载完成后点击 'Play' 按钮或按空格键开始自动播放",
+      "步骤2：使用键盘左右箭头键进行单步调试，观察绿色高亮区域在流水线各阶段（Fetch, Decode, Execute等）的移动，并尝试切换不同指令以查看寄存器别名表的变化"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://ooopsie.dev/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://ooopsie.dev/preview.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "metal": {
+    "key": "metal",
+    "name": "Metal",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:53.740Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "Freemium",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "使用 Mac 且拥有多个 AI 编码代理订阅的开发者",
+    "tagline": "Mac 端并行运行多编码代理与 Git 审查工作台",
+    "introduction": "Metal 是一款专为 macOS 设计的本地开发环境增强工具，允许用户在同一界面下并行运行 Claude Code、Codex 等多个 AI 编码代理。它通过 Git worktrees 隔离不同代理的代码变更，提供可视化的 Diff 审查、终端集成及远程 SSH 支持，旨在提升复杂代码库的多任务处理效率。",
+    "caveats": [
+      "仅支持 macOS 平台，Windows/Linux 用户无法直接使用本地功能",
+      "高级自动化（Fleets）目前处于 Beta 阶段，稳定性可能不如核心功能"
+    ],
+    "alternatives": [
+      "Cursor",
+      "Windsurf",
+      "Aider"
+    ],
+    "scenarios": [
+      "solo-builder",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问官网下载 Metal for Mac 安装包并完成安装",
+      "步骤2：配置你的 GitHub CLI 登录状态，并尝试在一个项目中启动两个不同的编码代理线程进行并行修改"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://metalcomputers.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://metalcomputers.com/share-card-hero-v3.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "skope": {
+    "key": "skope",
+    "name": "Skope",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:54.238Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "Freemium",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "需要提升AI生成UI设计品味的开发者与设计师",
+    "tagline": "为AI代理提供经过人工审核的高质量设计参考库",
+    "introduction": "Skope是一个专为AI代理设计的垂直领域知识库，旨在解决AI生成界面缺乏审美和细节的问题。它收录了经过人工精选的网站、App及UI交互案例，允许AI在编码前检索具体的视觉模式（如微文案、配色逻辑、组件布局）。通过将这些“设计品味”转化为可搜索的结构化数据，帮助AI构建出更具人性化和专业感的数字产品。",
+    "caveats": [
+      "目前主要依赖Web端浏览，尚未公开明确的API接入文档或SDK，集成到自动化工作流可能需要手动复制描述或截图。",
+      "内容更新频率和覆盖广度尚处于早期阶段，对于极度冷门或特定行业的设计范式可能缺乏足够参考。"
+    ],
+    "alternatives": [
+      "Mobbin",
+      "Land-book"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 skope.fyi 官网，无需登录即可直接浏览首页展示的最新精选设计案例。",
+      "步骤2：尝试使用顶部的搜索栏输入具体UI元素（如 'modal', 'onboarding'），观察其提供的结构化文字描述，评估是否适合直接作为Prompt上下文喂给你的AI编程助手。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://skope.fyi/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://skope.fyi/og.png",
+    "canEmbed": false,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "bigwide": {
+    "key": "bigwide",
+    "name": "Big Wide",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:55.270Z",
+    "categoryType": "vertical",
+    "categoryLabel": "垂直与行业应用",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需注册登录",
+    "setupMinutes": 5,
+    "targetAudience": "重视数据主权、使用RSS且希望拥有社交互动功能的独立博主",
+    "tagline": "基于RSS协议的去中心化社交网络，让博客拥有回复与互动能力",
+    "introduction": "Big Wide 旨在通过扩展 RSS 和 JSON Feed 标准，为现有的个人网站和博客添加回复、点赞、个人资料及讨论组等社交功能。它不依赖中心化的平台服务器，而是利用用户已有的发布渠道实现去中心化的社交互动，确保用户对数据和身份拥有完全控制权。目前主要支持 Downread 阅读器及 WordPress 插件，处于早期生态建设阶段。",
+    "caveats": [
+      "生态极度匮乏：目前仅支持少数特定阅读器（如Downread）和WordPress，缺乏主流App支持，难以形成网络效应。",
+      "非成熟产品：官方明确标注为“愿景”和“草案规范”，许多核心功能（如Ghost/Hugo插件、托管服务）尚未落地，体验不稳定。"
+    ],
+    "alternatives": [
+      "Mastodon",
+      "Bluesky"
+    ],
+    "scenarios": [
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 bigwide.net 了解其基于 rssmention 的交互原理，并下载或安装支持该协议的 Downread 阅读器。",
+      "步骤2：若拥有 WordPress 站点，尝试安装 Big Wide 测试插件，配置个人资料卡片并启用评论/回复功能，观察在兼容阅读器中的显示效果。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 80,
+    "directUrl": "https://bigwide.net/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://bigwide.net/images/big-wide.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "bigdill": {
+    "key": "bigdill",
+    "name": "Big Dill",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:58.144Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "web",
+    "deliveryLabel": "在线网页",
+    "pricingModel": "免费可用",
+    "frictionLevel": "免注册直玩",
+    "setupMinutes": 1,
+    "targetAudience": "想在浏览器中快速体验3D多人皮克球游戏的休闲玩家",
+    "tagline": "无需下载的浏览器端3D多人皮克球竞技平台",
+    "introduction": "Big Dill 是一款基于 Web 技术的 3D 皮克球（Pickleball）游戏，支持在浏览器中直接运行而无需安装客户端。它提供 1v1 单打和 2v2 双打模式，允许用户通过邀请链接、公共大厅或 AI 机器人进行对战，并兼容桌面与移动端操作。",
+    "caveats": [
+      "官网正文提示“Still loading”，可能存在加载缓慢或特定浏览器兼容性问题",
+      "作为纯 Web 3D 游戏，对设备 GPU 性能有一定要求，低端移动设备可能帧率不足"
+    ],
+    "alternatives": [
+      "Slapshot: Rebound",
+      "Rocket League (Web Demo)"
+    ],
+    "scenarios": [
+      "instant-web"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 https://playbigdill.com/ ，若页面显示“Still loading”请尝试刷新或更换 Chrome/Firefox 等主流浏览器",
+      "步骤2：选择“Play vs Bot”或创建公开大厅，使用键盘 WASD 或手机触控摇杆体验击球与移动手感"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 0,
+    "directUrl": "https://playbigdill.com/",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": "https://playbigdill.com/og.png?v=2",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "grumbo": {
+    "key": "grumbo",
+    "name": "Grumbo",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:58.867Z",
+    "categoryType": "agent",
+    "categoryLabel": "Agent 与自动化",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费可用",
+    "frictionLevel": "需桌面/插件",
+    "setupMinutes": 5,
+    "targetAudience": "使用 AI Agent 辅助编程的开发者",
+    "tagline": "在 AI Agent 完成任务后自动将焦点切回编辑器的工具",
+    "introduction": "Grumbo 是一款旨在优化人机协作流程的桌面端辅助工具。它通过监听 AI Agent（如 Cursor、Copilot 等）的任务执行状态，在代码生成或修改完成后，自动将用户的光标和窗口焦点强制切换回主编辑器界面，减少手动切换窗口的操作成本。",
+    "caveats": [
+      "目前缺乏公开的 GitHub 仓库或详细技术文档，具体支持的 Agent 列表及兼容性未知",
+      "作为后台常驻进程，可能存在与特定 IDE 快捷键冲突或资源占用问题"
+    ],
+    "alternatives": [
+      "Raycast",
+      "Alfred"
+    ],
+    "scenarios": [
+      "solo-builder"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 Product Hunt 页面查找 Grumbo 的官方下载链接或 Discord 社区入口以获取安装包",
+      "步骤2：安装并启动应用，配置其监听的 AI Agent 类型，尝试触发一次代码补全任务以验证焦点切换功能"
+    ],
+    "trustLevel": "仅简报资料",
+    "defaultPort": 0,
+    "directUrl": "https://www.producthunt.com/products/grumbo",
+    "githubRepo": null,
+    "stars": null,
+    "license": null,
+    "ogImage": null,
+    "canEmbed": null,
+    "demoUrl": null,
+    "health": null,
+    "quickCommands": []
+  },
+  "manicule": {
+    "key": "manicule",
+    "name": "Manicule",
+    "date": "2027-01-02",
+    "updatedAt": "2027-01-02T08:06:58.976Z",
+    "categoryType": "productivity",
+    "categoryLabel": "效率与桌面工具",
+    "deliveryForm": "desktop",
+    "deliveryLabel": "客户端/插件",
+    "pricingModel": "免费开源",
+    "frictionLevel": "需本地安装",
+    "setupMinutes": 3,
+    "targetAudience": "需要自动排版、引用和绘图的学生、教师及学术写作者",
+    "tagline": "本地优先的自动化写作工具，一键生成图表与规范引用",
+    "introduction": "Manicule 是一款专为论文、报告和教学材料设计的本地优先写作应用。它通过内置引擎自动处理页码、目录、APA/MLA等格式引用以及复杂的图表（如化学分子、数学公式、地图）绘制，让用户专注于内容创作而非排版细节。软件完全离线运行，无AI介入，确保数据隐私并支持跨平台使用。",
+    "caveats": [
+      "Windows 安装包目前未进行数字签名，首次运行时系统会弹出安全警告，需手动选择“更多信息”后点击“仍要运行”。",
+      "作为新兴开源项目（GitHub Star < 20），社区生态和第三方模板资源较少，复杂自定义需求可能需要直接修改源码或等待更新。"
+    ],
+    "alternatives": [
+      "Overleaf",
+      "Scrivener",
+      "Typora"
+    ],
+    "scenarios": [
+      "teaching",
+      "local-privacy"
+    ],
+    "experienceGuide": [
+      "步骤1：访问 GitHub Releases 页面下载对应系统的安装包（Windows .exe 或 Mac/Linux 脚本），或通过终端执行 `curl -fsSL https://raw.githubusercontent.com/VNyMay/Manicule/main/install.sh | bash` 进行安装。",
+      "步骤2：启动应用后，在文档中输入 `/` 尝试插入一个柱状图或化学结构式，再输入 `@` 引用一篇文献，观察底部参考文献列表是否自动生成且格式正确。"
+    ],
+    "trustLevel": "已查验官网",
+    "defaultPort": 8787,
+    "directUrl": "https://vnymay.github.io/Manicule/",
+    "githubRepo": "VNyMay/Manicule",
+    "stars": "14",
+    "license": "MIT",
+    "ogImage": "https://vnymay.github.io/Manicule/img/og.png",
+    "canEmbed": true,
+    "demoUrl": null,
+    "health": {
+      "pushedAt": "2026-12-25",
+      "daysSincePush": 7,
+      "openIssues": 0,
+      "forks": 1,
+      "archived": false,
+      "latestRelease": {
+        "tag": "v5.1.4",
+        "publishedAt": "2026-12-25"
+      },
+      "activityTier": "active"
+    },
+    "quickCommands": [
+      "curl -fsSL https://raw.githubusercontent.com/VNyMay/Manicule/main/install.sh | bash"
+    ]
   }
 }
